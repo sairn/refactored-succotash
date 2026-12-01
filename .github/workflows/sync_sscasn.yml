@@ -1,0 +1,32 @@
+name: Auto Sync Formasi CPNS 2026 BKN
+
+on:
+  schedule:
+    # Berjalan otomatis setiap 3 jam sekali (termasuk jam 05:00 WIB sebelum trigger jam 06:00 pagi Google Sheets)
+    - cron: '0 */3 * * *'
+  workflow_dispatch: # Bisa dijalankan manual 1-klik dari tab Actions GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Jalankan Script Sinkronisasi SSCASN BKN
+        run: python sync_bkn.py --soft-fail
+
+      - name: Commit & Push Data Terbaru ke Repository
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/
+          git diff --staged --quiet || (git commit -m "Update otomatis data CPNS 2026 BKN" && git push)

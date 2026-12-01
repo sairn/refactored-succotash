@@ -1,0 +1,13 @@
+# Sembunyikan semua file produk berbayar, materi jualan, dan file pribadi
+# agar TIDAK bocor ke repository public GitHub!
+google_apps_script.js
+fetch_formasi_cpns.py
+poster_jualan_1x1.html
+web_app/
+*.md
+!README.md
+*.xlsx
+*.csv
+__pycache__/
+*.pyc
+.DS_Store
