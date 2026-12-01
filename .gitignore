@@ -2,6 +2,7 @@
 # agar TIDAK bocor ke repository public GitHub!
 google_apps_script.js
 fetch_formasi_cpns.py
+update_mirror.bat
 poster_jualan_1x1.html
 web_app/
 *.md
