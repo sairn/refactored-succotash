@@ -15,7 +15,9 @@ import time
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
-API_URL = "https://api-rekrutmen.bkn.go.id/portal/api/spf"
+EVENT_API_URL = "https://api-rekrutmen.bkn.go.id/portal/api/event"
+SPF_API_BASE = "https://api-rekrutmen.bkn.go.id/portal/api/spf"
+DEFAULT_CASN_EVENT_ID = "01a1f6d0-b9de-7098-8ffc-ea929f5ad285"
 CHUNK_SIZE = 10000  # Maksimal 10.000 item CPNS per file JSON agar sangat ringan (<10 MB)
 
 def clean_html(text):
@@ -25,17 +27,18 @@ def clean_html(text):
     text = re.sub(r"[\r\n\t]+", " ", text)
     return re.sub(r"\s{2,}", " ", text).strip()
 
-def fetch_bkn_data(max_retries=3):
+def fetch_json_url(url, max_retries=3):
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
         "Accept": "application/json, text/plain, */*",
         "Accept-Encoding": "gzip, deflate",
-        "Referer": "https://sscasn.bkn.go.id/"
+        "Referer": "https://sscasn.bkn.go.id/",
+        "Origin": "https://sscasn.bkn.go.id"
     }
     for attempt in range(1, max_retries + 1):
         try:
-            print(f"Percobaan ke-{attempt} mengambil data dari BKN...")
-            req = urllib.request.Request(API_URL, headers=headers)
+            print(f"Percobaan ke-{attempt} mengambil data dari {url}...")
+            req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=120) as resp:
                 raw_bytes = resp.read()
                 encoding = (resp.headers.get("Content-Encoding") or "").lower()
@@ -49,6 +52,25 @@ def fetch_bkn_data(max_retries=3):
                 time.sleep(5 * attempt)
             else:
                 raise
+
+def get_casn_event_id():
+    try:
+        ev_payload = fetch_json_url(EVENT_API_URL, max_retries=2)
+        for ev in ev_payload.get("data") or []:
+            nama = str(ev.get("nama_event", "")).lower()
+            if "casn nasional" in nama or "cpns" in nama:
+                eid = ev.get("event_id")
+                if eid:
+                    print(f"Event CPNS ditemukan: {ev.get('nama_event')} ({eid})")
+                    return eid
+    except Exception as e:
+        print(f"Gagal membaca /portal/api/event ({e}), memakai default event_id.")
+    return DEFAULT_CASN_EVENT_ID
+
+def fetch_bkn_data():
+    event_id = get_casn_event_id()
+    target_url = f"{SPF_API_BASE}/{event_id}"
+    return fetch_json_url(target_url, max_retries=3)
 
 def main():
     soft_fail = "--soft-fail" in sys.argv
