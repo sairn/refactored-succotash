@@ -26,7 +26,11 @@ jobs:
 
       - name: Commit & Push Data Terbaru ke Repository
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add data/
-          git diff --staged --quiet || (git commit -m "Update otomatis data CPNS 2026 BKN" && git push)
+          if [ -d "data" ]; then
+            git config --local user.email "github-actions[bot]@users.noreply.github.com"
+            git config --local user.name "github-actions[bot]"
+            git add data/
+            git diff --staged --quiet || (git commit -m "Update otomatis data CPNS 2026 BKN" && git push)
+          else
+            echo "Folder data belum terbuat (server BKN sedang down/502)."
+          fi
