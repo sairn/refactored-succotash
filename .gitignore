@@ -1,10 +1,21 @@
-# Sembunyikan semua file produk berbayar, materi jualan, dan file pribadi
+# Sembunyikan semua file produk berbayar, materi jualan, konten, dan file pribadi
 # agar TIDAK bocor ke repository public GitHub!
+konten/
+spreadsheet_produk/
+riset_data_2024/
+mobile_pwa/
+functions/
+dist_pages/
+.wrangler/
+anti-slop/
+web_app/
+other/
 google_apps_script.js
 fetch_formasi_cpns.py
-update_mirror.bat
-poster_jualan_1x1.html
-web_app/
+deploy_cloudflare.ps1
+wrangler.toml
+schema_d1.sql
+*.bat
 *.md
 !README.md
 *.xlsx
