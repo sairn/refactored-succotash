@@ -33,6 +33,7 @@ jobs:
         run: python sync_bkn.py --soft-fail
 
       - name: Commit & Push Data Terbaru ke Repository
+        id: commit
         run: |
           if [ -d "data" ]; then
             git config --local user.email "github-actions[bot]@users.noreply.github.com"
@@ -42,9 +43,28 @@ jobs:
               git commit -m "Update otomatis data CPNS 2026 BKN"
               git pull --rebase origin main || true
               git push
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
             else
               echo "Tidak ada perubahan data."
             fi
           else
             echo "Folder data belum terbuat (server BKN sedang tidak dapat diakses)."
           fi
+
+      # Push oleh GITHUB_TOKEN tidak memicu workflow lain, jadi deploy situs dipicu langsung dari sini.
+      - name: Picu Deploy Situs (Cloudflare Pages)
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          SITE_DEPLOY_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
+          SITE_REPO: ${{ vars.SITE_REPO }}
+        run: |
+          if [ -z "$SITE_DEPLOY_TOKEN" ] || [ -z "$SITE_REPO" ]; then
+            echo "::notice::SITE_DEPLOY_TOKEN / SITE_REPO belum diisi; deploy otomatis dilewati."
+            exit 0
+          fi
+          curl -fsS -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $SITE_DEPLOY_TOKEN" \
+            "https://api.github.com/repos/$SITE_REPO/dispatches" \
+            -d '{"event_type":"deploy-data"}'
+          echo "Deploy situs dipicu."

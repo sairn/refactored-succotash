@@ -1,0 +1,33 @@
+name: Picu Deploy Situs saat Data Berubah
+
+# Dipicu push data dari manusia/agen (mis. update pelamar instansi dari HP). Commit bot sync BKN
+# tidak memicu workflow ini; sync_sscasn.yml memicu deploy sendiri.
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'data/**'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kirim repository_dispatch ke repo sumber situs
+        env:
+          SITE_DEPLOY_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
+          SITE_REPO: ${{ vars.SITE_REPO }}
+        run: |
+          if [ -z "$SITE_DEPLOY_TOKEN" ] || [ -z "$SITE_REPO" ]; then
+            echo "::notice::SITE_DEPLOY_TOKEN / SITE_REPO belum diisi; deploy otomatis dilewati."
+            exit 0
+          fi
+          curl -fsS -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $SITE_DEPLOY_TOKEN" \
+            "https://api.github.com/repos/$SITE_REPO/dispatches" \
+            -d '{"event_type":"deploy-data"}'
+          echo "Deploy situs dipicu."
