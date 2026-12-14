@@ -1,0 +1,333 @@
+"""
+Gabungkan rekap data pelamar per formasi yang dirilis instansi (mis. dari Instagram
+resmi KKP) ke data/pelamar_instansi.json, lalu cocokkan setiap baris rekap dengan
+formasi di mirror SSCASN (data/cpns_2026_part_*.json) agar web bisa menyorot kartu
+formasi yang tepat.
+
+Pemakaian:
+  python update_pelamar_instansi.py REKAP.json --key kkp --singkatan KKP \
+      --data-per 2026-12-11 [--judul "Formasi Sepi KKP"] [--jenis formasi_sepi]
+
+  --data-per  : tanggal data menurut sumber (tanggal posting), format YYYY-MM-DD.
+  --jenis     : formasi_sepi  = sumber hanya memuat formasi dengan pelamar sangat sedikit/0
+                semua_formasi = sumber memuat seluruh formasi instansi beserta pelamarnya
+                keterisian    = status per satker x jabatan (Optimal / Belum Optimal), otomatis
+                                dipakai bila rekap berisi "daftar_keterisian"
+
+Format REKAP.json mengikuti rekap manual: { metadata, ringkasan_unit,
+ringkasan_kelompok, daftar_formasi:[{instansi, unit_organisasi, kelompok_jabatan,
+jabatan, kebutuhan, pelamar_submit, lokasi_penempatan, catatan_penempatan}] }.
+
+Format keterisian (mis. Kemenhut): { metadata, daftar_keterisian:[{unit_organisasi, satker,
+jabatan, jenjang, status: optimal|belum_optimal|nol}] }. Formasi SSCASN dicocokkan lewat nama
+satker (segmen ke-3 lok, atau segmen ke-2 untuk unit setingkat Pusat) + jabatan/jenjang; jabatan di
+luar kelompok kehutanan masuk kolom "Jabatan Lainnya Non Bidang Kehutanan".
+
+Snapshot lama instansi yang sama dipindah ringkasannya ke "riwayat" sehingga tren
+antar-update tetap tercatat. Hanya memakai stdlib Python.
+"""
+
+import argparse
+import glob
+import json
+import os
+import re
+import sys
+from datetime import date
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(ROOT, "data")
+OUT_PATH = os.path.join(DATA_DIR, "pelamar_instansi.json")
+
+# Singkatan yang sering dipakai di poster instansi -> bentuk panjang di SSCASN
+ABBREV = [
+    (r"\bditjen\b", "direktorat jenderal"),
+    (r"\bsetjen\b", "sekretariat jenderal"),
+    (r"\bitjen\b", "inspektorat jenderal"),
+    (r"\bppn\b", "pelabuhan perikanan nusantara"),
+    (r"\bpps\b", "pelabuhan perikanan samudera"),
+    (r"\bppp\b", "pelabuhan perikanan pantai"),
+    (r"\bsdmao\b", "sumber daya manusia aparatur dan organisasi"),
+]
+
+
+def norm(text):
+    s = re.sub(r"[^a-z0-9 ]", " ", str(text or "").lower())
+    s = re.sub(r"\s+", " ", s).strip()
+    for pat, rep in ABBREV:
+        s = re.sub(pat, rep, s)
+    return s
+
+
+def load_mirror_items():
+    items = []
+    for path in sorted(glob.glob(os.path.join(DATA_DIR, "cpns_2026_part_*.json"))):
+        with open(path, encoding="utf-8") as f:
+            items.extend(json.load(f).get("items") or [])
+    if not items:
+        sys.exit("Mirror data/cpns_2026_part_*.json tidak ditemukan atau kosong.")
+    return items
+
+
+def match_row(row, ins_items):
+    """Kembalikan (presisi, ids, kuota_sscasn) untuk satu baris rekap."""
+    jab = norm(row.get("jabatan"))
+    unit = norm(row.get("unit_organisasi"))
+    cand = [it for it in ins_items if norm(it.get("jab")) == jab and unit in norm(it.get("lok"))]
+    locs = [norm(x) for x in row.get("lokasi_penempatan") or [] if norm(x)]
+    by_loc = [it for it in cand if any(l in norm(it.get("lok")) for l in locs)] if locs else []
+
+    need = int(row.get("kebutuhan") or 0)
+    if by_loc and sum(int(it.get("jml") or 0) for it in by_loc) == need:
+        chosen, presisi = by_loc, "tepat"
+    elif by_loc:
+        chosen, presisi = by_loc, "jabatan"
+    elif cand:
+        chosen, presisi = cand, "jabatan"
+    else:
+        chosen, presisi = [], "tidak_ditemukan"
+    kuota = sum(int(it.get("jml") or 0) for it in chosen)
+    return presisi, [it["id"] for it in chosen], kuota
+
+
+JAB_FAMILIES = [
+    "Polisi Kehutanan",
+    "Manggala Agni",
+    "Penyuluh Kehutanan",
+    "Pengendali Ekosistem Hutan",
+    "Pelatih dan Perawat Satwa Liar",
+]
+JENJANG = ["Ahli Pertama", "Terampil", "Pemula"]
+LAINNYA = "Jabatan Lainnya Non Bidang Kehutanan"
+
+
+def classify_jabatan(jab):
+    j = norm(jab)
+    for fam in JAB_FAMILIES:
+        if j.startswith(norm(fam)):
+            rest = j[len(norm(fam)):].strip()
+            jen = next((x for x in JENJANG if rest == norm(x)), "")
+            return fam, jen
+    return LAINNYA, ""
+
+
+def build_keterisian(cells, ins_items):
+    """Kelompokkan formasi SSCASN per (satker, jabatan, jenjang) lalu tempel status dari rekap."""
+    status = {}
+    satker_names = set()
+    for c in cells:
+        status[(norm(c["satker"]), c["jabatan"], c.get("jenjang") or "")] = c
+        satker_names.add(norm(c["satker"]))
+
+    groups, unmatched = {}, []
+    for it in ins_items:
+        seg = [x.strip() for x in str(it.get("lok") or "").split("|")]
+        sat = next((norm(x) for x in seg[2:3] + seg[1:2] if norm(x) in satker_names), None)
+        if not sat:
+            unmatched.append(it)
+            continue
+        fam, jen = classify_jabatan(it.get("jab"))
+        groups.setdefault((sat, fam, jen), []).append(it)
+
+    rows, issues = [], {"satker_tidak_ada": len(unmatched), "formasi_tapi_status_nol": 0, "kolom_tidak_ada": 0}
+    used = set()
+    for key, its in groups.items():
+        c = status.get(key)
+        if not c:
+            issues["kolom_tidak_ada"] += len(its)
+            continue
+        used.add(key)
+        if c["status"] == "nol":
+            issues["formasi_tapi_status_nol"] += len(its)
+        rows.append({**c, "item_ids": [i["id"] for i in its], "kuota_sscasn": sum(int(i.get("jml") or 0) for i in its)})
+    for key, c in status.items():
+        if key not in used and c["status"] != "nol":
+            rows.append({**c, "item_ids": [], "kuota_sscasn": 0})
+    order = {"belum_optimal": 0, "optimal": 1, "nol": 2}
+    rows.sort(key=lambda r: (r["unit_organisasi"], r["satker"], order[r["status"]]))
+    return rows, issues, unmatched
+
+
+def summarize(entry):
+    rows = entry.get("formasi") or []
+    if entry.get("jenis") == "keterisian":
+        return {"data_per": entry.get("data_per"), **(entry.get("ringkasan") or {})}
+    return {
+        "data_per": entry.get("data_per"),
+        "jumlah_jabatan": len(rows),
+        "total_kebutuhan": sum(int(r.get("kebutuhan") or 0) for r in rows),
+        "total_pelamar_submit": sum(int(r.get("pelamar_submit") or 0) for r in rows),
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("rekap")
+    ap.add_argument("--key", required=True, help="id pendek instansi, mis. kkp")
+    ap.add_argument("--singkatan", required=True)
+    ap.add_argument("--data-per", required=True, help="YYYY-MM-DD (tanggal posting sumber)")
+    ap.add_argument("--judul", default="")
+    ap.add_argument("--jenis", default="formasi_sepi", choices=["formasi_sepi", "semua_formasi", "keterisian"])
+    ap.add_argument("--data-jam", default="", help="jam data menurut sumber, mis. '20.00 WIB'")
+    args = ap.parse_args()
+
+    date.fromisoformat(args.data_per)  # validasi format tanggal
+
+    with open(args.rekap, encoding="utf-8") as f:
+        rekap = json.load(f)
+    meta = rekap.get("metadata") or {}
+    if rekap.get("daftar_keterisian"):
+        return main_keterisian(args, rekap, meta)
+    rows = rekap.get("daftar_formasi") or []
+    if not rows:
+        sys.exit("daftar_formasi kosong di file rekap.")
+
+    errors = []
+    for i, r in enumerate(rows, 1):
+        for k in ("jabatan", "unit_organisasi"):
+            if not str(r.get(k) or "").strip():
+                errors.append(f"baris {i}: '{k}' kosong")
+        for k in ("kebutuhan", "pelamar_submit"):
+            v = r.get(k)
+            if not isinstance(v, int) or v < 0:
+                errors.append(f"baris {i}: '{k}' harus bilangan bulat >= 0 (sekarang {v!r})")
+    if errors:
+        sys.exit("Rekap tidak valid:\n  " + "\n  ".join(errors))
+
+    instansi = str(rows[0].get("instansi") or "").strip()
+    items = load_mirror_items()
+    ins_items = [it for it in items if it.get("ins") == instansi]
+    if not ins_items:
+        sys.exit(f"Instansi '{instansi}' tidak ditemukan di mirror SSCASN. Samakan nama dengan kolom 'ins'.")
+
+    total_need = sum(r["kebutuhan"] for r in rows)
+    if meta.get("total_kebutuhan") not in (None, total_need):
+        print(f"PERINGATAN: metadata.total_kebutuhan={meta['total_kebutuhan']} tetapi jumlah baris={total_need}")
+
+    formasi = []
+    print(f"Pencocokan {len(rows)} baris rekap dengan {len(ins_items)} formasi SSCASN {instansi}:")
+    for i, r in enumerate(rows, 1):
+        presisi, ids, kuota = match_row(r, ins_items)
+        formasi.append({
+            "unit_organisasi": r["unit_organisasi"],
+            "kelompok_jabatan": r.get("kelompok_jabatan") or "",
+            "jabatan": r["jabatan"],
+            "kebutuhan": r["kebutuhan"],
+            "pelamar_submit": r["pelamar_submit"],
+            "lokasi_penempatan": r.get("lokasi_penempatan") or [],
+            "catatan_penempatan": r.get("catatan_penempatan") or "",
+            "presisi": presisi,
+            "item_ids": ids,
+            "kuota_sscasn": kuota,
+        })
+        print(f"  {i:>2}. {presisi:<16} {len(ids):>2} formasi / {kuota:>3} kuota (rekap {r['kebutuhan']:>3})  {r['jabatan']}")
+
+    entry = {
+        "key": args.key,
+        "instansi": instansi,
+        "singkatan": args.singkatan,
+        "judul": args.judul or f"Formasi Sepi {args.singkatan}",
+        "jenis": args.jenis,
+        "data_per": args.data_per,
+        "direkap": date.today().isoformat(),
+        "sumber": meta.get("sumber") or "",
+        "sumber_url": meta.get("sumber_url") or "",
+        "portal_resmi": meta.get("portal_resmi") or "",
+        "status_pelamar": meta.get("status_pelamar") or "",
+        "ringkasan_unit": rekap.get("ringkasan_unit") or [],
+        "ringkasan_kelompok": rekap.get("ringkasan_kelompok") or [],
+        "formasi": formasi,
+    }
+    save_entry(args, entry)
+    tepat = sum(1 for x in formasi if x["presisi"] == "tepat")
+    print(f"({tepat}/{len(formasi)} baris cocok tepat sampai lokasi)")
+
+
+def save_entry(args, entry):
+    if os.path.exists(OUT_PATH):
+        with open(OUT_PATH, encoding="utf-8") as f:
+            store = json.load(f)
+    else:
+        store = {"schema": 1, "instansi": []}
+    old = next((e for e in store["instansi"] if e.get("key") == args.key), None)
+    riwayat = list(old.get("riwayat") or []) if old else []
+    if old and old.get("data_per") != entry["data_per"]:
+        riwayat.append(summarize(old))
+    entry["riwayat"] = riwayat
+    store["instansi"] = [e for e in store["instansi"] if e.get("key") != args.key] + [entry]
+    store["updated_at"] = date.today().isoformat()
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(store, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Tersimpan: {OUT_PATH} ({os.path.getsize(OUT_PATH):,} byte)")
+
+
+def main_keterisian(args, rekap, meta):
+    cells = rekap["daftar_keterisian"]
+    bad = [c for c in cells if c.get("status") not in ("optimal", "belum_optimal", "nol") or not c.get("satker")]
+    if bad:
+        sys.exit(f"{len(bad)} sel keterisian tidak valid, contoh: {bad[0]}")
+    instansi = str(meta.get("instansi") or "").strip()
+    ins_items = [it for it in load_mirror_items() if it.get("ins") == instansi]
+    if not ins_items:
+        sys.exit(f"Instansi '{instansi}' tidak ditemukan di mirror SSCASN.")
+
+    rows, issues, unmatched = build_keterisian(cells, ins_items)
+    matched_ids = sum(len(r["item_ids"]) for r in rows)
+    by_status = {}
+    for r in rows:
+        b = by_status.setdefault(r["status"], [0, 0, 0])
+        b[0] += 1
+        b[1] += len(r["item_ids"])
+        b[2] += r["kuota_sscasn"]
+    print(f"{instansi}: {len(ins_items)} formasi SSCASN, {matched_ids} tercocokkan ke sel rekap")
+    for st, (n, ni, kq) in sorted(by_status.items()):
+        print(f"  {st:<14} {n:>4} sel  {ni:>5} formasi  {kq:>6} kuota")
+    print(f"  catatan: {issues}")
+    for it in unmatched[:5]:
+        print(f"  satker tidak ditemukan: {it.get('jab')} | {it.get('lok')}")
+
+    # Format ringkas: web mencocokkan formasi sendiri (nama satker + jabatan), jadi id formasi
+    # tidak perlu dikirim. sel = [indeks satker, indeks kolom, "B" (belum optimal) | "O" (optimal)].
+    units = sorted({r["unit_organisasi"] for r in rows})
+    satkers = sorted({(r["satker"], r["unit_organisasi"]) for r in rows})
+    kolom = []
+    for fam in JAB_FAMILIES + [LAINNYA]:
+        for jen in ["Pemula", "Terampil", "Ahli Pertama", ""]:
+            if any(r["jabatan"] == fam and (r.get("jenjang") or "") == jen for r in rows):
+                kolom.append([fam, jen])
+    s_idx = {name: i for i, (name, _) in enumerate(satkers)}
+    k_idx = {(f, j): i for i, (f, j) in enumerate(kolom)}
+    sel = [
+        [s_idx[r["satker"]], k_idx[(r["jabatan"], r.get("jenjang") or "")], "B" if r["status"] == "belum_optimal" else "O"]
+        for r in rows
+        if r["status"] != "nol"
+    ]
+    ringkasan = {
+        st: {"sel": v[0], "formasi": v[1], "kuota": v[2]}
+        for st, v in by_status.items()
+        if st != "nol"
+    }
+
+    entry = {
+        "key": args.key,
+        "instansi": instansi,
+        "singkatan": args.singkatan,
+        "judul": args.judul or f"Keterisian Formasi {args.singkatan}",
+        "jenis": "keterisian",
+        "data_per": args.data_per,
+        "data_jam": args.data_jam,
+        "direkap": date.today().isoformat(),
+        "sumber": meta.get("sumber") or "",
+        "sumber_url": meta.get("sumber_url") or "",
+        "keterangan_status": meta.get("keterangan_status") or {},
+        "ringkasan": ringkasan,
+        "unit": units,
+        "satker": [[name, units.index(unit)] for name, unit in satkers],
+        "kolom": kolom,
+        "sel": sel,
+    }
+    save_entry(args, entry)
+
+
+if __name__ == "__main__":
+    main()
