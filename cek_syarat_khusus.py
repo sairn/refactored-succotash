@@ -5,6 +5,7 @@ Logika pencocokan SAMA dengan resolveSyaratKhusus() di mobile_pwa/app.js:
   - `umum` berlaku untuk semua formasi instansi itu;
   - tiap `aturan` dicek berurutan; kunci jab/grp/lok/pend berisi daftar potongan teks
     (case-insensitive, cukup salah satu cocok), dan semua kunci yang diisi harus cocok;
+  - kunci `id` = daftar ID formasi (harus sama persis); teks berawalan "=" harus sama persis;
   - "@NAKES" di daftar jab diganti daftar `kelompok.NAKES`;
   - nilai skalar menimpa, daftar (sertifikat/lain/fisik_lain) ditambahkan, null menghapus;
   - aturan yang menimpa `ipk` tanpa `ipk_ket` membuang `ipk_ket` umum.
@@ -21,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 LIST_KEYS = ("sertifikat", "lain", "fisik_lain")
-MATCH_KEYS = ("jab", "grp", "lok", "pend")
+MATCH_KEYS = ("id", "jab", "grp", "lok", "pend")
 
 
 def load_items():
@@ -49,7 +50,11 @@ def rule_matches(rule, item, kelompok):
             continue
         any_key = True
         hay = str(item.get(k) or "").lower()
-        if not any(t in hay for t in expand(rule[k], kelompok)):
+        if k == "id":
+            hit = any(str(t).lower() == hay for t in rule["id"])
+        else:
+            hit = any(hay == t[1:] if t.startswith("=") else t in hay for t in expand(rule[k], kelompok))
+        if not hit:
             return False
     return any_key
 
@@ -111,7 +116,7 @@ def main():
                     samples.setdefault(i, Counter())[it["jab"]] += 1
         print(f"\n[{e.get('singkatan', name)}] {n} formasi, {len(rules)} aturan")
         for i, rule in enumerate(rules):
-            kunci = ", ".join(f"{k}={rule[k]}" for k in MATCH_KEYS if k in rule)
+            kunci = ", ".join(f"{k}={rule[k] if k != 'id' else str(len(rule[k])) + ' ID'}" for k in MATCH_KEYS if k in rule)
             flag = "" if hits[i] else "   <-- TIDAK KENA FORMASI APA PUN"
             if not hits[i]:
                 ok = False

@@ -1,7 +1,7 @@
 {
   "versi": "2026-12-15",
   "judul": "Syarat khusus per instansi dari pengumuman resmi CPNS 2026",
-  "keterangan": "Ditranskrip manual dari pengumuman/lampiran resmi tiap instansi (arsip lokal 'FORMASI CPNS 2026'). Nilai di 'umum' berlaku untuk seluruh formasi instansi (kebutuhan umum); 'aturan' menimpa/menambah nilai untuk jabatan, jenjang, lokasi, atau program studi tertentu. Kunci pencocokan: jab/grp/lok/pend = daftar potongan teks (tanpa beda huruf besar-kecil, cukup salah satu cocok); bila lebih dari satu kunci diisi, semuanya harus cocok. '@NAKES' = kelompok jabatan tenaga kesehatan. Nilai null menghapus syarat dari 'umum'. Batas usia tidak dicatat di sini karena sudah ada di data SSCASN (umin/umax).",
+  "keterangan": "Ditranskrip manual dari pengumuman/lampiran resmi tiap instansi (arsip lokal 'FORMASI CPNS 2026'). Nilai di 'umum' berlaku untuk seluruh formasi instansi (kebutuhan umum); 'aturan' menimpa/menambah nilai untuk jabatan, jenjang, lokasi, atau program studi tertentu. Kunci pencocokan: jab/grp/lok/pend = daftar potongan teks (tanpa beda huruf besar-kecil, cukup salah satu cocok); bila lebih dari satu kunci diisi, semuanya harus cocok. Teks berawalan '=' harus sama persis; kunci 'id' = daftar ID formasi SSCASN (pemetaan per baris lampiran). '@NAKES' = kelompok jabatan tenaga kesehatan. Nilai null menghapus syarat dari 'umum'. Batas usia tidak dicatat di sini karena sudah ada di data SSCASN (umin/umax).",
   "kelompok": {
     "NAKES": [
       "dokter",
@@ -59,7 +59,8 @@
     "sertifikat": "Sertifikat keahlian/kompetensi wajib",
     "ikatan": "Larangan pindah/ikatan masa kerja",
     "fisik_lain": "Syarat kesehatan/fisik lain",
-    "lain": "Syarat khusus lain"
+    "lain": "Syarat khusus lain",
+    "jenis_kelamin": "Ketentuan jenis kelamin pelamar (per formasi)"
   },
   "instansi": [
     {
@@ -97,10 +98,452 @@
         "menikah": "Belum pernah menikah dan bersedia tidak menikah selama CPNS",
         "lain": [
           "Memiliki BPJS Kesehatan aktif",
-          "Bersedia ditempatkan di seluruh Indonesia atau negara lain yang ditentukan BIN",
-          "Sebagian formasi punya syarat tambahan (jenis kelamin, TOEFL ≥ 500, sertifikat/pengalaman) di kolom Persyaratan Khusus lampiran pengumuman"
+          "Bersedia ditempatkan di seluruh Indonesia atau negara lain yang ditentukan BIN"
         ]
-      }
+      },
+      "catatan": "Syarat per formasi (jenis kelamin, TOEFL, sertifikat, pengalaman) dipetakan dari kolom Persyaratan Khusus lampiran pengumuman ke ID formasi SSCASN.",
+      "aturan": [
+        {
+          "id": [
+            "009629df-71d9-4bac-bf95-c28399d6f81e",
+            "02ec5275-31e0-42bb-ab74-c914c6ed1216",
+            "09693564-c413-4baf-91a2-e8be6aa9acb9",
+            "0a3c55da-222b-4eb4-a2b0-b0b67daf4e35",
+            "0ce07d1f-c2d1-4a39-a1b8-819b829a42f7",
+            "151115ca-4d46-4c42-97d8-d740962c4c58",
+            "15454826-e584-486e-ad9d-c22d242d8c23",
+            "166c5b32-4a4d-4344-8508-5bd977783c2d",
+            "1ede5c68-1806-49f5-904f-ca23f6b781b2",
+            "2146cd17-529b-43ba-9aa0-741a66b3cd0b",
+            "215adae3-bfb2-4c10-813c-ec6ef5f02046",
+            "27e470a0-b68e-49da-9a8d-567a9d26e9e2",
+            "2e709231-b3fd-499f-b19e-d870bdc2e0be",
+            "30bb66ed-90b8-423b-a3c4-497e6655aa22",
+            "32782375-a816-4aff-9b5e-35e04fc892e7",
+            "3557ea81-a395-43ce-8e39-89186eae88b9",
+            "36d02600-cf56-4692-987d-cb8e09da051f",
+            "3a63de53-75ff-4ea3-8709-d3ee3d59f733",
+            "3b6a4dfb-06bf-4236-85b3-1542b2c73d80",
+            "3d42706f-e9fe-41ee-a436-937c7a7210a5",
+            "4d27faee-d61f-4a55-812b-4bf5c8acf8f5",
+            "4ec0c351-5dcf-4189-adad-132f1664b488",
+            "515b4916-df08-4705-8416-161118c88671",
+            "55480514-15b7-40ce-940e-b50b842df87d",
+            "56f148ee-8b52-4b01-bff2-6819e6a5def2",
+            "5a2d4b40-3981-47d7-b07a-7a374a795de2",
+            "5dc84b7c-2f41-4c02-91e1-f7fd4476fc3d",
+            "64bc2bd8-d280-4a0f-bd40-2604b6c5eb34",
+            "6dd97a0f-ec2c-4430-aa9a-0d9ef9438dfc",
+            "6e2599de-a98e-4eb5-ae0e-ce0c7d0ee1eb",
+            "75627af8-853f-4257-9f07-d5aa03e35709",
+            "78da70f9-06b8-44ed-a1fb-dc5bf4e534a4",
+            "79f8101f-87e5-4909-9b14-aa461343dced",
+            "7c4c10ac-5a3b-438e-8eb2-b7d011a4ef68",
+            "7cdddb3b-c542-4175-be4e-972dac01ff7f",
+            "7e96160a-b4c7-4039-aaab-1838ddad0b69",
+            "7f3428fa-b498-4b90-b1df-86685914684a",
+            "7f648cfe-2e13-4d5c-a45d-c020f7e7588a",
+            "8062b72b-69c4-4f92-9b20-36539fe5abde",
+            "823cce67-bca1-4f0c-82e1-9e4d55d639d8",
+            "832a1732-af19-4505-ad7d-8bdd3d23e327",
+            "835ff40d-4cee-45ab-b9de-7d78b2e0c44a",
+            "8513b057-4379-44d4-8149-0597f9cd18c3",
+            "882da134-3134-475a-80a3-ee4e0c09e472",
+            "88d48235-e5a9-440a-97a4-acd9136ba210",
+            "8be4e762-c7bc-4802-b2c9-d026d5ebb4a5",
+            "8c73d3d7-4cf0-43da-be3f-0a4f0755f56d",
+            "908aa7bd-6009-4771-9f51-4448c8206a82",
+            "90e54e4d-b055-4f57-93c9-08fba392556c",
+            "94aefcad-ca02-4d39-b462-86220f893d3a",
+            "95e0f2af-300f-4365-918b-e79d64fe4156",
+            "96f1a4c1-2a4f-43ad-b114-60acca109eaa",
+            "9a35fffb-9db1-4be3-abca-4706954e25a4",
+            "9b598c03-90e6-479f-b74b-06f060c2232b",
+            "9c335164-f3c9-488d-a06a-4588eb0e3f8e",
+            "a20a4a1d-ee6a-4527-8f55-649557b93a49",
+            "a68190b1-17e9-4133-b29c-cc79be856f74",
+            "a7577b61-9a1d-4282-838f-836ea2f8dcbd",
+            "ab3c962f-28af-4c36-ad6b-9078164a950e",
+            "ac2987d2-3a61-4a27-9f84-15e1b41a3cb8",
+            "acc189f2-6999-4a33-8685-44ed0083e120",
+            "aea53a17-20df-4d11-ab8f-94a39c5acbf3",
+            "b0999b3e-7e3c-4937-9682-5ec06e2cff52",
+            "b0d8d840-c534-4863-a6a8-608af0400924",
+            "b53e0f29-c54a-4048-b8a4-80259292f480",
+            "b5885fd2-1bc0-42fa-8289-b2c7e868cb11",
+            "b9f23bea-2e5e-4161-bf8a-6f02a6e9da3e",
+            "ba6e30ab-f065-4daa-8f95-3eb4703c1a86",
+            "bb29b047-eae6-493f-b3f7-8f65275be434",
+            "bf63f1ba-ee38-4841-ab61-b4c0feb0d9fd",
+            "c71783fa-8587-437f-bb41-fb55548c9087",
+            "c8f00759-0f4b-4409-aa9a-bfd7af2626a6",
+            "cb63ab67-52c3-4ea1-bab0-9d76eaa28a4e",
+            "d38c5ed8-df30-49d9-a322-5d5db7c0ca87",
+            "d605584f-72f7-4f56-8287-0526dfb77481",
+            "da461b30-21c4-4e52-82d3-4c7e74ecb7c3",
+            "dee07812-c63f-4067-a3d6-c2947cc0ea11",
+            "e0cb6380-b612-466c-8b78-b00cb959ee95",
+            "e2b730e6-63a1-4a3a-8e6d-979c5ac4a43c",
+            "e4d7dcb4-8c4c-4ff1-b9d7-0e6eaac3cf2a",
+            "e51be1a8-a9ba-4e36-883e-b3a10dc01bd5",
+            "e6d96f71-9890-488a-ac00-2e65f7dce78c",
+            "eb3cb3ba-65c8-4ef3-9dab-10954703c5b6",
+            "eeab167b-231c-4f8e-a91c-dc48e151637b",
+            "ef3fe9ea-6ed2-46c1-b346-1359738ede1e",
+            "f2a09066-865e-47f5-91da-0f350e15ef97",
+            "f73ad7e9-87d6-48fe-803b-1fbe72c8fd6c",
+            "f755aac9-2a01-4f3b-b59e-b9a9f4d48263",
+            "fa20c276-c0de-4db6-b138-41cfdc25c185"
+          ],
+          "jenis_kelamin": "Khusus laki-laki"
+        },
+        {
+          "id": [
+            "07510757-00cf-4daf-a876-7b8d47d2954f",
+            "19039caf-5f64-431f-a58b-653d31e192e0",
+            "2294333e-4bfa-42f6-aab0-046d9cbffdc5",
+            "366d6a63-e622-428d-85cc-49406c657ea7",
+            "4a89ee7f-d0dd-491b-85d2-ed68a4110676",
+            "6a3e0883-6838-4430-b20a-2cd171979be9",
+            "93d584db-486a-4ec8-983b-a23693e31eaf",
+            "c6fc4cf1-70d7-447a-8d96-445bb3adf11a",
+            "e438a589-e787-404e-bb48-8315e1508801",
+            "e7fe6765-440c-4006-b844-f613162988ab",
+            "ec18f8ac-6c86-4e04-8e2c-a0e496a26f9c",
+            "f5b18a09-8f71-4d12-9f27-ec74f5c0040d",
+            "f8260a7d-9bf9-44bb-a743-04196febef5a"
+          ],
+          "jenis_kelamin": "Khusus perempuan"
+        },
+        {
+          "id": [
+            "0abc716d-05fa-4cbb-9813-d0f651370055",
+            "38ecd59f-977b-47a0-a2ae-896974cd1ca5",
+            "67182c8b-61ea-4aad-a344-6da9eec3c1fe",
+            "8cf82c93-8478-4a76-8773-e06ae1f0261d",
+            "9bd88e89-e47d-455f-8bef-2801ec0ed04d",
+            "a0fdbee8-5d1a-4f05-be58-3b41ec208c24",
+            "ca6f9569-08eb-43c1-a7d5-39641b71fcca",
+            "ef9225ad-bb78-4a62-9280-658144394d7e"
+          ],
+          "bahasa": "TOEFL ≥ 500 (dibuktikan sertifikat); menguasai bahasa asing lain (level intermediate)",
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Menguasai MS Word, Excel, dan PowerPoint"
+          ]
+        },
+        {
+          "id": [
+            "6b67851d-71b5-4466-8343-8ee86a30fb12",
+            "75a185f7-a1d7-406d-9bc5-244f549b7f0f",
+            "84af0b76-2e40-45ba-a2b8-707381675f42",
+            "e1d0c5a1-bf2a-42cc-9acc-0ddd531dee5f"
+          ],
+          "lain": [
+            "Keterampilan administrasi, penulisan ilmiah, dan analisis data"
+          ]
+        },
+        {
+          "id": [
+            "0530526e-1355-4a9a-a743-94c515fdb733",
+            "49278836-c4e1-42a4-9818-07fb124090b5",
+            "7941ea08-a0af-46d7-83fe-1a517b40b022"
+          ],
+          "bahasa": "TOEFL ≥ 500 (dibuktikan sertifikat); menguasai bahasa asing lain (level intermediate)",
+          "jenis_kelamin": "Khusus perempuan",
+          "lain": [
+            "Menguasai MS Word, Excel, dan PowerPoint"
+          ]
+        },
+        {
+          "id": [
+            "dc17ad5c-8202-4324-bf83-bd1a2e295aa3",
+            "df3cdd0b-4668-4402-bc69-f5bc6197012a"
+          ],
+          "akreditasi": "Prodi terakreditasi Unggul",
+          "lain": [
+            "Pengalaman kerja/magang min. 1 tahun (surat keterangan)"
+          ]
+        },
+        {
+          "id": [
+            "40c4da3e-8eb9-4867-80c8-ee4c04aef434",
+            "95a506f2-939b-40f2-9e51-adca1cacd960"
+          ],
+          "akreditasi": "Prodi terakreditasi Unggul",
+          "lain": [
+            "Pengurus organisasi kemahasiswaan/kepemudaan (dibuktikan sertifikat)"
+          ]
+        },
+        {
+          "id": [
+            "82500074-f43e-4567-b8c2-f6c9fa8ddfe6",
+            "f2bb86d1-7fce-4947-8d83-45b968c76416"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Kemampuan fotografi serta editing foto dan video"
+          ]
+        },
+        {
+          "id": [
+            "1f319c5b-4206-4a99-850c-0eb7ea30b411",
+            "de1bcc61-f184-4ecc-9694-79d77849a4f2"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Memiliki perjanjian kontrak kerja dengan BIN",
+            "Pengalaman kerja di bidang SDM (surat keterangan)"
+          ]
+        },
+        {
+          "id": [
+            "458c261e-08b0-43a3-90ac-19a60abe9d4c",
+            "86902271-0aa0-49e0-819d-7286f7b150d0"
+          ],
+          "lain": [
+            "Nilai tambah: juara kompetisi data analytics/visualisation (sertifikat)"
+          ],
+          "sertifikat": [
+            "Sertifikasi data analytics"
+          ]
+        },
+        {
+          "id": [
+            "3a53bc3e-f6fd-47fa-905a-500c267144f4",
+            "c7291e2a-729b-42fd-9b43-fc48461f6ca7"
+          ],
+          "lain": [
+            "Pengalaman kerja/magang min. 1 tahun (surat keterangan)"
+          ]
+        },
+        {
+          "id": [
+            "f42365f0-4ba4-4b2f-b102-d1212f1cbf71"
+          ],
+          "akreditasi": "Prodi terakreditasi Unggul",
+          "lain": [
+            "Pengalaman kerja min. 1 tahun (surat keterangan kerja)"
+          ]
+        },
+        {
+          "id": [
+            "a525c382-e528-4f49-8b0e-1964cc18572e"
+          ],
+          "bahasa": "TOEFL ≥ 500 (dibuktikan sertifikat)",
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Memiliki perjanjian kontrak kerja dengan BIN"
+          ]
+        },
+        {
+          "id": [
+            "005a54f8-f266-4142-8d24-fce213d81d26"
+          ],
+          "bahasa": "TOEFL ≥ 500 (dibuktikan sertifikat)",
+          "lain": [
+            "Pengurus organisasi kemahasiswaan/kepemudaan (dibuktikan sertifikat)"
+          ]
+        },
+        {
+          "id": [
+            "23ab54d2-8db8-4b3b-9808-ffeae2b5ff0b"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Diutamakan berpengalaman kerja di sektor konstruksi"
+          ]
+        },
+        {
+          "id": [
+            "21db0d34-9d8c-4333-8759-1c2fe5d83ff2"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Kemampuan administrasi perkantoran dan multimedia"
+          ]
+        },
+        {
+          "id": [
+            "ffaa8b6a-c7ab-4fff-9266-bb5f8a818d60"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Kemampuan fotografi/videografi, desain, dan editing"
+          ]
+        },
+        {
+          "id": [
+            "baeffa71-56b0-4548-bd4b-26676de89950"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Keterampilan administrasi dan mengemudi"
+          ]
+        },
+        {
+          "id": [
+            "cde888ea-41ca-4221-ba53-5c1b0fa5c570"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Keterampilan administrasi, desain, dan editing"
+          ]
+        },
+        {
+          "id": [
+            "a590eb3a-797b-4adb-8533-596034282147"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Keterampilan administrasi, ekonomi, penulisan ilmiah, dan analisis data"
+          ]
+        },
+        {
+          "id": [
+            "95030103-613d-4648-9fc3-29a8b73c32f6"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Memiliki perjanjian kontrak kerja dengan BIN"
+          ],
+          "sertifikat": [
+            "Sertifikat pelatihan administrasi hukum dasar"
+          ]
+        },
+        {
+          "id": [
+            "03814d13-19e0-4f5e-b7a0-cea355d9472c"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "lain": [
+            "Memiliki perjanjian kontrak kerja dengan BIN"
+          ],
+          "sertifikat": [
+            "Sertifikat pelatihan administrasi keuangan"
+          ]
+        },
+        {
+          "id": [
+            "87d8e224-566a-4edc-ac76-89e719c2f4cb"
+          ],
+          "jenis_kelamin": "Khusus laki-laki",
+          "sertifikat": [
+            "Sertifikat ATLS dan ACLS"
+          ],
+          "str": "STR aktif"
+        },
+        {
+          "id": [
+            "85edebed-ca65-419f-a5d7-81c64bf0d964"
+          ],
+          "jenis_kelamin": "Khusus perempuan",
+          "lain": [
+            "Memiliki perjanjian kontrak kerja dengan BIN"
+          ],
+          "sertifikat": [
+            "Sertifikasi auditor dasar"
+          ]
+        },
+        {
+          "id": [
+            "a73f3896-d45f-4911-82e9-42a9618acb7b"
+          ],
+          "jenis_kelamin": "Khusus perempuan",
+          "lain": [
+            "Memiliki perjanjian kontrak kerja dengan BIN"
+          ]
+        },
+        {
+          "id": [
+            "3314ad7d-959e-4813-aeec-85b8b7401fde"
+          ],
+          "jenis_kelamin": "Khusus perempuan",
+          "sertifikat": [
+            "Sertifikat BCTLS"
+          ],
+          "str": "STR aktif"
+        },
+        {
+          "id": [
+            "f96431e8-a2ae-4c8c-88f8-0873708c1638"
+          ],
+          "jenis_kelamin": "Khusus perempuan",
+          "str": "STR aktif"
+        },
+        {
+          "id": [
+            "705efcac-c046-4362-bc25-1be47027332b"
+          ],
+          "lain": [
+            "Kemampuan pengembangan aplikasi dan tata kelola database"
+          ]
+        },
+        {
+          "id": [
+            "2daf91cb-fba4-44b8-97b9-798e30c3bf65"
+          ],
+          "lain": [
+            "Keterampilan administrasi dan mengemudi"
+          ]
+        },
+        {
+          "id": [
+            "18391f10-935e-4747-80ec-685d2e3fd964"
+          ],
+          "lain": [
+            "Keterampilan administrasi"
+          ]
+        },
+        {
+          "id": [
+            "1f75ebf2-8d4b-49d6-b1c3-94164a0c25c4"
+          ],
+          "lain": [
+            "Keterampilan medis, penulisan ilmiah, dan analisis data"
+          ]
+        },
+        {
+          "id": [
+            "474b347f-7419-4b7c-a168-0195763c0db1"
+          ],
+          "lain": [
+            "Konsentrasi bidang hukum perdata"
+          ]
+        },
+        {
+          "id": [
+            "19ba9202-bc69-4a9f-a293-6f6ce49a15aa"
+          ],
+          "lain": [
+            "Konsentrasi manajemen rantai pasok (supply chain management)"
+          ]
+        },
+        {
+          "id": [
+            "591aa194-801c-45e4-8a78-66ca5518b32c"
+          ],
+          "lain": [
+            "Pengalaman kerja di bidang humas/sosial humaniora (surat keterangan)"
+          ]
+        },
+        {
+          "id": [
+            "af3200e5-b095-48ad-adc4-ac00bb5a8ff7"
+          ],
+          "lain": [
+            "Pengalaman kerja di bidang multimedia/broadcasting/desain grafis (surat keterangan)"
+          ]
+        },
+        {
+          "id": [
+            "00fd7292-37ac-43c7-bf25-398e843d635e"
+          ],
+          "sertifikat": [
+            "Sertifikasi kemampuan bahasa Arab"
+          ]
+        }
+      ]
     },
     {
       "ins": "Badan Pemeriksa Keuangan",
@@ -399,7 +842,7 @@
             "Kapal"
           ],
           "sertifikat": [
-            "BST atau BST-F; sebagian kelas wajib minimal ANKAPIN II/ATKAPIN II (lihat dokumen unggahan)"
+            "Sertifikat BST (Basic Safety Training) atau BST-F (Basic Safety Training Fisheries)"
           ],
           "tb_pria": 160,
           "tb_wanita": 160,
@@ -407,6 +850,27 @@
           "buta_warna": "Tidak buta warna (surat RS pemerintah atau klinik rekomendasi Kemenhub)",
           "fisik_lain": [
             "Tidak punya riwayat penyakit jantung, operasi besar, dan asma"
+          ]
+        },
+        {
+          "jab": [
+            "=Juru Mudi Kapal Kelas II",
+            "=Juru Mudi Kapal Kelas III",
+            "=Kelasi Kapal Kelas I",
+            "=Kelasi Kapal Kelas II"
+          ],
+          "sertifikat": [
+            "Sertifikat ANKAPIN minimal ANKAPIN II"
+          ]
+        },
+        {
+          "jab": [
+            "=Juru Minyak Kapal Kelas I",
+            "=Juru Minyak Kapal Kelas II",
+            "=Masinis III Kapal Kelas II"
+          ],
+          "sertifikat": [
+            "Sertifikat ATKAPIN minimal ATKAPIN II"
           ]
         },
         {
