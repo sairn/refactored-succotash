@@ -298,6 +298,7 @@ def page(title, desc, path, h1, body, crumbs, date_mod, extra_ld=None):
 <h1>{esc(h1)}</h1>
 {body}
 </main>
+<script>document.querySelectorAll('a.brand,nav.crumbs a[href="/"]').forEach(function(a){{a.addEventListener("click",function(){{try{{sessionStorage.setItem("cpns_fresh_home","1")}}catch(e){{}}}})}})</script>
 <footer><div class="wrap">Data publik SSCASN BKN, diperbarui {esc(date_mod)}. CPNS Radar 2026 bukan situs resmi pemerintah; selalu pastikan persyaratan di <a href="https://sscasn.bkn.go.id" rel="noopener">sscasn.bkn.go.id</a>.</div></footer>
 </body>
 </html>

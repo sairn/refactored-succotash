@@ -15,6 +15,7 @@ fetch_formasi_cpns.py
 deploy_cloudflare.ps1
 wrangler.toml
 schema_d1.sql
+schema_d1_tryout.sql
 *.bat
 *.md
 !README.md
@@ -23,3 +24,6 @@ schema_d1.sql
 __pycache__/
 *.pyc
 .DS_Store
+
+# Prototipe tryout & bank soal berbayar (jangan bocor ke repo publik)
+prototype_tryout/
