@@ -23,6 +23,11 @@ jabatan, jenjang, status: optimal|belum_optimal|nol}] }. Formasi SSCASN dicocokk
 satker (segmen ke-3 lok, atau segmen ke-2 untuk unit setingkat Pusat) + jabatan/jenjang; jabatan di
 luar kelompok kehutanan masuk kolom "Jabatan Lainnya Non Bidang Kehutanan".
 
+Format angka pelamar per sel (melengkapi entri keterisian yang sudah ada, --jenis angka_pelamar):
+{ metadata:{data_per, sumber, sumber_url}, daftar_angka_pelamar:[{unit_organisasi, satker, jabatan,
+jenjang, formasi, pelamar}] }. Disimpan sebagai entry["angka_pelamar"] tanpa mengubah status
+keterisian; tetap dipertahankan (dipetakan ulang) saat status keterisian diperbarui.
+
 Snapshot lama instansi yang sama dipindah ringkasannya ke "riwayat" sehingga tren
 antar-update tetap tercatat. Hanya memakai stdlib Python.
 """
@@ -167,7 +172,7 @@ def main():
     ap.add_argument("--singkatan", required=True)
     ap.add_argument("--data-per", required=True, help="YYYY-MM-DD (tanggal posting sumber)")
     ap.add_argument("--judul", default="")
-    ap.add_argument("--jenis", default="formasi_sepi", choices=["formasi_sepi", "semua_formasi", "keterisian"])
+    ap.add_argument("--jenis", default="formasi_sepi", choices=["formasi_sepi", "semua_formasi", "keterisian", "angka_pelamar"])
     ap.add_argument("--data-jam", default="", help="jam data menurut sumber, mis. '20.00 WIB'")
     args = ap.parse_args()
 
@@ -176,6 +181,8 @@ def main():
     with open(args.rekap, encoding="utf-8") as f:
         rekap = json.load(f)
     meta = rekap.get("metadata") or {}
+    if rekap.get("daftar_angka_pelamar"):
+        return main_angka_pelamar(args, rekap, meta)
     if rekap.get("daftar_keterisian"):
         return main_keterisian(args, rekap, meta)
     rows = rekap.get("daftar_formasi") or []
@@ -326,7 +333,98 @@ def main_keterisian(args, rekap, meta):
         "kolom": kolom,
         "sel": sel,
     }
+    old = load_entry(args.key)
+    if old and old.get("angka_pelamar"):
+        entry["angka_pelamar"] = remap_angka(old, entry)
     save_entry(args, entry)
+
+
+def load_entry(key):
+    if not os.path.exists(OUT_PATH):
+        return None
+    with open(OUT_PATH, encoding="utf-8") as f:
+        store = json.load(f)
+    return next((e for e in store["instansi"] if e.get("key") == key), None)
+
+
+def remap_angka(old, entry):
+    """Petakan ulang indeks angka_pelamar dari entri lama ke urutan satker/kolom entri baru."""
+    ap = dict(old["angka_pelamar"])
+    s_new = {norm(s[0]): i for i, s in enumerate(entry["satker"])}
+    k_new = {(k[0], k[1]): i for i, k in enumerate(entry["kolom"])}
+    sel = []
+    for si, ki, f, p in ap["sel"]:
+        a = s_new.get(norm(old["satker"][si][0]))
+        b = k_new.get(tuple(old["kolom"][ki]))
+        if a is not None and b is not None:
+            sel.append([a, b, f, p])
+    if len(sel) != len(ap["sel"]):
+        print(f"PERINGATAN: {len(ap['sel']) - len(sel)} sel angka_pelamar lama tidak bisa dipetakan ulang")
+    ap["sel"] = sel
+    return ap
+
+
+def main_angka_pelamar(args, rekap, meta):
+    """Tempel angka formasi & pelamar per (satker, jabatan, jenjang) ke entri keterisian yang ada."""
+    entry = load_entry(args.key)
+    if not entry or entry.get("jenis") != "keterisian":
+        sys.exit(f"Entri keterisian '{args.key}' belum ada. Masukkan dulu rekap status keterisiannya.")
+    cells = rekap["daftar_angka_pelamar"]
+    bad = [c for c in cells if not c.get("satker") or not isinstance(c.get("formasi"), int) or not isinstance(c.get("pelamar"), int)]
+    if bad:
+        sys.exit(f"{len(bad)} sel angka pelamar tidak valid, contoh: {bad[0]}")
+
+    s_idx = {norm(s[0]): i for i, s in enumerate(entry["satker"])}
+    k_idx = {(k[0], k[1]): i for i, k in enumerate(entry["kolom"])}
+    ins_items = [it for it in load_mirror_items() if it.get("ins") == entry["instansi"]]
+    kuota = {}
+    for it in ins_items:
+        seg = [x.strip() for x in str(it.get("lok") or "").split("|")]
+        sat = next((s_idx[norm(x)] for x in seg[2:3] + seg[1:2] if norm(x) in s_idx), None)
+        if sat is None:
+            continue
+        fam, jen = classify_jabatan(it.get("jab"))
+        kuota[(sat, fam, jen)] = kuota.get((sat, fam, jen), 0) + int(it.get("jml") or 0)
+
+    sel, missing, beda = [], [], []
+    for c in cells:
+        f, p = c["formasi"], c["pelamar"]
+        if f == 0 and p == 0:
+            continue
+        si = s_idx.get(norm(c["satker"]))
+        ki = k_idx.get((c["jabatan"], c.get("jenjang") or ""))
+        if si is None or ki is None:
+            missing.append(c)
+            continue
+        if kuota.get((si, c["jabatan"], c.get("jenjang") or ""), 0) != f:
+            beda.append((c["satker"], c["jabatan"], c.get("jenjang"), f, kuota.get((si, c["jabatan"], c.get("jenjang") or ""), 0)))
+        sel.append([si, ki, f, p])
+    tot_f = sum(x[2] for x in sel)
+    tot_p = sum(x[3] for x in sel)
+    print(f"{entry['instansi']}: {len(sel)} sel angka pelamar, {tot_f:,} formasi, {tot_p:,} pelamar")
+    print(f"  sel tidak ditemukan di entri: {len(missing)}; formasi beda dengan kuota SSCASN: {len(beda)}")
+    for c in missing[:5]:
+        print(f"    tidak ditemukan: {c}")
+    for b in beda[:5]:
+        print(f"    beda kuota: {b}")
+
+    entry["angka_pelamar"] = {
+        "data_per": args.data_per,
+        "data_jam": args.data_jam,
+        "direkap": date.today().isoformat(),
+        "sumber": meta.get("sumber") or "",
+        "sumber_url": meta.get("sumber_url") or "",
+        "total_formasi": tot_f,
+        "total_pelamar": tot_p,
+        "sel": sel,
+    }
+    with open(OUT_PATH, encoding="utf-8") as f:
+        store = json.load(f)
+    store["instansi"] = [entry if e.get("key") == args.key else e for e in store["instansi"]]
+    store["updated_at"] = date.today().isoformat()
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(store, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Tersimpan: {OUT_PATH} ({os.path.getsize(OUT_PATH):,} byte)")
 
 
 if __name__ == "__main__":
