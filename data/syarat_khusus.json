@@ -1,0 +1,497 @@
+{
+  "versi": "2026-12-15",
+  "judul": "Syarat khusus per instansi dari pengumuman resmi CPNS 2026",
+  "keterangan": "Ditranskrip manual dari pengumuman/lampiran resmi tiap instansi (arsip lokal 'FORMASI CPNS 2026'). Nilai di 'umum' berlaku untuk seluruh formasi instansi (kebutuhan umum); 'aturan' menimpa/menambah nilai untuk jabatan, jenjang, lokasi, atau program studi tertentu. Kunci pencocokan: jab/grp/lok/pend = daftar potongan teks (tanpa beda huruf besar-kecil, cukup salah satu cocok); bila lebih dari satu kunci diisi, semuanya harus cocok. '@NAKES' = kelompok jabatan tenaga kesehatan. Nilai null menghapus syarat dari 'umum'. Batas usia tidak dicatat di sini karena sudah ada di data SSCASN (umin/umax).",
+  "kelompok": {
+    "NAKES": [
+      "dokter", "apoteker", "perawat ahli", "perawat terampil", "perawat pelaksana", "bidan ahli", "bidan terampil", "bidan pelaksana", "nutrisionis", "perekam medis", "radiografer",
+      "fisioterapis", "terapis gigi", "laboratorium kesehatan", "sanitasi", "promosi kesehatan",
+      "elektromedis", "epidemiolog", "psikolog klinis", "fisikawan medis", "administrator kesehatan",
+      "penata anestesi", "pembimbing kesehatan kerja", "entomolog", "refraksionis", "okupasi",
+      "terapis wicara", "ortotis", "transfusi darah", "perawat gigi", "teknisi gigi", "akupunktur",
+      "pranata laboratorium kesehatan", "tenaga kesehatan", "kesehatan masyarakat"
+    ]
+  },
+  "kolom": {
+    "ipk": "IPK minimal (skala 4) untuk kebutuhan umum lulusan D-III ke atas",
+    "ipk_ket": "Rincian IPK per jenis kebutuhan/jenjang",
+    "nilai_slta": "Syarat nilai bagi lulusan SLTA/sederajat",
+    "akreditasi": "Syarat akreditasi perguruan tinggi/prodi",
+    "tb_pria": "Tinggi badan minimal pria (cm)",
+    "tb_wanita": "Tinggi badan minimal wanita (cm)",
+    "tb_ket": "Keterangan tinggi/berat badan",
+    "bmi": "Rentang Body Mass Index / IMT",
+    "buta_warna": "Ketentuan buta warna",
+    "mata": "Ketentuan kacamata/penglihatan",
+    "tato": "Ketentuan tato/tindik",
+    "menikah": "Ketentuan status pernikahan",
+    "bahasa": "Sertifikat bahasa minimal",
+    "str": "Surat Tanda Registrasi (tenaga kesehatan)",
+    "sertifikat": "Sertifikat keahlian/kompetensi wajib",
+    "ikatan": "Larangan pindah/ikatan masa kerja",
+    "fisik_lain": "Syarat kesehatan/fisik lain",
+    "lain": "Syarat khusus lain"
+  },
+  "instansi": [
+    {
+      "ins": "Badan Gizi Nasional",
+      "singkatan": "BGN",
+      "sumber": "Pengumuman Seleksi CPNS Badan Gizi Nasional TA 2026",
+      "dokumen": "Formasi BGN.pdf",
+      "umum": {
+        "ipk": 3.0,
+        "ipk_ket": "IPK ≥ 3,00; kebutuhan khusus penyandang disabilitas & Putra/Putri Papua ≥ 2,75",
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi pada saat kelulusan",
+        "ikatan": "Tidak mengajukan pindah antarsatuan kerja BGN maupun pindah instansi minimal 5 tahun sejak CPNS",
+        "lain": ["Bersedia ditempatkan pada unit penempatan sesuai formasi yang dilamar"]
+      },
+      "formasi_khusus": "Cum laude: minimal S-1/D-IV dengan predikat dengan pujian."
+    },
+    {
+      "ins": "Badan Intelijen Negara",
+      "singkatan": "BIN",
+      "sumber": "Pengumuman PENG-01/PANSEL CPNS/XI/2026 Badan Intelijen Negara",
+      "dokumen": "Formasi BIN.pdf",
+      "umum": {
+        "ipk": 3.3,
+        "ipk_ket": "Lulusan PTN atau PTS terakreditasi Unggul: IPK ≥ 3,30; PTS selain Unggul: IPK ≥ 3,50",
+        "nilai_slta": "Rata-rata nilai ijazah ≥ 90 (ijazah reguler, bukan Paket C)",
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi saat kelulusan",
+        "tb_pria": 160,
+        "tb_wanita": 155,
+        "tb_ket": "Dengan berat badan ideal",
+        "buta_warna": "Tidak buta warna",
+        "mata": "Bila berkacamata, maksimal +/− 1,0",
+        "tato": "Tidak bertato/bekas tato; pria tidak bertindik, wanita tindik hanya di telinga (kecuali karena agama/adat)",
+        "menikah": "Belum pernah menikah dan bersedia tidak menikah selama CPNS",
+        "lain": [
+          "Memiliki BPJS Kesehatan aktif",
+          "Bersedia ditempatkan di seluruh Indonesia atau negara lain yang ditentukan BIN",
+          "Sebagian formasi punya syarat tambahan (jenis kelamin, TOEFL ≥ 500, sertifikat/pengalaman) di kolom Persyaratan Khusus lampiran pengumuman"
+        ]
+      }
+    },
+    {
+      "ins": "Badan Pemeriksa Keuangan",
+      "singkatan": "BPK",
+      "sumber": "Pengumuman Pengadaan CPNS Badan Pemeriksa Keuangan TA 2026",
+      "dokumen": "Formasi BPK.pdf",
+      "umum": {
+        "ipk": 3.0,
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan",
+        "lain": ["Bersedia ditempatkan di seluruh wilayah Indonesia"]
+      }
+    },
+    {
+      "ins": "Badan Pengawasan Keuangan dan Pembangunan",
+      "singkatan": "BPKP",
+      "dokumen": "BPKP Rincian Jabatan.pdf",
+      "tanpa_pengumuman": "Arsip resmi BPKP hanya memuat rincian jabatan dan alokasi unit kerja, belum memuat persyaratan khusus."
+    },
+    {
+      "ins": "Badan Pusat Statistik",
+      "singkatan": "BPS",
+      "sumber": "Pengumuman Seleksi Pengadaan CPNS Badan Pusat Statistik TA 2026",
+      "dokumen": "BPS/Pengumuman BPS.pdf",
+      "umum": {
+        "ipk": 2.75,
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi pada saat kelulusan"
+      }
+    },
+    {
+      "ins": "Badan Siber dan Sandi Negara",
+      "singkatan": "BSSN",
+      "sumber": "Pengumuman Seleksi CPNS Badan Siber dan Sandi Negara TA 2026",
+      "dokumen": "Formasi BSSN.pdf",
+      "umum": {
+        "nilai_slta": "Nilai rapor Matematika dan Bahasa Inggris masing-masing ≥ 80,00 pada semester I–VI",
+        "buta_warna": "Tidak buta warna, baik parsial maupun total",
+        "ikatan": "Tidak mengajukan pindah dengan alasan pribadi minimal 5 tahun sejak diangkat PNS",
+        "lain": [
+          "Bersedia ditempatkan pada unit kerja dengan pola piket 24/7, termasuk hari libur",
+          "Bersedia ditempatkan di seluruh Indonesia atau negara lain"
+        ]
+      }
+    },
+    {
+      "ins": "Kejaksaan Republik Indonesia",
+      "singkatan": "Kejaksaan",
+      "sumber": "Pengumuman Seleksi Penerimaan CPNS Kejaksaan RI TA 2026",
+      "dokumen": "Formasi KEJAGUNG.pdf",
+      "umum": {
+        "ipk": 3.0,
+        "ipk_ket": "Kebutuhan umum ≥ 3,00; disabilitas & Putra/Putri Papua ≥ 2,75; cum laude wajib berpredikat dengan pujian",
+        "akreditasi": "PT & prodi minimal B/Sangat Baik (cum laude: A/Unggul; Putra/Putri Papua: terakreditasi)",
+        "tb_pria": 160,
+        "tb_wanita": 155,
+        "tb_ket": "Tidak berlaku untuk formasi disabilitas",
+        "buta_warna": "Tidak buta warna, parsial maupun total",
+        "tato": "Tidak bertato; pria juga tidak bertindik",
+        "fisik_lain": ["Tidak cacat fisik dan mental (kecuali formasi disabilitas derajat 1–2)"],
+        "bahasa": "S-1/D-IV/S-2/Profesi: TOEFL PBT/Prediction ≥ 450, TOEFL iBT ≥ 45, CBT ≥ 131, IELTS ≥ 5.0, atau TOEIC ≥ 440",
+        "ikatan": "Tidak mengajukan pindah antarsatker/instansi minimal 5 tahun sejak CPNS",
+        "lain": ["Bersedia ditempatkan di seluruh Indonesia atau negara lain yang ditentukan Kejaksaan"]
+      },
+      "aturan": [
+        {
+          "grp": ["Diploma III"],
+          "bahasa": "D-III: TOEFL PBT/Prediction ≥ 400, TOEFL iBT ≥ 32, CBT ≥ 97, IELTS ≥ 4.5, atau TOEIC ≥ 350"
+        },
+        {
+          "jab": ["Jaksa", "Sandiman"],
+          "bmi": "18,5 – 25"
+        },
+        {
+          "jab": ["Jaksa"],
+          "menikah": "Belum pernah menikah dan bersedia tidak menikah sampai diangkat menjadi PNS"
+        },
+        {
+          "jab": ["Pranata Komputer", "@NAKES"],
+          "bmi": "18,5 – 28"
+        }
+      ]
+    },
+    {
+      "ins": "Kementerian Agama",
+      "singkatan": "Kemenag",
+      "sumber": "Pengumuman 1/SJ/KP.00.1/Peng/11/2026 Kementerian Agama",
+      "dokumen": "KEMENAG/Pengumuman KEMENAG.pdf",
+      "umum": {
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan",
+        "sertifikat": ["Sertifikasi keahlian yang masih berlaku bagi jabatan yang mempersyaratkan"],
+        "ikatan": "Tidak mengajukan pindah antar unit kerja maupun instansi minimal 5 tahun sejak CPNS"
+      },
+      "aturan": [
+        {
+          "lok": ["Universitas Islam Internasional Indonesia"],
+          "bahasa": "Wajib IELTS ≥ 7.0 / TOEFL iBT ≥ 94 / TOEFL ITP ≥ 600 / PTE Academic ≥ 65",
+          "lain": ["Diutamakan lulusan perguruan tinggi luar negeri"]
+        }
+      ]
+    },
+    {
+      "ins": "Kementerian Hak Asasi Manusia",
+      "singkatan": "KemenHAM",
+      "sumber": "Pengumuman Seleksi Pengadaan CPNS Kementerian HAM TA 2026",
+      "dokumen": "Formasi KemenHAM.pdf",
+      "umum": {
+        "ipk": 2.75,
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan",
+        "lain": ["Surat keterangan sehat & bebas NAPZA diunggah saat pengisian DRH setelah lulus akhir"]
+      }
+    },
+    {
+      "ins": "Kementerian Hukum",
+      "singkatan": "Kemenkum",
+      "sumber": "Pengumuman Seleksi Pengadaan CPNS Kementerian Hukum TA 2026",
+      "dokumen": "Formasi KEMENKUM.pdf",
+      "umum": {
+        "ipk": 2.75,
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi"
+      },
+      "formasi_khusus": "Cum laude: PT & prodi terakreditasi A/Unggul. Disabilitas: khusus disabilitas fisik."
+    },
+    {
+      "ins": "Kementerian Imigrasi dan Pemasyarakatan",
+      "singkatan": "Kemenimipas",
+      "sumber": "Pengumuman Pengadaan CPNS Kementerian Imigrasi dan Pemasyarakatan TA 2026",
+      "dokumen": "KEMENIMPAS/PENGUMUMAN CPNS KEMENIMIPAS TA 2026.pdf",
+      "umum": {
+        "ipk": 2.75,
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi",
+        "tb_pria": 160,
+        "tb_wanita": 155,
+        "tb_ket": "Lulusan D-III s.d. S-2/Dokter; tidak berlaku untuk formasi disabilitas",
+        "tato": "Tidak bertato/bekas tato; pria tidak bertindik, wanita hanya satu tindik per telinga (kecuali adat)",
+        "fisik_lain": ["Tidak mengalami gangguan pendengaran/bicara yang menghambat tugas"],
+        "lain": ["Bersedia ditempatkan pada unit kerja di seluruh wilayah Indonesia"]
+      },
+      "aturan": [
+        {
+          "grp": ["SLTA"],
+          "tb_pria": 168,
+          "tb_wanita": 160,
+          "tb_ket": "Lulusan SLTA/sederajat; tidak berlaku untuk formasi disabilitas"
+        },
+        {
+          "jab": ["Keimigrasian", "Pemasyarakatan", "Pembimbing Kemasyarakatan"],
+          "buta_warna": "Tidak buta warna",
+          "fisik_lain": ["Tidak pernah patah tulang yang mengganggu tugas jabatan"]
+        },
+        {
+          "jab": ["@NAKES"],
+          "buta_warna": "Tidak buta warna, total maupun parsial",
+          "str": "Wajib sertifikat profesi dan/atau STR"
+        }
+      ],
+      "formasi_khusus": "Cum laude: PT & prodi terakreditasi A/Unggul. Disabilitas: maksimal derajat 1, bebas syarat tinggi badan."
+    },
+    {
+      "ins": "Kementerian Kehutanan",
+      "singkatan": "Kemenhut",
+      "sumber": "Pengumuman Pengadaan CPNS Kementerian Kehutanan TA 2026",
+      "dokumen": "KEMENHUT/Pengumuman Pengadaan CPNS Kementerian Kehutanan TA 2026.pdf",
+      "umum": {
+        "ipk": 3.0,
+        "ipk_ket": "D-III & S-1: IPK ≥ 3,00; S-2: IPK ≥ 3,25",
+        "nilai_slta": "Rata-rata nilai ijazah ≥ 7,00 (bukan nilai Ujian Nasional)",
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi pada saat kelulusan",
+        "sertifikat": ["Sertifikasi keahlian yang masih berlaku bagi jabatan yang mempersyaratkan"]
+      },
+      "aturan": [
+        {
+          "grp": ["S-2"],
+          "ipk": 3.25
+        },
+        {
+          "jab": ["Polisi Kehutanan", "Manggala Agni"],
+          "tb_pria": 165,
+          "tb_wanita": 160,
+          "tb_ket": "Jenjang Ahli Pertama & Terampil, dengan IMT ideal",
+          "fisik_lain": ["Pelamar perempuan tidak dalam kondisi hamil saat seleksi"]
+        },
+        {
+          "jab": ["Polisi Kehutanan Pemula", "Manggala Agni Pemula"],
+          "tb_pria": 162,
+          "tb_wanita": 158,
+          "tb_ket": "Jenjang Pemula, dengan IMT ideal"
+        },
+        {
+          "jab": ["Manggala Agni"],
+          "buta_warna": "Tidak buta warna (surat dokter pemerintah, diserahkan saat tes kesamaptaan)",
+          "mata": "Tidak berkacamata (minus/plus)",
+          "fisik_lain": ["Tidak cacat badan"]
+        },
+        {
+          "jab": ["@NAKES"],
+          "str": "STR sesuai jabatan (bukan internsip) yang masih berlaku"
+        }
+      ],
+      "formasi_khusus": "Polisi Kehutanan, Manggala Agni, Pengendali Ekosistem Hutan, Penyuluh Kehutanan, dan Pelatih & Perawat Satwa Liar tidak dapat diisi pelamar disabilitas."
+    },
+    {
+      "ins": "Kementerian Kelautan dan Perikanan",
+      "singkatan": "KKP",
+      "sumber": "Pengumuman Pengadaan CPNS Kementerian Kelautan dan Perikanan TA 2026",
+      "dokumen": "Formasi KKP - KEMENTERIAN KELAUTAN DAN PERIKANAN.pdf",
+      "umum": {
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan",
+        "tato": "Tidak bertato/bekas tato; pria tidak bertindik (kecuali adat)",
+        "sertifikat": ["Sertifikasi keahlian yang masih berlaku bagi jabatan yang mempersyaratkan"],
+        "lain": ["Bersedia ditempatkan di seluruh Indonesia atau negara lain yang ditentukan KKP"]
+      },
+      "aturan": [
+        {
+          "jab": ["Penata Kelola Kelautan dan Perikanan"],
+          "pend": ["Permesinan Perikanan", "Teknologi Penangkapan Ikan"],
+          "sertifikat": ["Sertifikat ANKAPIN I atau ATKAPIN I"],
+          "lain": ["Jabatan ini berkarier menjadi Syahbandar di Pelabuhan Perikanan"]
+        },
+        {
+          "jab": ["Kapal"],
+          "sertifikat": ["BST atau BST-F; sebagian kelas wajib minimal ANKAPIN II/ATKAPIN II (lihat dokumen unggahan)"],
+          "tb_pria": 160,
+          "tb_wanita": 160,
+          "tb_ket": "Awak kapal negara",
+          "buta_warna": "Tidak buta warna (surat RS pemerintah atau klinik rekomendasi Kemenhub)",
+          "fisik_lain": ["Tidak punya riwayat penyakit jantung, operasi besar, dan asma"]
+        },
+        {
+          "jab": ["Dokter"],
+          "str": "STR (bukan STR internsip)"
+        },
+        {
+          "jab": ["Analis Kerja Sama"],
+          "bahasa": "TOEFL ITP ≥ 500 atau IELTS ≥ 5,5 (maksimal 2 tahun sejak terbit)"
+        },
+        {
+          "jab": ["Penerjemah"],
+          "bahasa": "TOEFL ITP ≥ 550 atau IELTS ≥ 6 (maksimal 2 tahun sejak terbit)"
+        }
+      ]
+    },
+    {
+      "ins": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
+      "singkatan": "Kemendukbangga/BKKBN",
+      "sumber": "Pengumuman Pelaksanaan Seleksi Pengadaan CPNS Kemendukbangga/BKKBN TA 2026",
+      "dokumen": "BKKBN/Pelaksanaan_Seleksi_Pengadaan_Calon_Pegawai_Negeri_Sipil_Kementerian.pdf",
+      "umum": {
+        "ipk": 3.0,
+        "ipk_ket": "IPK ≥ 3,00; Putra/Putri Papua ≥ 2,75; cum laude ≥ 3,51 dari PT & prodi A/Unggul",
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi pada saat kelulusan",
+        "bahasa": "TOEFL ITP/Prediction ≥ 450 atau IELTS ≥ 5.0 (2 tahun terakhir); dikecualikan bagi Putra/Putri Papua",
+        "ikatan": "Tidak mengajukan pindah instansi minimal 5 tahun sejak CPNS"
+      }
+    },
+    {
+      "ins": "Kementerian Kesehatan",
+      "singkatan": "Kemenkes",
+      "sumber": "Pengumuman Pengadaan CPNS Kementerian Kesehatan TA 2026",
+      "dokumen": "KEMENKES/Pengumuman_Pengadaan_CPNS_2026.pdf",
+      "umum": {
+        "akreditasi": "PT/prodi terakreditasi BAN-PT/Pusdiknakes/LAMPTKes saat kelulusan (SKL tidak berlaku)",
+        "ikatan": "Tidak mengajukan pindah unit kerja maupun instansi selama 5 tahun sejak CPNS",
+        "lain": [
+          "Tidak merokok, termasuk rokok elektrik",
+          "Seluruh media sosial wajib mode publik selama seleksi",
+          "Bersedia ditempatkan dan dipindahkan sewaktu-waktu sesuai kebutuhan organisasi"
+        ]
+      },
+      "aturan": [
+        {
+          "jab": ["@NAKES"],
+          "str": "STR sesuai jabatan (bukan internsip) yang masih berlaku, bagi jabatan yang mensyaratkan"
+        }
+      ]
+    },
+    {
+      "ins": "Kementerian Keuangan",
+      "singkatan": "Kemenkeu",
+      "dokumen": "Formasi KEMENKEU.pdf",
+      "tanpa_pengumuman": "Arsip resmi Kemenkeu berupa KepMenPAN penetapan kebutuhan, belum memuat persyaratan khusus."
+    },
+    {
+      "ins": "Kementerian Koperasi",
+      "singkatan": "Kemenkop",
+      "sumber": "Pengumuman Seleksi Pengadaan CPNS Kementerian Koperasi TA 2026",
+      "dokumen": "Formasi KEMENKOP.pdf",
+      "umum": {
+        "ipk": 2.75,
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi pada saat kelulusan",
+        "sertifikat": ["Sertifikasi keahlian yang masih berlaku bagi jabatan yang mempersyaratkan"],
+        "ikatan": "Tidak mengundurkan diri atau pindah instansi sebelum masa kerja 5 tahun"
+      },
+      "formasi_khusus": "Cum laude: minimal S-1 dari PT & prodi terakreditasi A/Unggul."
+    },
+    {
+      "ins": "Kementerian Luar Negeri",
+      "singkatan": "Kemlu",
+      "sumber": "Pengumuman PENGUMUMAN/00006/KP/11/2026/03 Kementerian Luar Negeri",
+      "dokumen": "Formasi KEMENLU.pdf",
+      "umum": {
+        "ipk": 2.8,
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan",
+        "bahasa": "TOEFL PBT/ITP/Prediction/EPT ≥ 475, iBT ≥ 53, CBT ≥ 153, TOEIC ≥ 510, atau IELTS ≥ 4.5",
+        "ikatan": "Tidak mengajukan pindah instansi minimal 5 tahun sejak CPNS",
+        "lain": ["Bersedia ditugaskan di Perwakilan RI di dalam dan luar negeri, termasuk wilayah berisiko"]
+      },
+      "aturan": [
+        {
+          "jab": ["Diplomat Ahli"],
+          "bahasa": "TOEFL PBT/ITP/Prediction/EPT ≥ 550, iBT ≥ 80, CBT ≥ 214, TOEIC ≥ 690, atau IELTS ≥ 6.5 (Putra/Putri Papua: ≥ 500 / iBT 61 / IELTS 5.5)"
+        },
+        {
+          "jab": ["Diplomat Ahli"],
+          "pend": ["Mandarin", "Rusia", "Arab", "Prancis", "Perancis"],
+          "bahasa": "TOEFL PBT/ITP/Prediction/EPT ≥ 525, iBT ≥ 70, CBT ≥ 194, TOEIC ≥ 630, atau IELTS ≥ 6.0, plus sertifikat bahasa asing sesuai prodi (Lampiran II)"
+        }
+      ]
+    },
+    {
+      "ins": "Kementerian Pendidikan Dasar dan Menengah",
+      "singkatan": "Kemendikdasmen",
+      "sumber": "Pengumuman Seleksi Pengadaan CPNS Kemendikdasmen TA 2026",
+      "dokumen": "Formasi KEMENDIKDASMEN.pdf",
+      "umum": {
+        "ipk": 3.0,
+        "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi BAN-PT/LAM pada saat kelulusan",
+        "ikatan": "Tidak mengajukan pindah instansi minimal 5 tahun sejak CPNS"
+      },
+      "aturan": [
+        {
+          "jab": ["Guru"],
+          "ipk": 3.25,
+          "sertifikat": ["Sertifikat pendidik linier dengan jabatan dan terdaftar di pangkalan data Kemendikdasmen"],
+          "lain": ["Bahasa Inggris aktif, teknologi pembelajaran, dan manajemen kelas (diuji di SKB tambahan)"]
+        },
+        {
+          "jab": ["Guru Agama", "Guru Pendidikan Agama"],
+          "lain": ["Beragama sesuai jabatan dan mahir membaca kitab suci (Islam: tartil sesuai tajwid)"]
+        },
+        {
+          "jab": ["Asisten Apoteker"],
+          "str": "STR yang masih berlaku saat pelamaran"
+        }
+      ]
+    },
+    {
+      "ins": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "singkatan": "Kemdiktisaintek",
+      "sumber": "Pengumuman Seleksi Penerimaan CPNS Kemdiktisaintek TA 2026",
+      "dokumen": "Formasi KEMENDIKTISAINTEK.pdf",
+      "umum": {
+        "ipk": 2.8,
+        "ipk_ket": "Tenaga kependidikan & teknis ≥ 2,80; Dosen ≥ 3,00",
+        "akreditasi": "PT dan/atau prodi terakreditasi BAN-PT/Pusdiknakes/LAM pada saat kelulusan",
+        "ikatan": "Tidak pindah instansi dan tidak mutasi antarsatker minimal 5 tahun sejak PNS",
+        "lain": ["Jabatan yang mensyaratkan ijazah basic, peminatan, atau sertifikasi wajib mengunggah buktinya"]
+      },
+      "aturan": [
+        {
+          "jab": ["Dosen"],
+          "ipk": 3.0,
+          "lain": ["SKB tambahan: wawancara dan praktik mengajar (microteaching)"]
+        },
+        {
+          "jab": ["@NAKES"],
+          "str": "STR yang masih berlaku saat pelamaran, bagi jabatan kesehatan yang mensyaratkan"
+        },
+        {
+          "lok": ["Garuda"],
+          "bahasa": "IELTS ≥ 5,5, TOEFL iBT ≥ 51, atau PTE Academic ≥ 45,4",
+          "lain": ["Bersedia bertempat tinggal di lingkungan sekolah berasrama (SMA Unggul Garuda Baru)"]
+        },
+        {
+          "lok": ["Garuda"],
+          "jab": ["Guru"],
+          "ipk": 3.25,
+          "sertifikat": ["Diutamakan sertifikat pendidik (PPG) atau pelatihan kurikulum International Baccalaureate Diploma"],
+          "lain": ["SKB tambahan: psikotes, microteaching, dan wawancara"]
+        }
+      ]
+    },
+    {
+      "ins": "Kementerian Pertanian",
+      "singkatan": "Kementan",
+      "dokumen": "Formasi KEMENTAN.pdf",
+      "tanpa_pengumuman": "Arsip resmi Kementan hanya memuat lampiran rincian formasi, belum memuat persyaratan khusus."
+    },
+    {
+      "ins": "Kepolisian Negara",
+      "singkatan": "Polri",
+      "dokumen": "Formasi POLRI.pdf",
+      "tanpa_pengumuman": "Arsip resmi Polri hanya memuat lampiran rincian formasi, belum memuat persyaratan khusus."
+    },
+    {
+      "ins": "Mahkamah Agung RI",
+      "singkatan": "MA",
+      "sumber": "Pengumuman Seleksi Pengadaan CPNS Mahkamah Agung RI TA 2026",
+      "dokumen": "Formasi Mahkamah Agung.pdf",
+      "umum": {
+        "ipk": 2.75,
+        "nilai_slta": "Rata-rata nilai ijazah ≥ 7,0 (skala 10)",
+        "bahasa": "TOEFL PBT/ITP ≥ 450, iBT ≥ 45, atau IELTS ≥ 5.0 (terbit maksimal 2 tahun sebelum daftar)"
+      },
+      "aturan": [
+        {
+          "jab": ["Analis Perkara Peradilan"],
+          "ipk": 3.0,
+          "bahasa": "TOEFL PBT/ITP ≥ 475, iBT ≥ 50, atau IELTS ≥ 5.0 (terbit maksimal 2 tahun sebelum daftar)",
+          "lain": ["Jabatan ini adalah jalur Calon Hakim (Peradilan Umum, Agama, atau TUN)"]
+        },
+        {
+          "jab": ["Pengadministrasi Perkantoran"],
+          "bahasa": null,
+          "tb_pria": 165,
+          "tb_wanita": 158,
+          "tb_ket": "Pengadministrasi Perkantoran/Petugas Pengamanan Persidangan",
+          "menikah": "Belum/tidak pernah menikah selama seleksi sampai pendidikan",
+          "lain": [
+            "Tidak mengajukan tugas belajar/penyesuaian pendidikan sampai masa kerja 5 tahun",
+            "Diutamakan memiliki sertifikat bela diri"
+          ]
+        }
+      ]
+    }
+  ]
+}
