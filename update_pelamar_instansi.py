@@ -22,6 +22,8 @@ Format keterisian (mis. Kemenhut): { metadata, daftar_keterisian:[{unit_organisa
 jabatan, jenjang, status: optimal|belum_optimal|nol}] }. Formasi SSCASN dicocokkan lewat nama
 satker (segmen ke-3 lok, atau segmen ke-2 untuk unit setingkat Pusat) + jabatan/jenjang; jabatan di
 luar kelompok kehutanan masuk kolom "Jabatan Lainnya Non Bidang Kehutanan".
+metadata.basis menyatakan dasar status: "pelamar" (default; pelamar vs formasi) atau "ms"
+(pelamar Memenuhi Syarat vs formasi, dipakai Kemenhut sejak data 14 Des 2026); label di PWA mengikutinya.
 
 Format angka pelamar per sel (melengkapi entri keterisian yang sudah ada, --jenis angka_pelamar):
 { metadata:{data_per, sumber, sumber_url}, daftar_angka_pelamar:[{unit_organisasi, satker, jabatan,
@@ -327,6 +329,8 @@ def main_keterisian(args, rekap, meta):
         "sumber": meta.get("sumber") or "",
         "sumber_url": meta.get("sumber_url") or "",
         "keterangan_status": meta.get("keterangan_status") or {},
+        # dasar hitungan status: "pelamar" (pelamar vs formasi) atau "ms" (pelamar Memenuhi Syarat vs formasi)
+        "basis": meta.get("basis") or "pelamar",
         "ringkasan": ringkasan,
         "unit": units,
         "satker": [[name, units.index(unit)] for name, unit in satkers],
