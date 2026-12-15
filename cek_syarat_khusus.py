@@ -5,7 +5,7 @@ Logika pencocokan SAMA dengan resolveSyaratKhusus() di mobile_pwa/app.js:
   - `umum` berlaku untuk semua formasi instansi itu;
   - tiap `aturan` dicek berurutan; kunci jab/grp/lok/pend berisi daftar potongan teks
     (case-insensitive, cukup salah satu cocok), dan semua kunci yang diisi harus cocok;
-  - kunci `id` = daftar ID formasi (harus sama persis); teks berawalan "=" harus sama persis;
+  - kunci `id` = daftar ID formasi (harus sama persis); teks berawalan "=" harus sama persis, "^" = nilai kolom diawali teks itu;
   - "@NAKES" di daftar jab diganti daftar `kelompok.NAKES`;
   - nilai skalar menimpa, daftar (sertifikat/lain/fisik_lain) ditambahkan, null menghapus;
   - aturan yang menimpa `ipk` tanpa `ipk_ket` membuang `ipk_ket` umum.
@@ -53,7 +53,8 @@ def rule_matches(rule, item, kelompok):
         if k == "id":
             hit = any(str(t).lower() == hay for t in rule["id"])
         else:
-            hit = any(hay == t[1:] if t.startswith("=") else t in hay for t in expand(rule[k], kelompok))
+            hit = any(hay == t[1:] if t.startswith("=") else hay.startswith(t[1:]) if t.startswith("^") else t in hay
+                      for t in expand(rule[k], kelompok))
         if not hit:
             return False
     return any_key
@@ -116,7 +117,7 @@ def main():
                     samples.setdefault(i, Counter())[it["jab"]] += 1
         print(f"\n[{e.get('singkatan', name)}] {n} formasi, {len(rules)} aturan")
         for i, rule in enumerate(rules):
-            kunci = ", ".join(f"{k}={rule[k] if k != 'id' else str(len(rule[k])) + ' ID'}" for k in MATCH_KEYS if k in rule)
+            kunci = ", ".join(f"{k}={rule[k] if len(rule[k]) <= 6 else str(len(rule[k])) + ' nilai'}" for k in MATCH_KEYS if k in rule)
             flag = "" if hits[i] else "   <-- TIDAK KENA FORMASI APA PUN"
             if not hits[i]:
                 ok = False
