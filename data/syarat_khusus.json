@@ -1,7 +1,7 @@
 {
   "versi": "2026-12-15",
   "judul": "Syarat khusus per instansi dari pengumuman resmi CPNS 2026",
-  "keterangan": "Ditranskrip manual dari pengumuman/lampiran resmi tiap instansi (arsip lokal 'FORMASI CPNS 2026'). Nilai di 'umum' berlaku untuk seluruh formasi instansi (kebutuhan umum); 'aturan' menimpa/menambah nilai untuk jabatan, jenjang, lokasi, atau program studi tertentu. Kunci pencocokan: jab/grp/lok/pend = daftar potongan teks (tanpa beda huruf besar-kecil, cukup salah satu cocok); bila lebih dari satu kunci diisi, semuanya harus cocok. Teks berawalan '=' harus sama persis, berawalan '^' = nilai kolom diawali teks itu (mis. lok '^5089 |' = ID penempatan); kunci 'id' = daftar ID formasi SSCASN (pemetaan per baris lampiran). '@NAKES' = kelompok jabatan tenaga kesehatan. Nilai null menghapus syarat dari 'umum'. Batas usia tidak dicatat di sini karena sudah ada di data SSCASN (umin/umax).",
+  "keterangan": "Ditranskrip manual dari pengumuman/lampiran resmi tiap instansi (arsip lokal 'FORMASI CPNS 2026'). Nilai di 'umum' berlaku untuk seluruh formasi instansi (kebutuhan umum); 'aturan' menimpa/menambah nilai untuk jabatan, jenjang, lokasi, atau program studi tertentu. Kunci pencocokan: jab/jf/grp/lok/pend = daftar potongan teks (tanpa beda huruf besar-kecil, cukup salah satu cocok); bila lebih dari satu kunci diisi, semuanya harus cocok. Teks berawalan '=' harus sama persis, berawalan '^' = nilai kolom diawali teks itu (mis. lok '^5089 |' = ID penempatan, jf '=lulusan terbaik' = formasi cum laude); kunci 'id' = daftar ID formasi SSCASN (pemetaan per baris lampiran). '@NAKES' = kelompok jabatan tenaga kesehatan. Nilai null menghapus syarat dari 'umum'. Batas usia tidak dicatat di sini karena sudah ada di data SSCASN (umin/umax).",
   "kelompok": {
     "NAKES": [
       "dokter",
@@ -77,7 +77,25 @@
           "Bersedia ditempatkan pada unit penempatan sesuai formasi yang dilamar"
         ]
       },
-      "formasi_khusus": "Cum laude: minimal S-1/D-IV dengan predikat dengan pujian."
+      "formasi_khusus": "Cum laude: minimal S-1/D-IV dengan predikat dengan pujian.",
+      "aturan": [
+        {
+          "jf": [
+            "=penyandang disabilitas",
+            "=putra/putri papua"
+          ],
+          "ipk": 2.75,
+          "ipk_ket": "Formasi disabilitas & Putra/Putri Papua: IPK ≥ 2,75"
+        },
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "lain": [
+            "Formasi cum laude: minimal S-1/D-IV dengan predikat dengan pujian"
+          ]
+        }
+      ]
     },
     {
       "ins": "Badan Intelijen Negara",
@@ -645,6 +663,40 @@
             "@NAKES"
           ],
           "bmi": "18,5 – 28"
+        },
+        {
+          "jf": [
+            "=penyandang disabilitas",
+            "=putra/putri papua"
+          ],
+          "ipk": 2.75,
+          "ipk_ket": "Formasi disabilitas & Putra/Putri Papua: IPK ≥ 2,75"
+        },
+        {
+          "jf": [
+            "=putra/putri papua"
+          ],
+          "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi (Putra/Putri Papua)"
+        },
+        {
+          "jf": [
+            "=penyandang disabilitas"
+          ],
+          "tb_pria": null,
+          "tb_wanita": null,
+          "tb_ket": "Syarat tinggi badan tidak berlaku untuk formasi disabilitas",
+          "fisik_lain": [
+            "Formasi disabilitas: derajat disabilitas 1–2"
+          ]
+        },
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "akreditasi": "Perguruan tinggi dan prodi terakreditasi A/Unggul saat lulus (formasi cum laude)",
+          "lain": [
+            "Formasi cum laude: wajib berpredikat dengan pujian"
+          ]
         }
       ]
     },
@@ -694,7 +746,23 @@
         "ipk": 2.75,
         "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi"
       },
-      "formasi_khusus": "Cum laude: PT & prodi terakreditasi A/Unggul. Disabilitas: khusus disabilitas fisik."
+      "formasi_khusus": "Cum laude: PT & prodi terakreditasi A/Unggul. Disabilitas: khusus disabilitas fisik.",
+      "aturan": [
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "akreditasi": "Perguruan tinggi dan prodi terakreditasi A/Unggul saat lulus (formasi cum laude)"
+        },
+        {
+          "jf": [
+            "=penyandang disabilitas"
+          ],
+          "fisik_lain": [
+            "Formasi disabilitas: khusus penyandang disabilitas fisik"
+          ]
+        }
+      ]
     },
     {
       "ins": "Kementerian Imigrasi dan Pemasyarakatan",
@@ -741,6 +809,23 @@
           ],
           "buta_warna": "Tidak buta warna, total maupun parsial",
           "str": "Wajib sertifikat profesi dan/atau STR"
+        },
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "akreditasi": "Perguruan tinggi dan prodi terakreditasi A/Unggul saat lulus (formasi cum laude)"
+        },
+        {
+          "jf": [
+            "=penyandang disabilitas"
+          ],
+          "tb_pria": null,
+          "tb_wanita": null,
+          "tb_ket": "Syarat tinggi badan tidak berlaku untuk formasi disabilitas",
+          "fisik_lain": [
+            "Formasi disabilitas: maksimal derajat 1"
+          ]
         }
       ],
       "formasi_khusus": "Cum laude: PT & prodi terakreditasi A/Unggul. Disabilitas: maksimal derajat 1, bebas syarat tinggi badan."
@@ -904,7 +989,25 @@
         "akreditasi": "Perguruan tinggi dan/atau prodi terakreditasi pada saat kelulusan",
         "bahasa": "TOEFL ITP/Prediction ≥ 450 atau IELTS ≥ 5.0 (2 tahun terakhir); dikecualikan bagi Putra/Putri Papua",
         "ikatan": "Tidak mengajukan pindah instansi minimal 5 tahun sejak CPNS"
-      }
+      },
+      "aturan": [
+        {
+          "jf": [
+            "=putra/putri papua"
+          ],
+          "ipk": 2.75,
+          "ipk_ket": "Formasi Putra/Putri Papua: IPK ≥ 2,75",
+          "bahasa": null
+        },
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "ipk": 3.51,
+          "ipk_ket": "Formasi cum laude: IPK ≥ 3,51",
+          "akreditasi": "Perguruan tinggi dan prodi terakreditasi A/Unggul saat lulus (formasi cum laude)"
+        }
+      ]
     },
     {
       "ins": "Kementerian Kesehatan",
@@ -1001,6 +1104,28 @@
             "Mualim II Kapal"
           ],
           "ipk": 2.65
+        },
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "akreditasi": "Perguruan tinggi DAN prodi terakreditasi A/Unggul saat lulus (formasi cum laude, S-1/D-IV)"
+        },
+        {
+          "jf": [
+            "=penyandang disabilitas",
+            "=putra/putri papua"
+          ],
+          "ipk": 2.65,
+          "ipk_ket": "Formasi disabilitas & Putra/Putri Papua: IPK S-1/D-IV ≥ 2,65"
+        },
+        {
+          "jf": [
+            "=penyandang disabilitas"
+          ],
+          "lain": [
+            "Pelamar disabilitas tidak bisa memilih penempatan DJBC"
+          ]
         }
       ]
     },
@@ -1017,7 +1142,18 @@
         ],
         "ikatan": "Tidak mengundurkan diri atau pindah instansi sebelum masa kerja 5 tahun"
       },
-      "formasi_khusus": "Cum laude: minimal S-1 dari PT & prodi terakreditasi A/Unggul."
+      "formasi_khusus": "Cum laude: minimal S-1 dari PT & prodi terakreditasi A/Unggul.",
+      "aturan": [
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "akreditasi": "Perguruan tinggi dan prodi terakreditasi A/Unggul saat lulus (formasi cum laude)",
+          "lain": [
+            "Formasi cum laude: minimal lulusan S-1"
+          ]
+        }
+      ]
     },
     {
       "ins": "Kementerian Luar Negeri",
@@ -1052,6 +1188,15 @@
             "Perancis"
           ],
           "bahasa": "TOEFL PBT/ITP/Prediction/EPT ≥ 525, iBT ≥ 70, CBT ≥ 194, TOEIC ≥ 630, atau IELTS ≥ 6.0, plus sertifikat bahasa asing sesuai prodi (Lampiran II)"
+        },
+        {
+          "jab": [
+            "Diplomat Ahli"
+          ],
+          "jf": [
+            "=putra/putri papua"
+          ],
+          "bahasa": "Putra/Putri Papua: TOEFL PBT/ITP/Prediction/EPT ≥ 500, iBT ≥ 61, atau IELTS ≥ 5.5"
         }
       ]
     },
@@ -16755,6 +16900,12 @@
           "sertifikat": [
             "Sertifikat pendidik linier dengan mata pelajaran dan terdaftar di pangkalan data Kemendikdasmen"
           ]
+        },
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "akreditasi": "Perguruan tinggi dan prodi terakreditasi A/Unggul saat lulus (formasi cum laude)"
         }
       ],
       "formasi_khusus": "Cum laude: S-2/S-1/D-IV dari PT & prodi terakreditasi A/Unggul."
@@ -16789,6 +16940,12 @@
             "@NAKES"
           ],
           "str": "STR yang masih berlaku"
+        },
+        {
+          "jf": [
+            "=lulusan terbaik"
+          ],
+          "akreditasi": "Perguruan tinggi dan prodi terakreditasi A/Unggul saat lulus (formasi cum laude)"
         }
       ],
       "formasi_khusus": "Cum laude: PT & prodi terakreditasi A/Unggul."

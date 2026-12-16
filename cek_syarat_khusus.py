@@ -3,7 +3,7 @@
 Logika pencocokan SAMA dengan resolveSyaratKhusus() di mobile_pwa/app.js:
   - entri dicari lewat nama instansi persis (field `ins`);
   - `umum` berlaku untuk semua formasi instansi itu;
-  - tiap `aturan` dicek berurutan; kunci jab/grp/lok/pend berisi daftar potongan teks
+  - tiap `aturan` dicek berurutan; kunci jab/jf/grp/lok/pend berisi daftar potongan teks
     (case-insensitive, cukup salah satu cocok), dan semua kunci yang diisi harus cocok;
   - kunci `id` = daftar ID formasi (harus sama persis); teks berawalan "=" harus sama persis, "^" = nilai kolom diawali teks itu;
   - "@NAKES" di daftar jab diganti daftar `kelompok.NAKES`;
@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 LIST_KEYS = ("sertifikat", "lain", "fisik_lain")
-MATCH_KEYS = ("id", "jab", "grp", "lok", "pend")
+MATCH_KEYS = ("id", "jab", "jf", "grp", "lok", "pend")
 
 
 def load_items():
