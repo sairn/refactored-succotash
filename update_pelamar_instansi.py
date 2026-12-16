@@ -18,6 +18,10 @@ Format REKAP.json mengikuti rekap manual: { metadata, ringkasan_unit,
 ringkasan_kelompok, daftar_formasi:[{instansi, unit_organisasi, kelompok_jabatan,
 jabatan, kebutuhan, pelamar_submit, lokasi_penempatan, catatan_penempatan}] }.
 
+Daftar tanpa angka (mis. poster "Formasi Minim Peminat" Polri): metadata.tanpa_angka = true,
+daftar_formasi berisi unit_organisasi = nama satker persis seperti segmen lok SSCASN + jabatan;
+kebutuhan/pelamar_submit boleh null. Kebutuhan diisi dari kuota SSCASN, pelamar_submit tetap null.
+
 Format keterisian (mis. Kemenhut): { metadata, daftar_keterisian:[{unit_organisasi, satker,
 jabatan, jenjang, status: optimal|belum_optimal|nol}] }. Formasi SSCASN dicocokkan lewat nama
 satker (segmen ke-3 lok, atau segmen ke-2 untuk unit setingkat Pusat) + jabatan/jenjang; jabatan di
@@ -95,6 +99,19 @@ def match_row(row, ins_items):
         chosen, presisi = [], "tidak_ditemukan"
     kuota = sum(int(it.get("jml") or 0) for it in chosen)
     return presisi, [it["id"] for it in chosen], kuota
+
+
+def match_row_satker(row, ins_items):
+    """Untuk daftar tanpa angka (satker x jabatan): cocokkan jabatan + satu segmen lok yang sama persis
+    dengan unit_organisasi (agar "POLDA PAPUA" tidak ikut menangkap "POLDA PAPUA BARAT")."""
+    jab = norm(row.get("jabatan"))
+    unit = norm(row.get("unit_organisasi"))
+    chosen = [
+        it for it in ins_items
+        if norm(it.get("jab")) == jab and unit in [norm(x) for x in str(it.get("lok") or "").split("|")]
+    ]
+    kuota = sum(int(it.get("jml") or 0) for it in chosen)
+    return ("tepat" if chosen else "tidak_ditemukan"), [it["id"] for it in chosen], kuota
 
 
 JAB_FAMILIES = [
@@ -191,12 +208,13 @@ def main():
     if not rows:
         sys.exit("daftar_formasi kosong di file rekap.")
 
+    tanpa_angka = bool(meta.get("tanpa_angka"))
     errors = []
     for i, r in enumerate(rows, 1):
         for k in ("jabatan", "unit_organisasi"):
             if not str(r.get(k) or "").strip():
                 errors.append(f"baris {i}: '{k}' kosong")
-        for k in ("kebutuhan", "pelamar_submit"):
+        for k in () if tanpa_angka else ("kebutuhan", "pelamar_submit"):
             v = r.get(k)
             if not isinstance(v, int) or v < 0:
                 errors.append(f"baris {i}: '{k}' harus bilangan bulat >= 0 (sekarang {v!r})")
@@ -209,27 +227,29 @@ def main():
     if not ins_items:
         sys.exit(f"Instansi '{instansi}' tidak ditemukan di mirror SSCASN. Samakan nama dengan kolom 'ins'.")
 
-    total_need = sum(r["kebutuhan"] for r in rows)
-    if meta.get("total_kebutuhan") not in (None, total_need):
+    total_need = sum(r.get("kebutuhan") or 0 for r in rows)
+    if not tanpa_angka and meta.get("total_kebutuhan") not in (None, total_need):
         print(f"PERINGATAN: metadata.total_kebutuhan={meta['total_kebutuhan']} tetapi jumlah baris={total_need}")
 
     formasi = []
     print(f"Pencocokan {len(rows)} baris rekap dengan {len(ins_items)} formasi SSCASN {instansi}:")
     for i, r in enumerate(rows, 1):
-        presisi, ids, kuota = match_row(r, ins_items)
+        presisi, ids, kuota = (match_row_satker if tanpa_angka else match_row)(r, ins_items)
+        # Daftar tanpa angka: kebutuhan diambil dari kuota SSCASN, pelamar tidak diketahui (null).
+        need = kuota if tanpa_angka else r["kebutuhan"]
         formasi.append({
             "unit_organisasi": r["unit_organisasi"],
             "kelompok_jabatan": r.get("kelompok_jabatan") or "",
             "jabatan": r["jabatan"],
-            "kebutuhan": r["kebutuhan"],
-            "pelamar_submit": r["pelamar_submit"],
+            "kebutuhan": need,
+            "pelamar_submit": None if tanpa_angka else r["pelamar_submit"],
             "lokasi_penempatan": r.get("lokasi_penempatan") or [],
             "catatan_penempatan": r.get("catatan_penempatan") or "",
             "presisi": presisi,
             "item_ids": ids,
             "kuota_sscasn": kuota,
         })
-        print(f"  {i:>2}. {presisi:<16} {len(ids):>2} formasi / {kuota:>3} kuota (rekap {r['kebutuhan']:>3})  {r['jabatan']}")
+        print(f"  {i:>2}. {presisi:<16} {len(ids):>2} formasi / {kuota:>3} kuota (rekap {need!s:>3})  {r['jabatan']} | {r['unit_organisasi']}")
 
     entry = {
         "key": args.key,
@@ -243,6 +263,8 @@ def main():
         "sumber_url": meta.get("sumber_url") or "",
         "portal_resmi": meta.get("portal_resmi") or "",
         "status_pelamar": meta.get("status_pelamar") or "",
+        # true = sumber hanya daftar satker x jabatan tanpa jumlah pelamar (mis. poster "minim peminat" Polri)
+        "tanpa_angka": tanpa_angka,
         "ringkasan_unit": rekap.get("ringkasan_unit") or [],
         "ringkasan_kelompok": rekap.get("ringkasan_kelompok") or [],
         "formasi": formasi,
