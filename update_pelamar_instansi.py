@@ -36,6 +36,10 @@ Format angka pelamar per sel (melengkapi entri keterisian yang sudah ada, --jeni
 { metadata:{data_per, sumber, sumber_url}, daftar_angka_pelamar:[{unit_organisasi, satker, jabatan,
 jenjang, formasi, pelamar}] }. Disimpan sebagai entry["angka_pelamar"] tanpa mengubah status
 keterisian; tetap dipertahankan (dipetakan ulang) saat status keterisian diperbarui.
+--sebagian: rekap hanya memuat sebagian sel (mis. top-N satker dari paparan instansi). Sel itu menimpa
+angka lama dengan elemen ke-5 = indeks angka_pelamar["pembaruan"] ({data_per, data_jam, sumber,
+sumber_url}); sel lain tetap. Hanya masukkan sel yang angkanya total satker x jabatan (semua formasi
+SSCASN sel itu), bukan subset baris formasi.
 
 Snapshot lama instansi yang sama dipindah ringkasannya ke "riwayat" sehingga tren
 antar-update tetap tercatat. Hanya memakai stdlib Python.
@@ -199,6 +203,7 @@ def main():
     ap.add_argument("--singkatan", required=True)
     ap.add_argument("--data-per", required=True, help="YYYY-MM-DD (tanggal posting sumber)")
     ap.add_argument("--judul", default="")
+    ap.add_argument("--sebagian", action="store_true", help="angka_pelamar: timpa sebagian sel saja (lihat docstring)")
     ap.add_argument("--jenis", default="formasi_sepi", choices=["formasi_sepi", "semua_formasi", "keterisian", "angka_pelamar"])
     ap.add_argument("--data-jam", default="", help="jam data menurut sumber, mis. '20.00 WIB'")
     args = ap.parse_args()
@@ -387,11 +392,11 @@ def remap_angka(old, entry):
     s_new = {norm(s[0]): i for i, s in enumerate(entry["satker"])}
     k_new = {(k[0], k[1]): i for i, k in enumerate(entry["kolom"])}
     sel = []
-    for si, ki, f, p in ap["sel"]:
+    for si, ki, *rest in ap["sel"]:
         a = s_new.get(norm(old["satker"][si][0]))
         b = k_new.get(tuple(old["kolom"][ki]))
         if a is not None and b is not None:
-            sel.append([a, b, f, p])
+            sel.append([a, b, *rest])
     if len(sel) != len(ap["sel"]):
         print(f"PERINGATAN: {len(ap['sel']) - len(sel)} sel angka_pelamar lama tidak bisa dipetakan ulang")
     ap["sel"] = sel
@@ -442,16 +447,41 @@ def main_angka_pelamar(args, rekap, meta):
     for b in beda[:5]:
         print(f"    beda kuota: {b}")
 
-    entry["angka_pelamar"] = {
-        "data_per": args.data_per,
-        "data_jam": args.data_jam,
-        "direkap": date.today().isoformat(),
-        "sumber": meta.get("sumber") or "",
-        "sumber_url": meta.get("sumber_url") or "",
-        "total_formasi": tot_f,
-        "total_pelamar": tot_p,
-        "sel": sel,
-    }
+    if args.sebagian:
+        ap = entry.get("angka_pelamar")
+        if not ap:
+            sys.exit("--sebagian butuh angka_pelamar lengkap yang sudah ada.")
+        upd = [u for u in ap.get("pembaruan") or [] if u.get("data_per") != args.data_per]
+        # buang penanda pembaruan lama bertanggal sama (dijalankan ulang), lalu indeks ulang
+        old_idx = {i: upd.index(u) for i, u in enumerate(ap.get("pembaruan") or []) if u in upd}
+        idx = len(upd)
+        upd.append({"data_per": args.data_per, "data_jam": args.data_jam, "direkap": date.today().isoformat(),
+                    "sumber": meta.get("sumber") or "", "sumber_url": meta.get("sumber_url") or ""})
+        baru = {(x[0], x[1]): x for x in sel}
+        out, diganti = [], 0
+        for c in ap["sel"]:
+            c = list(c[:4]) + ([old_idx[c[4]]] if len(c) > 4 and c[4] in old_idx else [])
+            x = baru.pop((c[0], c[1]), None)
+            if x:
+                if x[3] < c[3]:
+                    print(f"    PERINGATAN pelamar turun: {entry['satker'][c[0]][0]} / {entry['kolom'][c[1]]}: {c[3]} -> {x[3]}")
+                c, diganti = [c[0], c[1], x[2], x[3], idx], diganti + 1
+            out.append(c)
+        out += [[*x, idx] for x in baru.values()]
+        print(f"  sebagian: {diganti} sel ditimpa, {len(out) - len(ap['sel'])} sel baru; total sel {len(out)}")
+        ap = dict(ap, pembaruan=upd, sel=out)
+        entry["angka_pelamar"] = ap
+    else:
+        entry["angka_pelamar"] = {
+            "data_per": args.data_per,
+            "data_jam": args.data_jam,
+            "direkap": date.today().isoformat(),
+            "sumber": meta.get("sumber") or "",
+            "sumber_url": meta.get("sumber_url") or "",
+            "total_formasi": tot_f,
+            "total_pelamar": tot_p,
+            "sel": sel,
+        }
     with open(OUT_PATH, encoding="utf-8") as f:
         store = json.load(f)
     store["instansi"] = [entry if e.get("key") == args.key else e for e in store["instansi"]]
