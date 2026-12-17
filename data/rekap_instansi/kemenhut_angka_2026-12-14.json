@@ -1,0 +1,499 @@
+{
+ "metadata": {
+  "instansi": "Kementerian Kehutanan",
+  "data_per": "2026-12-14",
+  "sumber": "Paparan Rapim Kemenhut 15 Des 2026 (Dashboard SSCASN BKN 14 Des 20.00 WIB)",
+  "sumber_url": "",
+  "cakupan": "sebagian: 61 sel satker x jabatan yang seluruh formasinya tercantum di paparan (sel lain tetap data 7 Des)"
+ },
+ "daftar_angka_pelamar": [
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Bukit Baka Bukit raya",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Pemula",
+   "formasi": 39,
+   "pelamar": 22
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Bunaken",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Pemula",
+   "formasi": 40,
+   "pelamar": 23
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Pengendalian Kebakaran Hutan Wilayah Jawa, Bali, dan Nusa Tenggara",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 135,
+   "pelamar": 34
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Pengendalian Kebakaran Hutan Wilayah Sulawesi",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 45,
+   "pelamar": 9
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Konservasi Sumber Daya Alam Bengkulu",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 36,
+   "pelamar": 8
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Pengendalian Kebakaran Hutan Wilayah Kalimantan",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 45,
+   "pelamar": 17
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Kayan Mentarang",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 24,
+   "pelamar": 2
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Konservasi Sumber Daya Alam Sulawesi Utara",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 23,
+   "pelamar": 2
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Berbak dan Sembilang",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 21,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Wakatobi",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 22,
+   "pelamar": 1
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Alas Purwo",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 23,
+   "pelamar": 3
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Bukit Tiga Puluh",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 20,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Bunaken",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 20,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Kutai",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 23,
+   "pelamar": 3
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Siberut",
+   "jabatan": "Manggala Agni",
+   "jenjang": "Terampil",
+   "formasi": 20,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Kalimantan",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 3232,
+   "pelamar": 793
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Sumatera",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 2315,
+   "pelamar": 698
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Sulawesi",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 1423,
+   "pelamar": 323
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Jawa, Bali, dan Nusa Tenggara",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 883,
+   "pelamar": 400
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Pengendalian Kebakaran Hutan Wilayah Kalimantan",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 250,
+   "pelamar": 29
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Pengendalian Kebakaran Hutan Wilayah Sulawesi",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 250,
+   "pelamar": 39
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Pengendalian Kebakaran Hutan Wilayah Sumatera",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 250,
+   "pelamar": 42
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Pengendalian Kebakaran Hutan Wilayah Jawa, Bali, dan Nusa Tenggara",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 250,
+   "pelamar": 65
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Besar Taman Nasional Betung Kerihun dan Danau Sentarum",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 183,
+   "pelamar": 45
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Kalimantan",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 3418,
+   "pelamar": 32
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Maluku dan Papua",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 3174,
+   "pelamar": 2
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Sumatera",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 2620,
+   "pelamar": 19
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Sulawesi",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 1586,
+   "pelamar": 1
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Penegakan Hukum Kehutanan",
+   "satker": "Balai Penegakan Hukum Kehutanan Wilayah Jawa, Bali, dan Nusa Tenggara",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 1152,
+   "pelamar": 29
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Besar Taman Nasional Teluk Cendrawasih",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 271,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Besar Konservasi Sumber Daya Alam Riau",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 195,
+   "pelamar": 4
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Besar Konservasi Sumber Daya Alam Sulawesi Selatan",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 191,
+   "pelamar": 4
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Konservasi Sumber Daya Alam Bengkulu",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 151,
+   "pelamar": 4
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Lorentz",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 142,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Besar Taman Nasional Bukit Barisan Selatan",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 138,
+   "pelamar": 6
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Besar Taman Nasional Lore Lindu",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 130,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Besar Taman Nasional Gunung Leuser",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 127,
+   "pelamar": 3
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Wakatobi",
+   "jabatan": "Polisi Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 123,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Pengelolaan Hutan Lestari",
+   "satker": "Balai Pengelolaan Hutan Lestari Wilayah XVIII",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Ahli Pertama",
+   "formasi": 1,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Rawa Aopa Watumohai",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Pemula",
+   "formasi": 8,
+   "pelamar": 1
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Bunaken",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Pemula",
+   "formasi": 6,
+   "pelamar": 1
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Bali Barat",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Pemula",
+   "formasi": 3,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Lorentz",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 9,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Besar Taman Nasional Lore Lindu",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 9,
+   "pelamar": 2
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Berbak dan Sembilang",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 9,
+   "pelamar": 3
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Rawa Aopa Watumohai",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 6,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Tanjung Puting",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 6,
+   "pelamar": 1
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Bukit Tiga Puluh",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 5,
+   "pelamar": 1
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Kepulauan Togean",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 5,
+   "pelamar": 1
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Sebangau",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 4,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Perhutanan Sosial",
+   "satker": "Balai Perhutanan Sosial Manado",
+   "jabatan": "Penyuluh Kehutanan",
+   "jenjang": "Terampil",
+   "formasi": 3,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Planologi Kehutanan",
+   "satker": "Balai Pemantapan Kawasan Hutan Wilayah V",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Pemula",
+   "formasi": 3,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan",
+   "satker": "Balai Pengelolaan Daerah Aliran Sungai Tondano",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Pemula",
+   "formasi": 3,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Pengelolaan Hutan Lestari",
+   "satker": "Balai Pengelolaan Hutan Lestari Wilayah I",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Pemula",
+   "formasi": 3,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Tanjung Puting",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Terampil",
+   "formasi": 3,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Wasur",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Terampil",
+   "formasi": 3,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Planologi Kehutanan",
+   "satker": "Balai Pemantapan Kawasan Hutan Wilayah VI",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Terampil",
+   "formasi": 2,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Planologi Kehutanan",
+   "satker": "Balai Pemantapan Kawasan Hutan Wilayah X",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Terampil",
+   "formasi": 2,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Aketajawe Lolobata",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Terampil",
+   "formasi": 2,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Gunung Palung",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Terampil",
+   "formasi": 2,
+   "pelamar": 0
+  },
+  {
+   "unit_organisasi": "Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem",
+   "satker": "Balai Taman Nasional Manupeu Tanah Daru dan Laiwangi Wanggameti",
+   "jabatan": "Pengendali Ekosistem Hutan",
+   "jenjang": "Terampil",
+   "formasi": 2,
+   "pelamar": 0
+  }
+ ]
+}
