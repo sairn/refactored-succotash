@@ -18,6 +18,9 @@ Format REKAP.json mengikuti rekap manual: { metadata, ringkasan_unit,
 ringkasan_kelompok, daftar_formasi:[{instansi, unit_organisasi, kelompok_jabatan,
 jabatan, kebutuhan, pelamar_submit, lokasi_penempatan, catatan_penempatan}] }.
 
+Baris per formasi boleh memuat "pendidikan": [...] (kualifikasi persis seperti sumber) untuk memilih formasi
+yang tepat bila satu unit/prodi punya beberapa formasi berbeda kualifikasi (mis. poster dosen POLINES).
+
 Daftar tanpa angka (mis. poster "Formasi Minim Peminat" Polri): metadata.tanpa_angka = true,
 daftar_formasi berisi unit_organisasi = nama satker persis seperti segmen lok SSCASN + jabatan;
 kebutuhan/pelamar_submit boleh null. Kebutuhan diisi dari kuota SSCASN, pelamar_submit tetap null.
@@ -85,6 +88,11 @@ def match_row(row, ins_items):
     jab = norm(row.get("jabatan"))
     unit = norm(row.get("unit_organisasi"))
     cand = [it for it in ins_items if norm(it.get("jab")) == jab and unit in norm(it.get("lok"))]
+    # Opsional: "pendidikan" = daftar kualifikasi persis seperti di sumber (mis. ["S-2 Teknik Mesin"]),
+    # untuk membedakan beberapa formasi di unit/prodi yang sama (poster dosen per prodi).
+    pend = {norm(x) for x in row.get("pendidikan") or [] if norm(x)}
+    if pend:
+        cand = [it for it in cand if {norm(x) for x in str(it.get("pend") or "").split("|") if norm(x)} == pend]
     locs = [norm(x) for x in row.get("lokasi_penempatan") or [] if norm(x)]
     by_loc = [it for it in cand if any(l in norm(it.get("lok")) for l in locs)] if locs else []
 

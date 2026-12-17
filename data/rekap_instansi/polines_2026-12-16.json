@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "status_pelamar": "kosong pelamar (menurut POLINES)",
+    "total_kebutuhan": 21,
+    "tanggal_ekstrak": "2026-12-17",
+    "tanggal_posting": "2026-12-16",
+    "sumber": "Instagram @polinesofficial (Politeknik Negeri Semarang)",
+    "sumber_url": "https://www.instagram.com/p/DhA0RnKk_Oj/",
+    "portal_resmi": "https://polines.ac.id/"
+  },
+  "ringkasan_unit": [
+    {
+      "unit_organisasi": "Jurusan Teknik Elektro",
+      "kebutuhan": 3,
+      "persentase": 14.3
+    },
+    {
+      "unit_organisasi": "Jurusan Teknik Sipil",
+      "kebutuhan": 2,
+      "persentase": 9.5
+    },
+    {
+      "unit_organisasi": "Jurusan Teknik Mesin",
+      "kebutuhan": 4,
+      "persentase": 19.0
+    },
+    {
+      "unit_organisasi": "Jurusan Akuntansi",
+      "kebutuhan": 6,
+      "persentase": 28.6
+    },
+    {
+      "unit_organisasi": "Jurusan Administrasi Bisnis",
+      "kebutuhan": 6,
+      "persentase": 28.6
+    }
+  ],
+  "ringkasan_kelompok": [
+    {
+      "kelompok_jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 21,
+      "persentase": 100.0
+    }
+  ],
+  "daftar_formasi": [
+    {
+      "id": 1,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Prodi D-IV Teknologi Rekayasa Instalasi Listrik • Teknik Elektro, Teknik Tenaga Listrik, Rekayasa Tenaga Listrik (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Teknologi Rekayasa Instalasi Listrik"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Elektro",
+        "S-2 Teknik Tenaga Listrik",
+        "S-2 Rekayasa Tenaga Listrik"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 2,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Prodi D-III Teknik Elektronika • Bahasa Indonesia, Pendidikan Bahasa Indonesia (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Teknik Elektronika"
+      ],
+      "pendidikan": [
+        "S-2 Bahasa Indonesia",
+        "S-2 Pendidikan Bahasa Indonesia"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 3,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Prodi D-III Konstruksi Sipil • Teknik Sipil (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Konstruksi Sipil"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Sipil"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 4,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Prodi D-IV Teknologi Rekayasa Pembangkit Energi • Teknik Mesin (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Teknologi Rekayasa Pembangkit Energi"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Mesin"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 5,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Prodi D-IV Teknologi Rekayasa Pembangkit Energi • Teknik Elektro, Teknik Tenaga Listrik (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Teknologi Rekayasa Pembangkit Energi"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Elektro",
+        "S-2 Teknik Tenaga Listrik"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 6,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-III Keuangan dan Perbankan • Manajemen Keuangan (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Keuangan dan Perbankan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Keuangan"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 7,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-III Keuangan dan Perbankan • Manajemen Pemasaran (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Keuangan dan Perbankan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 8,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-IV Analis Keuangan • Manajemen Pemasaran, Manajemen Strategik (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Analis Keuangan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran",
+        "S-2 Manajemen Strategik"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 9,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-IV Perbankan Syariah • Manajemen, Manajemen Bisnis, Manajemen Pemasaran (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Perbankan Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen",
+        "S-2 Manajemen Bisnis",
+        "S-2 Manajemen Pemasaran"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 10,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-IV Komputerisasi Akuntansi • Akuntansi, Akuntansi Keuangan (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Komputerisasi Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 Akuntansi",
+        "S-2 Akuntansi Keuangan"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 11,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-IV Komputerisasi Akuntansi • Sistem Informasi, Sistem Informasi Akuntansi, Teknologi Informasi (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Komputerisasi Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 Sistem Informasi",
+        "S-2 Sistem Informasi Akuntansi",
+        "S-2 Teknologi Informasi"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 12,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-IV Manajemen Bisnis Internasional • Logistik, Logistik Agromaritim, Manajemen Logistik (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Manajemen Bisnis Internasional"
+      ],
+      "pendidikan": [
+        "S-2 Logistik",
+        "S-2 Logistik Agromaritim",
+        "S-2 Manajemen Logistik"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 13,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-IV Administrasi Bisnis Terapan • Manajemen Sistem Informasi, Sistem Informasi, Teknologi Informasi (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Administrasi Bisnis Terapan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Sistem Informasi",
+        "S-2 Sistem Informasi",
+        "S-2 Teknologi Informasi"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 14,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-IV Administrasi Bisnis Terapan • Bisnis Digital (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Administrasi Bisnis Terapan"
+      ],
+      "pendidikan": [
+        "S-2 Bisnis Digital"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV"
+    },
+    {
+      "id": 15,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-III Manajemen Pemasaran • Manajemen Pemasaran, Manajemen Pemasaran Digital, Pemasaran, Inovasi, Dan Teknologi, Terapan Pemasaran (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Manajemen Pemasaran"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran",
+        "S-2 Manajemen Pemasaran Digital",
+        "S-2 Pemasaran, Inovasi, Dan Teknologi",
+        "S-2 Terapan Pemasaran"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 16,
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-III Administrasi Bisnis • Administrasi Bisnis, Ilmu Administrasi (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Administrasi Bisnis"
+      ],
+      "pendidikan": [
+        "S-2 Administrasi Bisnis",
+        "S-2 Ilmu Administrasi"
+      ],
+      "catatan_penempatan": ""
+    }
+  ]
+}
