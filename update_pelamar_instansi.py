@@ -29,6 +29,11 @@ Format keterisian (mis. Kemenhut): { metadata, daftar_keterisian:[{unit_organisa
 jabatan, jenjang, status: optimal|belum_optimal|nol}] }. Formasi SSCASN dicocokkan lewat nama
 satker (segmen ke-3 lok, atau segmen ke-2 untuk unit setingkat Pusat) + jabatan/jenjang; jabatan di
 luar kelompok kehutanan masuk kolom "Jabatan Lainnya Non Bidang Kehutanan".
+Opsional "daftar_lokasi":[{unit_organisasi, satker, unit_penempatan_1, unit_penempatan_2, status:
+{"Jabatan|Jenjang": optimal|belum_optimal|nol}}] = status per unit penempatan (bidang/seksi; Kemenhut
+sejak 17 Des 2026). Disimpan ringkas sebagai entry["lokasi"] = [indeks satker, unit 1, unit 2, string
+status per kolom: O/B/- (nol)/. (kolom tidak ada)]; PWA memakai status lokasi yang cocok dengan segmen
+lok formasi (setelah satker), fallback ke status satker. Ringkasan formasi/kuota dihitung per formasi.
 metadata.basis menyatakan dasar status: "pelamar" (default; pelamar vs formasi) atau "ms"
 (pelamar Memenuhi Syarat vs formasi, dipakai Kemenhut sejak data 14 Des 2026); label di PWA mengikutinya.
 
@@ -351,6 +356,7 @@ def main_keterisian(args, rekap, meta):
         for st, v in by_status.items()
         if st != "nol"
     }
+    lokasi = build_lokasi(rekap.get("daftar_lokasi") or [], satkers, kolom, sel, ins_items, ringkasan)
 
     entry = {
         "key": args.key,
@@ -372,10 +378,68 @@ def main_keterisian(args, rekap, meta):
         "kolom": kolom,
         "sel": sel,
     }
+    if lokasi:
+        entry["lokasi"] = lokasi
     old = load_entry(args.key)
     if old and old.get("angka_pelamar"):
         entry["angka_pelamar"] = remap_angka(old, entry)
     save_entry(args, entry)
+
+
+def lnorm(text):
+    """Normalisasi sama dengan liveNorm() di app.js (huruf kecil + spasi tunggal)."""
+    return re.sub(r"\s+", " ", str(text or "").lower()).strip()
+
+
+def build_lokasi(lok_rows, satkers, kolom, sel, ins_items, ringkasan):
+    """Status per unit penempatan -> entry["lokasi"]; hitung ulang ringkasan formasi/kuota per formasi."""
+    if not lok_rows:
+        return None
+    code = {"optimal": "O", "belum_optimal": "B", "nol": "-"}
+    s_idx = {norm(name): i for i, (name, _) in enumerate(satkers)}
+    lokasi, lk, missing = [], {}, 0
+    for r in lok_rows:
+        si = s_idx.get(norm(r["satker"]))
+        if si is None:
+            missing += 1
+            continue
+        st = "".join(code.get((r.get("status") or {}).get(f"{f}|{j}"), ".") for f, j in kolom)
+        l1, l2 = r["unit_penempatan_1"], r.get("unit_penempatan_2") or ""
+        lokasi.append([si, l1, l2, st])
+        lk[(si, lnorm(l1), lnorm(l2))] = st
+    cell = {(c[0], c[1]): c[2] for c in sel}
+    k_idx = {(f, j): i for i, (f, j) in enumerate(kolom)}
+    agg, presisi = {}, {"lokasi": 0, "satker": 0}
+    for it in ins_items:
+        seg = [x.strip() for x in str(it.get("lok") or "").split("|")]
+        pos = next((p for p in (2, 1) if len(seg) > p and norm(seg[p]) in s_idx), None)
+        if pos is None:
+            continue
+        si = s_idx[norm(seg[pos])]
+        ki = k_idx.get(classify_jabatan(it.get("jab")))
+        if ki is None:
+            continue
+        l1 = lnorm(seg[pos + 1]) if len(seg) > pos + 1 else ""
+        l2 = lnorm(seg[pos + 2]) if len(seg) > pos + 2 else ""
+        st = lk.get((si, l1, l2)) or lk.get((si, l1, ""))
+        ch = st[ki] if st else ""
+        if ch in ("O", "B"):
+            presisi["lokasi"] += 1
+        else:
+            ch = cell.get((si, ki))
+            if not ch:
+                continue
+            presisi["satker"] += 1
+        b = agg.setdefault("belum_optimal" if ch == "B" else "optimal", [0, 0])
+        b[0] += 1
+        b[1] += int(it.get("jml") or 0)
+    for st, (nf, kq) in agg.items():
+        ringkasan.setdefault(st, {"sel": 0})
+        ringkasan[st].update({"formasi": nf, "kuota": kq})
+    print(f"  lokasi: {len(lokasi)} unit penempatan; formasi berstatus lokasi {presisi['lokasi']}, fallback satker {presisi['satker']}; satker tak dikenal {missing}")
+    for st, (nf, kq) in sorted(agg.items()):
+        print(f"    per formasi {st:<14} {nf:>5} formasi  {kq:>6} kuota")
+    return lokasi
 
 
 def load_entry(key):
