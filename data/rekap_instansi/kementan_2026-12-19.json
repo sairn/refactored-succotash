@@ -1,0 +1,380 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Pertanian",
+    "total_kebutuhan": 2364,
+    "total_submit": 103510,
+    "tanggal_ekstrak": "2026-12-19",
+    "data_jam": "12.46 WIB",
+    "status_pelamar": "pelamar submit per jabatan (semua unit)",
+    "sumber": "Portal CASN Kementerian Pertanian (Statistik Pelamar 19122026_2.pdf)",
+    "sumber_url": "https://casn.pertanian.go.id/2026/pengumuman/informasi-statistik-pelamarcpns-kementerian-pertanian-tahun-2026",
+    "portal_resmi": "https://casn.pertanian.go.id/"
+  },
+  "daftar_jabatan": [
+    {
+      "jabatan": "Analis Anggaran Ahli Pertama",
+      "kebutuhan": 8,
+      "pelamar_submit": 365
+    },
+    {
+      "jabatan": "Analis Hukum Ahli Pertama",
+      "kebutuhan": 14,
+      "pelamar_submit": 297
+    },
+    {
+      "jabatan": "Analis Kebijakan Ahli Pertama",
+      "kebutuhan": 27,
+      "pelamar_submit": 1905
+    },
+    {
+      "jabatan": "Analis Kerja Sama Ahli Pertama",
+      "kebutuhan": 6,
+      "pelamar_submit": 345
+    },
+    {
+      "jabatan": "Analis Pasar Hasil Pertanian Ahli Pertama",
+      "kebutuhan": 6,
+      "pelamar_submit": 939
+    },
+    {
+      "jabatan": "Analis Pemanfaatan Ilmu Pengetahuan dan Teknologi Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 27
+    },
+    {
+      "jabatan": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+      "kebutuhan": 32,
+      "pelamar_submit": 2879
+    },
+    {
+      "jabatan": "Analis Pengembangan Kompetensi ASN Ahli Pertama",
+      "kebutuhan": 2,
+      "pelamar_submit": 135
+    },
+    {
+      "jabatan": "Analis Prasarana dan Sarana Pertanian Ahli Pertama",
+      "kebutuhan": 144,
+      "pelamar_submit": 7103
+    },
+    {
+      "jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "kebutuhan": 36,
+      "pelamar_submit": 1322
+    },
+    {
+      "jabatan": "Apoteker Ahli Pertama",
+      "kebutuhan": 3,
+      "pelamar_submit": 578
+    },
+    {
+      "jabatan": "Arsiparis Ahli Pertama",
+      "kebutuhan": 18,
+      "pelamar_submit": 498
+    },
+    {
+      "jabatan": "Arsiparis Terampil",
+      "kebutuhan": 65,
+      "pelamar_submit": 282
+    },
+    {
+      "jabatan": "Asesor Sumber Daya Manusia Aparatur Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 137
+    },
+    {
+      "jabatan": "Asisten Perpustakaan Terampil",
+      "kebutuhan": 17,
+      "pelamar_submit": 100
+    },
+    {
+      "jabatan": "Auditor Ahli Pertama",
+      "kebutuhan": 5,
+      "pelamar_submit": 443
+    },
+    {
+      "jabatan": "Auditor Terampil",
+      "kebutuhan": 10,
+      "pelamar_submit": 197
+    },
+    {
+      "jabatan": "Dokter Ahli Pertama - Dokter (Umum)",
+      "kebutuhan": 1,
+      "pelamar_submit": 9
+    },
+    {
+      "jabatan": "Dokter Gigi Ahli Pertama - Dokter Gigi (Umum)",
+      "kebutuhan": 1,
+      "pelamar_submit": 4
+    },
+    {
+      "jabatan": "DOKUMENTALIS HUKUM",
+      "kebutuhan": 10,
+      "pelamar_submit": 13
+    },
+    {
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 49,
+      "pelamar_submit": 326
+    },
+    {
+      "jabatan": "Guru Ahli Pertama - GURU AGRIBISNIS PENGOLAHAN HASIL PERTANIAN",
+      "kebutuhan": 3,
+      "pelamar_submit": 7
+    },
+    {
+      "jabatan": "Guru Ahli Pertama - GURU AGRIBISNIS TERNAK",
+      "kebutuhan": 1,
+      "pelamar_submit": 1
+    },
+    {
+      "jabatan": "Guru Ahli Pertama - GURU BAHASA INGGRIS",
+      "kebutuhan": 1,
+      "pelamar_submit": 93
+    },
+    {
+      "jabatan": "Guru Ahli Pertama - GURU BIMBINGAN KONSELING",
+      "kebutuhan": 2,
+      "pelamar_submit": 21
+    },
+    {
+      "jabatan": "Guru Ahli Pertama - GURU PENDIDIKAN JASMANI, OLAHRAGA DAN KESEHATAN",
+      "kebutuhan": 1,
+      "pelamar_submit": 65
+    },
+    {
+      "jabatan": "Medik Veteriner Ahli Pertama",
+      "kebutuhan": 45,
+      "pelamar_submit": 1025
+    },
+    {
+      "jabatan": "Paramedik Veteriner Pemula",
+      "kebutuhan": 38,
+      "pelamar_submit": 353
+    },
+    {
+      "jabatan": "Paramedik Veteriner Terampil",
+      "kebutuhan": 32,
+      "pelamar_submit": 330
+    },
+    {
+      "jabatan": "Pemeriksa Perlindungan Varietas Tanaman Ahli Pertama",
+      "kebutuhan": 2,
+      "pelamar_submit": 254
+    },
+    {
+      "jabatan": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+      "kebutuhan": 32,
+      "pelamar_submit": 619
+    },
+    {
+      "jabatan": "Penata Laksana Barang Terampil",
+      "kebutuhan": 37,
+      "pelamar_submit": 375
+    },
+    {
+      "jabatan": "Penata Laksana Sumber Daya Air Terampil",
+      "kebutuhan": 36,
+      "pelamar_submit": 709
+    },
+    {
+      "jabatan": "Penata Perizinan Ahli Pertama",
+      "kebutuhan": 10,
+      "pelamar_submit": 2048
+    },
+    {
+      "jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+      "kebutuhan": 185,
+      "pelamar_submit": 9528
+    },
+    {
+      "jabatan": "Penerjemah Ahli Pertama - PENERJEMAH BAHASA INGGRIS",
+      "kebutuhan": 1,
+      "pelamar_submit": 19
+    },
+    {
+      "jabatan": "PENGADMINISTRASI PERKANTORAN",
+      "kebutuhan": 153,
+      "pelamar_submit": 31923
+    },
+    {
+      "jabatan": "Pengawas Alat Dan Mesin Pertanian Ahli Pertama",
+      "kebutuhan": 13,
+      "pelamar_submit": 2636
+    },
+    {
+      "jabatan": "Pengawas Benih Tanaman Ahli Pertama",
+      "kebutuhan": 20,
+      "pelamar_submit": 2735
+    },
+    {
+      "jabatan": "Pengawas Benih Tanaman Terampil",
+      "kebutuhan": 8,
+      "pelamar_submit": 136
+    },
+    {
+      "jabatan": "Pengawas Bibit Ternak Ahli Pertama",
+      "kebutuhan": 23,
+      "pelamar_submit": 3476
+    },
+    {
+      "jabatan": "Pengawas Bibit Ternak Terampil",
+      "kebutuhan": 33,
+      "pelamar_submit": 277
+    },
+    {
+      "jabatan": "Pengawas Mutu Hasil Pertanian Ahli Pertama",
+      "kebutuhan": 23,
+      "pelamar_submit": 2961
+    },
+    {
+      "jabatan": "Pengawas Mutu Pakan Ahli Pertama",
+      "kebutuhan": 15,
+      "pelamar_submit": 1179
+    },
+    {
+      "jabatan": "Pengawas Mutu Pakan Pemula",
+      "kebutuhan": 20,
+      "pelamar_submit": 253
+    },
+    {
+      "jabatan": "Pengawas Mutu Pakan Terampil",
+      "kebutuhan": 16,
+      "pelamar_submit": 50
+    },
+    {
+      "jabatan": "PENGELOLA KEPROTOKOLAN",
+      "kebutuhan": 3,
+      "pelamar_submit": 21
+    },
+    {
+      "jabatan": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+      "kebutuhan": 12,
+      "pelamar_submit": 1474
+    },
+    {
+      "jabatan": "Pengelola Sumber Daya Air Ahli Pertama",
+      "kebutuhan": 45,
+      "pelamar_submit": 1749
+    },
+    {
+      "jabatan": "Pengembang Teknologi Pembelajaran Ahli Pertama",
+      "kebutuhan": 24,
+      "pelamar_submit": 2060
+    },
+    {
+      "jabatan": "Pengendali Organisme Pengganggu Tumbuhan Ahli Pertama",
+      "kebutuhan": 21,
+      "pelamar_submit": 2286
+    },
+    {
+      "jabatan": "Pengendali Organisme Pengganggu Tumbuhan Pemula",
+      "kebutuhan": 4,
+      "pelamar_submit": 1257
+    },
+    {
+      "jabatan": "Pengendali Organisme Pengganggu Tumbuhan Terampil",
+      "kebutuhan": 10,
+      "pelamar_submit": 171
+    },
+    {
+      "jabatan": "PENGOLAH DATA DAN INFORMASI",
+      "kebutuhan": 215,
+      "pelamar_submit": 4118
+    },
+    {
+      "jabatan": "Penyuluh Pertanian Ahli Pertama",
+      "kebutuhan": 501,
+      "pelamar_submit": 3203
+    },
+    {
+      "jabatan": "PENYUSUN MATERI HUKUM DAN PERUNDANG-UNDANGAN",
+      "kebutuhan": 4,
+      "pelamar_submit": 34
+    },
+    {
+      "jabatan": "Perancang Peraturan Perundang-undangan Ahli Pertama",
+      "kebutuhan": 5,
+      "pelamar_submit": 181
+    },
+    {
+      "jabatan": "Perekam Medis Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 91
+    },
+    {
+      "jabatan": "Perekayasa Ahli Pertama",
+      "kebutuhan": 44,
+      "pelamar_submit": 474
+    },
+    {
+      "jabatan": "Perencana Ahli Pertama",
+      "kebutuhan": 32,
+      "pelamar_submit": 2714
+    },
+    {
+      "jabatan": "Pranata Hubungan Masyarakat Ahli Pertama",
+      "kebutuhan": 21,
+      "pelamar_submit": 895
+    },
+    {
+      "jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "kebutuhan": 29,
+      "pelamar_submit": 141
+    },
+    {
+      "jabatan": "Pranata Keuangan APBN Terampil",
+      "kebutuhan": 43,
+      "pelamar_submit": 402
+    },
+    {
+      "jabatan": "Pranata Komputer Ahli Pertama",
+      "kebutuhan": 51,
+      "pelamar_submit": 1168
+    },
+    {
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": 14,
+      "pelamar_submit": 81
+    },
+    {
+      "jabatan": "Pranata Laboratorium Kesehatan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 274
+    },
+    {
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 7,
+      "pelamar_submit": 126
+    },
+    {
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "kebutuhan": 23,
+      "pelamar_submit": 98
+    },
+    {
+      "jabatan": "Pustakawan Ahli Pertama",
+      "kebutuhan": 3,
+      "pelamar_submit": 104
+    },
+    {
+      "jabatan": "Statistisi Ahli Pertama",
+      "kebutuhan": 7,
+      "pelamar_submit": 46
+    },
+    {
+      "jabatan": "Teknisi Penelitian dan Perekayasaan Terampil",
+      "kebutuhan": 18,
+      "pelamar_submit": 733
+    },
+    {
+      "jabatan": "Terapis Gigi dan Mulut Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 31
+    },
+    {
+      "jabatan": "Widyaiswara Ahli Pertama",
+      "kebutuhan": 19,
+      "pelamar_submit": 601
+    }
+  ]
+}
