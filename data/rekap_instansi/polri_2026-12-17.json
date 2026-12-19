@@ -1,0 +1,954 @@
+{
+  "metadata": {
+    "instansi": "Kepolisian Negara",
+    "judul_sumber": "Formasi Minim Peminat - Pengadaan CPNS Polri T.A. 2026",
+    "keterangan": "Daftar formasi jabatan pada Satker Mabes Polri dan Polda Jajaran yang pada periode pendaftaran awal tercatat memiliki jumlah pelamar rendah (minim peminat). Sumber tidak mencantumkan jumlah pelamar maupun kebutuhan; kebutuhan diisi dari kuota SSCASN untuk jabatan itu di satker tersebut.",
+    "tanpa_angka": true,
+    "status_pelamar": "minim peminat pada periode pendaftaran awal",
+    "tanggal_posting": "2026-12-17",
+    "tanggal_ekstrak": "2026-12-20",
+    "sumber": "Instagram @asn_polri (SDM Polri)",
+    "sumber_url": "https://www.instagram.com/p/DhFJst6TmoA/",
+    "portal_resmi": ""
+  },
+  "daftar_formasi": [
+    {
+      "id": 1,
+      "no_poster": "A.1",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "DIVHUBINTER POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Analis Kebijakan Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "DIVHUBINTER POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 2,
+      "no_poster": "A.2",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "DIVHUMAS POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "DIVHUMAS POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 3,
+      "no_poster": "A.3",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "DIVKUM POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Analis Hukum Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "DIVKUM POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 4,
+      "no_poster": "A.4",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "ITWASUM POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "ITWASUM POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 5,
+      "no_poster": "A.5",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "KORBRIMOB POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Auditor Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "KORBRIMOB POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 6,
+      "no_poster": "A.5",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "KORBRIMOB POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "KORBRIMOB POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 7,
+      "no_poster": "A.6",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "KORTASTIPIDKOR POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Analis Anggaran Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "KORTASTIPIDKOR POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 8,
+      "no_poster": "A.7",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "PUSDOKKES POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Dokter Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "PUSDOKKES POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 9,
+      "no_poster": "A.7",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "PUSDOKKES POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "PUSDOKKES POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 10,
+      "no_poster": "A.7",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "PUSDOKKES POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "PUSDOKKES POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 11,
+      "no_poster": "A.8",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "PUSKEU POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "PUSKEU POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 12,
+      "no_poster": "A.9",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "SAHLI POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "SAHLI POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 13,
+      "no_poster": "A.10",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "SLOG POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Analis Anggaran Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "SLOG POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 14,
+      "no_poster": "A.11",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "SSDM POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "SSDM POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 15,
+      "no_poster": "A.12",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "STAMAOPS POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Analis Anggaran Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "STAMAOPS POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 16,
+      "no_poster": "A.12",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "STAMAOPS POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "STAMAOPS POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 17,
+      "no_poster": "A.12",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "STAMAOPS POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Statistisi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "STAMAOPS POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 18,
+      "no_poster": "A.13",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "STAMARENA POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Keuangan APBN Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "STAMARENA POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 19,
+      "no_poster": "A.13",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "STAMARENA POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "STAMARENA POLRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 20,
+      "no_poster": "A.14",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "STIK LEMDIKLAT POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "STIK LEMDIKLAT POLRI"
+      ],
+      "catatan_penempatan": "Poster menulis STIK LEMDIK POLRI; disesuaikan ke segmen SSCASN STIK LEMDIKLAT POLRI."
+    },
+    {
+      "id": 21,
+      "no_poster": "A.14",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "STIK LEMDIKLAT POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "STIK LEMDIKLAT POLRI"
+      ],
+      "catatan_penempatan": "Poster menulis STIK LEMDIK POLRI; disesuaikan ke segmen SSCASN STIK LEMDIKLAT POLRI."
+    },
+    {
+      "id": 22,
+      "no_poster": "A.14",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "STIK LEMDIKLAT POLRI",
+      "kelompok_jabatan": "Satker Mabes Polri",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "STIK LEMDIKLAT POLRI"
+      ],
+      "catatan_penempatan": "Poster menulis STIK LEMDIK POLRI; tidak ditemukan formasi Pranata Komputer Terampil di STIK/LEMDIKLAT POLRI pada SSCASN."
+    },
+    {
+      "id": 23,
+      "no_poster": "B.1",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA ACEH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA ACEH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 24,
+      "no_poster": "B.2",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA BANTEN",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA BANTEN"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 25,
+      "no_poster": "B.3",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA BENGKULU",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA BENGKULU"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 26,
+      "no_poster": "B.4",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA JATIM",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Sandiman Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA JATIM"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 27,
+      "no_poster": "B.5",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA KALTARA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA KALTARA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 28,
+      "no_poster": "B.5",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA KALTARA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA KALTARA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 29,
+      "no_poster": "B.5",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA KALTARA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA KALTARA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 30,
+      "no_poster": "B.6",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA KALTIM",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA KALTIM"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 31,
+      "no_poster": "B.7",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA KEP. BABEL",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Analis Keuangan Pusat dan Daerah Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA KEP. BABEL"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 32,
+      "no_poster": "B.7",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA KEP. BABEL",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA KEP. BABEL"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 33,
+      "no_poster": "B.8",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA KEPRI",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA KEPRI"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 34,
+      "no_poster": "B.9",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA MALUKU",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA MALUKU"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 35,
+      "no_poster": "B.9",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA MALUKU",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA MALUKU"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 36,
+      "no_poster": "B.10",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA MALUT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA MALUT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 37,
+      "no_poster": "B.10",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA MALUT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA MALUT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 38,
+      "no_poster": "B.11",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA METRO JAYA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA METRO JAYA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 39,
+      "no_poster": "B.12",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA NTT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA NTT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 40,
+      "no_poster": "B.12",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA NTT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA NTT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 41,
+      "no_poster": "B.12",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA NTT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA NTT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 42,
+      "no_poster": "B.13",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 43,
+      "no_poster": "B.13",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 44,
+      "no_poster": "B.14",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA BARAT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Analis Keuangan Pusat dan Daerah Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA BARAT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 45,
+      "no_poster": "B.14",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA BARAT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA BARAT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 46,
+      "no_poster": "B.14",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA BARAT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA BARAT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 47,
+      "no_poster": "B.15",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA BARAT DAYA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA BARAT DAYA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 48,
+      "no_poster": "B.15",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA BARAT DAYA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA BARAT DAYA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 49,
+      "no_poster": "B.16",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA TENGAH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Analis Hukum Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA TENGAH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 50,
+      "no_poster": "B.16",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA TENGAH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Analis Keuangan Pusat dan Daerah Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA TENGAH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 51,
+      "no_poster": "B.16",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA TENGAH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Auditor Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA TENGAH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 52,
+      "no_poster": "B.16",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA TENGAH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA TENGAH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 53,
+      "no_poster": "B.16",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA TENGAH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA TENGAH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 54,
+      "no_poster": "B.16",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA TENGAH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Penyuluh Hukum Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA TENGAH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 55,
+      "no_poster": "B.16",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA TENGAH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Perencana Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA TENGAH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 56,
+      "no_poster": "B.16",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA PAPUA TENGAH",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA PAPUA TENGAH"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 57,
+      "no_poster": "B.17",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULBAR",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULBAR"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 58,
+      "no_poster": "B.17",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULBAR",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULBAR"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 59,
+      "no_poster": "B.17",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULBAR",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULBAR"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 60,
+      "no_poster": "B.18",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULSEL",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULSEL"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 61,
+      "no_poster": "B.18",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULSEL",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULSEL"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 62,
+      "no_poster": "B.19",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULTENG",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Perencana Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULTENG"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 63,
+      "no_poster": "B.19",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULTENG",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULTENG"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 64,
+      "no_poster": "B.20",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULTRA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Perencana Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULTRA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 65,
+      "no_poster": "B.20",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULTRA",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULTRA"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 66,
+      "no_poster": "B.21",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULUT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULUT"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 67,
+      "no_poster": "B.21",
+      "instansi": "Kepolisian Negara",
+      "unit_organisasi": "POLDA SULUT",
+      "kelompok_jabatan": "Polda Jajaran",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "POLDA SULUT"
+      ],
+      "catatan_penempatan": ""
+    }
+  ]
+}
