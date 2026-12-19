@@ -27,6 +27,14 @@ Daftar tanpa angka (mis. poster "Formasi Minim Peminat" Polri): metadata.tanpa_a
 daftar_formasi berisi unit_organisasi = nama satker persis seperti segmen lok SSCASN + jabatan;
 kebutuhan/pelamar_submit boleh null. Kebutuhan diisi dari kuota SSCASN, pelamar_submit tetap null.
 
+Daftar tanpa angka per kualifikasi (mis. poster dosen Kemenag per kampus): baris boleh memuat
+"pendidikan": [kualifikasi] (cocok bila salah satu kualifikasi ada di pend SSCASN; set yang sama persis
+diutamakan), "prodi": [potongan nama prodi/lokasi] (awalan Magister/Doktor diabaikan bila perlu),
+jabatan boleh kosong (= semua jabatan), dan "pelamar_submit" bila poster kampus itu mencantumkan angka.
+Baris tanpa jabatan & tanpa prodi dipecah per formasi SSCASN agar kursi tidak terhitung ganda.
+metadata.sumber_unit = {satker: {sumber, sumber_url}} = akun resmi tiap satker (disalin ke entry);
+metadata.label_unit / label_baris = sebutan di web (mis. "kampus" / "formasi").
+
 Format per jabatan (mis. Kementan): { metadata, daftar_jabatan:[{jabatan, kebutuhan, pelamar_submit}] }.
 Setiap baris dicocokkan ke seluruh formasi SSCASN jabatan itu (lintas unit) lewat lnorm(jabatan),
 dan disimpan bersama jumlah_formasi & kuota_sscasn tanpa array item_ids.
@@ -137,6 +145,68 @@ def match_row_satker(row, ins_items):
     return ("tepat" if chosen else "tidak_ditemukan"), [it["id"] for it in chosen], kuota
 
 
+def cnorm(text):
+    return re.sub(r"[^a-z0-9]", "", str(text or "").lower())
+
+
+def pend_set(it):
+    return {cnorm(x) for x in str(it.get("pend") or "").split("|") if cnorm(x)}
+
+
+def match_row_kualifikasi(row, ins_items):
+    """Daftar tanpa angka per kualifikasi (dosen Kemenag): satker (segmen lok persis) + jabatan (opsional)
+    + kualifikasi pendidikan + potongan nama prodi (opsional)."""
+    unit = cnorm(row.get("unit_organisasi"))
+    jab = norm(row.get("jabatan"))
+    want = {cnorm(x) for x in row.get("pendidikan") or [] if cnorm(x)}
+    cand = [
+        it for it in ins_items
+        if unit in [cnorm(x) for x in str(it.get("lok") or "").split("|")]
+        and (not jab or norm(it.get("jab")) == jab)
+        and pend_set(it) & want
+    ]
+    prodi = [p for p in row.get("prodi") or [] if cnorm(p)]
+    if prodi and cand:
+        by = [it for it in cand if any(cnorm(p) in cnorm(it.get("lok")) for p in prodi)]
+        if not by:
+            short = [cnorm(re.sub(r"^(magister|doktor)\s+", "", p, flags=re.I)) for p in prodi]
+            by = [it for it in cand if any(h in cnorm(it.get("lok")) for h in short)]
+        cand = by
+    same = [it for it in cand if pend_set(it) == want]
+    if same and len(want) > 1:
+        cand = same
+    elif same and len(cand) > len(same) and prodi:
+        cand = same
+    kuota = sum(int(it.get("jml") or 0) for it in cand)
+    return ("tepat" if cand else "tidak_ditemukan"), [it["id"] for it in cand], kuota
+
+
+def expand_kualifikasi_rows(rows, ins_items):
+    """Baris yang hanya berisi kualifikasi (tanpa jabatan & prodi) dipecah per formasi SSCASN, dan
+    kualifikasi yang menunjuk formasi sama digabung, agar kursi tidak terhitung ganda."""
+    out, groups = [], {}
+    by_id = {it["id"]: it for it in ins_items}
+    for r in rows:
+        if not r.get("pendidikan") or r.get("jabatan") or r.get("prodi"):
+            out.append(r)
+            continue
+        _, ids, _ = match_row_kualifikasi(r, ins_items)
+        if not ids:
+            out.append(r)
+            continue
+        for i in ids:
+            key = (r["unit_organisasi"], i)
+            if key not in groups:
+                it = by_id[i]
+                segs = [x.strip() for x in str(it.get("lok") or "").split("|")]
+                prodi = re.sub(r"^Program Studi\s+", "", segs[-1])
+                prodi = re.sub(r"\s+(Fakultas .*|Pascasarjana)$", "", prodi).strip() or segs[-1]
+                groups[key] = {**r, "jabatan": it["jab"], "pendidikan": [], "prodi": [prodi], "_id": i}
+                out.append(groups[key])
+            groups[key]["pendidikan"] += [p for p in r["pendidikan"] if p not in groups[key]["pendidikan"]]
+    return out
+
+
 JAB_FAMILIES = [
     "Polisi Kehutanan",
     "Manggala Agni",
@@ -237,7 +307,7 @@ def main():
     tanpa_angka = bool(meta.get("tanpa_angka"))
     errors = []
     for i, r in enumerate(rows, 1):
-        for k in ("jabatan", "unit_organisasi"):
+        for k in ("unit_organisasi",) if (tanpa_angka and r.get("pendidikan")) else ("jabatan", "unit_organisasi"):
             if not str(r.get(k) or "").strip():
                 errors.append(f"baris {i}: '{k}' kosong")
         for k in () if tanpa_angka else ("kebutuhan", "pelamar_submit"):
@@ -258,17 +328,32 @@ def main():
         print(f"PERINGATAN: metadata.total_kebutuhan={meta['total_kebutuhan']} tetapi jumlah baris={total_need}")
 
     formasi = []
+    per_kualifikasi = tanpa_angka and any(r.get("pendidikan") for r in rows)
+    if per_kualifikasi:
+        rows = expand_kualifikasi_rows(rows, ins_items)
     print(f"Pencocokan {len(rows)} baris rekap dengan {len(ins_items)} formasi SSCASN {instansi}:")
     for i, r in enumerate(rows, 1):
-        presisi, ids, kuota = (match_row_satker if tanpa_angka else match_row)(r, ins_items)
-        # Daftar tanpa angka: kebutuhan diambil dari kuota SSCASN, pelamar tidak diketahui (null).
+        if r.get("_id"):
+            it = next(x for x in ins_items if x["id"] == r["_id"])
+            presisi, ids, kuota = "tepat", [it["id"]], int(it.get("jml") or 0)
+        else:
+            presisi, ids, kuota = (
+                match_row_kualifikasi if per_kualifikasi else match_row_satker if tanpa_angka else match_row
+            )(r, ins_items)
+        # Daftar tanpa angka: kebutuhan diambil dari kuota SSCASN, pelamar tidak diketahui (null)
+        # kecuali poster satker itu mencantumkan angka pelamar.
         need = kuota if tanpa_angka else r["kebutuhan"]
+        if tanpa_angka and isinstance(r.get("kebutuhan"), int) and r["kebutuhan"] != kuota:
+            print(f"  PERINGATAN baris {i}: kuota SSCASN {kuota} != poster {r['kebutuhan']}")
+        pel = r.get("pelamar_submit")
         formasi.append({
             "unit_organisasi": r["unit_organisasi"],
             "kelompok_jabatan": r.get("kelompok_jabatan") or "",
             "jabatan": r["jabatan"],
             "kebutuhan": need,
-            "pelamar_submit": None if tanpa_angka else r["pelamar_submit"],
+            "pelamar_submit": (pel if isinstance(pel, int) else None) if tanpa_angka else r["pelamar_submit"],
+            **({"pendidikan": r["pendidikan"]} if r.get("pendidikan") else {}),
+            **({"prodi": r["prodi"]} if r.get("prodi") else {}),
             "lokasi_penempatan": r.get("lokasi_penempatan") or [],
             "catatan_penempatan": r.get("catatan_penempatan") or "",
             "presisi": presisi,
@@ -291,6 +376,10 @@ def main():
         "status_pelamar": meta.get("status_pelamar") or "",
         # true = sumber hanya daftar satker x jabatan tanpa jumlah pelamar (mis. poster "minim peminat" Polri)
         "tanpa_angka": tanpa_angka,
+        **({"sumber_unit": meta["sumber_unit"]} if meta.get("sumber_unit") else {}),
+        **({"label_unit": meta["label_unit"]} if meta.get("label_unit") else {}),
+        **({"label_baris": meta["label_baris"]} if meta.get("label_baris") else {}),
+        **({"catatan": meta["catatan"]} if meta.get("catatan") else {}),
         "ringkasan_unit": rekap.get("ringkasan_unit") or [],
         "ringkasan_kelompok": rekap.get("ringkasan_kelompok") or [],
         "formasi": formasi,
