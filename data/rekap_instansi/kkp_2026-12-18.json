@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Kelautan dan Perikanan",
+    "status_pelamar": "0 pelamar submit SSCASN",
+    "total_kebutuhan": 30,
+    "total_formasi_sumber": 28,
+    "tanggal_ekstrak": "2026-12-20",
+    "tanggal_posting": "2026-12-18",
+    "sumber": "Instagram @rosdmaokkp",
+    "sumber_url": "https://www.instagram.com/p/DhHtvqPH18O/",
+    "portal_resmi": "https://sdmao.kkp.go.id/"
+  },
+  "ringkasan_unit": [
+    {
+      "unit_organisasi": "Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan",
+      "kebutuhan": 15,
+      "persentase": 50.0
+    },
+    {
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kebutuhan": 15,
+      "persentase": 50.0
+    }
+  ],
+  "ringkasan_kelompok": [
+    {
+      "kelompok_jabatan": "Terampil Non-Kapal",
+      "kebutuhan": 15,
+      "persentase": 50.0
+    },
+    {
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "kebutuhan": 15,
+      "persentase": 50.0
+    }
+  ],
+  "daftar_formasi": [
+    {
+      "id": 1,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan",
+      "kelompok_jabatan": "Terampil Non-Kapal",
+      "jabatan": "Penata Laksana Barang Terampil",
+      "kebutuhan": 12,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Entikong",
+        "Jayapura",
+        "Manado",
+        "Mataram",
+        "Tarakan",
+        "Banda Aceh",
+        "Baubau",
+        "Gorontalo",
+        "Merak",
+        "Palangkaraya",
+        "Sorong",
+        "Ternate"
+      ],
+      "catatan_penempatan": "Lokasi spesifik per jabatan (12 titik untuk 12 kebutuhan)."
+    },
+    {
+      "id": 2,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan",
+      "kelompok_jabatan": "Terampil Non-Kapal",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Palu",
+        "Sorong",
+        "Tahuna"
+      ],
+      "catatan_penempatan": "Lokasi spesifik per jabatan (3 titik untuk 3 kebutuhan)."
+    },
+    {
+      "id": 3,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Juru Mudi Kapal Kelas III",
+      "kebutuhan": 4,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Batam",
+        "Jakarta",
+        "Tual",
+        "Tahuna"
+      ],
+      "catatan_penempatan": "Batam (1), Jakarta (1), Tual (1), Tahuna (1)."
+    },
+    {
+      "id": 4,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Juru Minyak Kapal Kelas II",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Tual",
+        "Biak",
+        "Cilacap"
+      ],
+      "catatan_penempatan": "Tual (1), Biak (1), Cilacap (1)."
+    },
+    {
+      "id": 5,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Juru Mudi Kapal Kelas II",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Lampulo",
+        "Pontianak"
+      ],
+      "catatan_penempatan": "Lampulo (1), Pontianak (2)."
+    },
+    {
+      "id": 6,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Kelasi Kapal Kelas II",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Lampulo",
+        "Pontianak"
+      ],
+      "catatan_penempatan": "Poster menulis Lampulo (1) dan Pontianak (2) = 3 kebutuhan; di SSCASN formasi Lampulo memiliki 2 kursi dan Pontianak 2 kursi (total 4 kursi)."
+    },
+    {
+      "id": 7,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Juru Masak Kapal Kelas III",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Lampulo"
+      ],
+      "catatan_penempatan": "Lampulo (1)."
+    },
+    {
+      "id": 8,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Masinis III Kapal Kelas II",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Pontianak"
+      ],
+      "catatan_penempatan": "Pontianak (1)."
+    }
+  ]
+}
