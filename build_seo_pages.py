@@ -24,9 +24,12 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://formasicpns.my.id"
 DATA_DIR = os.path.join(ROOT, "data")
 LOC_INDEX = os.path.join(ROOT, "mobile_pwa", "location_index.json")
+SKD_2024 = os.path.join(ROOT, "mobile_pwa", "skd_2024.json")
+APP_JS = os.path.join(ROOT, "mobile_pwa", "app.js")
 
 MIN_FORMASI_JURUSAN = 12   # jurusan dengan formasi lebih sedikit tidak dibuatkan halaman (thin content)
 MAX_JURUSAN_PAGES = 500
+MIN_FORMASI_JABATAN = 12   # idem untuk halaman per jabatan
 TABLE_ROWS = 40
 HOME_JURUSAN_LINKS = 36
 
@@ -241,6 +244,8 @@ table{border-collapse:collapse;width:100%;font-size:.86rem;min-width:620px}th,td
 th{font-size:.74rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:var(--soft)}td.n,th.n{text-align:right;white-space:nowrap}tr:last-child td{border-bottom:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}.chips a,.chips .chip{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);text-decoration:none;font-size:.85rem;font-weight:600}
 .chips small{color:var(--muted);font-weight:500;margin-left:6px}.note{font-size:.8rem;color:var(--muted);margin-top:22px}
+.flinks{margin:0 0 10px;line-height:2.2}.flinks a{font-weight:600}
+.pro{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--primary);font-weight:800;text-decoration:none;margin:6px 0}
 footer{margin-top:40px;padding:20px 0 36px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
 """
 
@@ -274,6 +279,7 @@ def page(title, desc, path, h1, body, crumbs, date_mod, extra_ld=None):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>if(location.hostname.toLowerCase()==="cpns-radar-2026.pages.dev")location.replace("https://formasicpns.my.id"+location.pathname+location.search+location.hash);</script>
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
@@ -299,7 +305,7 @@ def page(title, desc, path, h1, body, crumbs, date_mod, extra_ld=None):
 {body}
 </main>
 <script>document.querySelectorAll('a.brand,nav.crumbs a[href="/"]').forEach(function(a){{a.addEventListener("click",function(){{try{{sessionStorage.setItem("cpns_fresh_home","1")}}catch(e){{}}}})}})</script>
-<footer><div class="wrap">Data publik SSCASN BKN, diperbarui {esc(date_mod)}. CPNS Radar 2026 bukan situs resmi pemerintah; selalu pastikan persyaratan di <a href="https://sscasn.bkn.go.id" rel="noopener">sscasn.bkn.go.id</a>.</div></footer>
+<footer><div class="wrap"><p class="flinks"><a href="/formasi/">Semua formasi</a> · <a href="/formasi/jadwal/">Jadwal CPNS 2026</a> · <a href="/formasi/sepi-pelamar/">Instansi sepi pelamar</a> · <a href="/formasi/nilai-skd-2024/">Nilai SKD 2024</a> · <a href="/tentang/">Tentang &amp; metodologi</a></p>Data publik SSCASN BKN, diperbarui {esc(date_mod)}. CPNS Radar 2026 bukan situs resmi pemerintah; selalu pastikan persyaratan di <a href="https://sscasn.bkn.go.id" rel="noopener">sscasn.bkn.go.id</a>.</div></footer>
 </body>
 </html>
 """
@@ -315,7 +321,7 @@ def stats_html(s, extra=None):
     return '<div class="stats">' + "".join(f'<div class="stat"><b>{esc(a)}</b><span>{esc(b)}</span></div>' for a, b in cells) + "</div>"
 
 
-def table_html(rows, total_groups, show_ins=True):
+def table_html(rows, total_groups, show_ins=True, jab_link=None):
     if not rows:
         return ""
     head = "<tr><th>Jabatan</th>" + ("<th>Instansi</th>" if show_ins else "") + '<th class="n">Kuota</th><th class="n">Lokasi</th><th>Gaji / bulan</th><th>Usia</th></tr>'
@@ -323,13 +329,43 @@ def table_html(rows, total_groups, show_ins=True):
     for r in rows:
         gaji = f"{rp(r['gmin'])} – {rp(r['gmax'])}" if r["gmax"] else "-"
         body.append(
-            f"<tr><td>{esc(title_case(r['jab']))}</td>"
+            f"<tr><td>{jab_cell(r['jab'], jab_link)}</td>"
             + (f"<td>{esc(SHORT_INS.get(r['ins'], r['ins']))}</td>" if show_ins else "")
             + f'<td class="n">{num(r["kuota"])}</td><td class="n">{num(len(r["units"]))}</td>'
             f"<td>{esc(gaji)}</td><td>{r['umin']}–{r['umax']} thn</td></tr>"
         )
     more = f'<p class="note">Menampilkan {len(rows)} dari {num(total_groups)} jabatan, diurutkan dari kuota terbanyak. Gunakan pencarian untuk daftar lengkap dan filter lokasi/usia.</p>' if total_groups > len(rows) else ""
     return f'<div class="tablewrap"><table>{head}{"".join(body)}</table></div>{more}'
+
+
+def jab_cell(jab, jab_link):
+    href = jab_link(jab) if jab_link else None
+    return f'<a href="{esc(href)}">{esc(title_case(jab))}</a>' if href else esc(title_case(jab))
+
+
+def simple_table(head, rows, num_cols=()):
+    th = "".join(f'<th class="n">{esc(h)}</th>' if i in num_cols else f"<th>{esc(h)}</th>" for i, h in enumerate(head))
+    trs = "".join("<tr>" + "".join(f'<td class="n">{c}</td>' if i in num_cols else f"<td>{c}</td>" for i, c in enumerate(r)) + "</tr>" for r in rows)
+    return f'<div class="tablewrap"><table><tr>{th}</tr>{trs}</table></div>'
+
+
+def base_jabatan(jab):
+    n = norm_key(jab)
+    return n.split(" - ")[0].strip() if " - " in n else n
+
+
+def load_schedule():
+    """Ambil CPNS_SCHEDULE_2026 dari app.js agar jadwal di halaman statis selalu sama dengan aplikasi."""
+    try:
+        with open(APP_JS, encoding="utf-8") as f:
+            src = f.read()
+    except OSError:
+        return []
+    m = re.search(r"const CPNS_SCHEDULE_2026 = \[(.*?)\];", src, re.S)
+    if not m:
+        return []
+    return [dict(zip(("name", "start", "end", "label"), t)) for t in re.findall(
+        r'name:\s*"([^"]+)",\s*start:\s*"([^"]+)",\s*end:\s*"([^"]+)",\s*label:\s*"([^"]+)"', m.group(1))]
 
 
 def chips_html(links):
@@ -391,6 +427,47 @@ def main():
     jur_path = lambda n: f"/formasi/jurusan/{jur_slugs[n]}/"
     app_link = lambda **kw: "/?" + "&".join(f"{k}={quote(str(v))}" for k, v in kw.items())
 
+    # ---- jabatan (dikelompokkan per nama dasar, tanpa spesialisasi " - ...")
+    by_jab = defaultdict(list)
+    for it in items:
+        by_jab[base_jabatan(it["jab"])].append(it)
+    jab_names = [n for n, v in sorted(by_jab.items(), key=lambda kv: -sum(i["jml"] for i in kv[1]))
+                 if len(v) >= MIN_FORMASI_JABATAN]
+    jab_slugs, used = {}, set()
+    for n in jab_names:
+        sl = slugify(n)
+        while sl in used:
+            sl += "-2"
+        used.add(sl)
+        jab_slugs[n] = sl
+    jab_path = lambda n: f"/formasi/jabatan/{jab_slugs[n]}/"
+    jab_link = lambda jab: jab_path(base_jabatan(jab)) if base_jabatan(jab) in jab_slugs else None
+
+    # ---- rangkuman SKD 2024 per instansi (hanya agregat; rincian per jabatan tetap fitur PRO di aplikasi)
+    skd_sum = {}
+    try:
+        with open(SKD_2024, encoding="utf-8") as f:
+            skd_raw = json.load(f).get("by_ins_jab", {})
+    except (OSError, ValueError):
+        skd_raw = {}
+    skd_group = defaultdict(list)
+    for k, v in skd_raw.items():
+        skd_group[k.split("||")[0]].append(v)
+    for name in by_ins:
+        rows_ = skd_group.get(norm_key(name))
+        if not rows_:
+            continue
+        meds = sorted(r["med_low"] for r in rows_)
+        skd_sum[name] = {
+            "nj": len(rows_), "f": sum(r["f"] for r in rows_), "pl": sum(r["pl"] for r in rows_),
+            "low": min(r["min_low"] for r in rows_), "tight": max(r["max_low"] for r in rows_),
+            "med": meds[len(meds) // 2] if len(meds) % 2 else round((meds[len(meds) // 2 - 1] + meds[len(meds) // 2]) / 2),
+            "top": max(r["max_top"] for r in rows_),
+            "b1": sum(1 for m in meds if m < 350), "b2": sum(1 for m in meds if 350 <= m < 400), "b3": sum(1 for m in meds if m >= 400),
+            "eks": sorted({r["eks"] for r in rows_ if r.get("eks")}),
+        }
+    skd_path = lambda n: f"/formasi/nilai-skd-2024/{ins_slugs[n]}/"
+
     # ---- instansi
     for name, its in by_ins.items():
         s = summarize(its)
@@ -424,9 +501,14 @@ def main():
                 f"gaji {rp(s['gmin'])}–{rp(s['gmax'])}. Cek jabatan, jurusan, dan lokasi penempatan.")
         body = (f'<p class="lead">{esc(intro)}</p>{stats_html(s, extra)}'
                 f'<a class="cta" href="{esc(app_link(instansi=name))}">Cari formasi {esc(short)} sesuai jurusan Anda →</a>'
-                f"<h2>Jabatan dengan kuota terbanyak di {esc(short)}</h2>{table_html(rows, ng, show_ins=False)}")
+                f"<h2>Jabatan dengan kuota terbanyak di {esc(short)}</h2>{table_html(rows, ng, show_ins=False, jab_link=jab_link)}")
         if jur_links:
             body += f"<h2>Jurusan yang paling banyak dibutuhkan</h2>{chips_html(jur_links)}"
+        sk = skd_sum.get(name)
+        if sk:
+            body += (f"<h2>Acuan nilai SKD 2024 {esc(short)}</h2><p>Pada seleksi CPNS 2024, nilai SKD terendah yang lolos ke tahap berikutnya "
+                     f"di instansi ini berkisar <b>{sk['low']}–{sk['tight']}</b> tergantung jabatan, dengan median batas lolos <b>{sk['med']}</b>. "
+                     f'<a href="{skd_path(name)}">Lihat rangkuman nilai SKD 2024 {esc(short)} →</a></p>')
         if top_prov:
             body += f"<h2>Sebaran penempatan {esc(short)} per provinsi</h2>" + chips_html(
                 [(p, prov_path(p), f"{num(k)} kuota") for p, k in top_prov])
@@ -461,7 +543,7 @@ def main():
                 f"{num(s['instansi'])} instansi. Lihat jabatan, jurusan, dan gaji per formasi.")
         body = (f'<p class="lead">{esc(intro)}</p>{stats_html(s)}'
                 f'<a class="cta" href="{esc(app_link(lokasi=name))}">Cari formasi di {esc(name)} sesuai jurusan Anda →</a>'
-                f"<h2>Jabatan dengan kuota terbanyak di {esc(name)}</h2>{table_html(rows, ng)}"
+                f"<h2>Jabatan dengan kuota terbanyak di {esc(name)}</h2>{table_html(rows, ng, jab_link=jab_link)}"
                 f"<h2>Instansi dengan kebutuhan terbanyak di {esc(name)}</h2>"
                 + chips_html([(SHORT_INS.get(n, n), ins_path(n), f"{num(k)} kuota") for n, k in top_ins]))
         if top_city:
@@ -505,7 +587,7 @@ def main():
                 f"{num(s['instansi'])} instansi. Cek jabatan, gaji, batas usia, dan lokasi penempatan.")
         body = (f'<p class="lead">{esc(intro)}</p>{stats_html(s)}'
                 f'<a class="cta" href="{esc(app_link(jurusan=name))}">Cek peluang {esc(label)} sesuai lokasi dan usia Anda →</a>'
-                f"<h2>Jabatan yang menerima {esc(label)}</h2>{table_html(rows, ng)}"
+                f"<h2>Jabatan yang menerima {esc(label)}</h2>{table_html(rows, ng, jab_link=jab_link)}"
                 f"<h2>Instansi yang membuka formasi untuk {esc(label)}</h2>"
                 + chips_html([(SHORT_INS.get(n, n), ins_path(n), f"{num(k)} kuota") for n, k in top_ins]))
         if top_prov:
@@ -519,32 +601,233 @@ def main():
                                [("Beranda", "/"), ("Formasi CPNS 2026", "/formasi/"), (label, None)], date_mod))
         urls.append((path, "0.7", "daily"))
 
+    # ---- jabatan
+    for name in jab_names:
+        its = by_jab[name]
+        s = summarize(its)
+        label = title_case(name)
+        rows, ng = aggregate_rows(its, TABLE_ROWS)
+        ins_k, prov_k, jur_k, jens = defaultdict(int), defaultdict(int), defaultdict(int), defaultdict(int)
+        for i in its:
+            ins_k[i["ins"]] += i["jml"]
+            if i["prov"]:
+                prov_k[i["prov"]] += i["jml"]
+            for j in i["jurs"]:
+                if j in jur_slugs:
+                    jur_k[j] += i["jml"]
+            for g in i["grp"].split("|"):
+                if g.strip():
+                    jens[g.strip()] += i["jml"]
+        top_ins = sorted(ins_k.items(), key=lambda x: -x[1])[:12]
+        intro = (f"Jabatan {label} dibuka di {num(s['instansi'])} instansi pada seleksi CPNS 2026, dengan {num(s['formasi'])} formasi "
+                 f"dan total kebutuhan {num(s['kuota'])} pegawai.")
+        if s["gmax"]:
+            intro += f" Estimasi gaji per bulan {rp(s['gmin'])}–{rp(s['gmax'])}."
+        jt = ", ".join(f"{g} ({num(k)})" for g, k in sorted(jens.items(), key=lambda x: -x[1])[:4])
+        if jt:
+            intro += f" Kebutuhan menurut jenjang pendidikan: {jt}."
+        title = make_title(label, s["kuota"])
+        desc = (f"Formasi CPNS 2026 jabatan {label}: {num(s['formasi'])} formasi, {num(s['kuota'])} kuota di {num(s['instansi'])} instansi"
+                + (f", gaji {rp(s['gmin'])}–{rp(s['gmax'])}" if s["gmax"] else "") + ". Cek syarat jurusan dan lokasi penempatan.")
+        body = (f'<p class="lead">{esc(intro)}</p>{stats_html(s)}'
+                f'<a class="cta" href="{esc(app_link(q=label))}">Cek formasi {esc(label)} sesuai jurusan dan lokasi Anda →</a>'
+                f"<h2>Formasi {esc(label)} per instansi</h2>{table_html(rows, ng)}"
+                f"<h2>Instansi yang membuka jabatan {esc(label)}</h2>"
+                + chips_html([(SHORT_INS.get(n, n), ins_path(n), f"{num(k)} kuota") for n, k in top_ins]))
+        jl = [(jurusan_label(j), jur_path(j), f"{num(k)} kuota") for j, k in sorted(jur_k.items(), key=lambda x: -x[1])[:16]]
+        if jl:
+            body += f"<h2>Jurusan yang diterima untuk {esc(label)}</h2>{chips_html(jl)}"
+        tp = sorted(prov_k.items(), key=lambda x: -x[1])[:10]
+        if tp:
+            body += f"<h2>Provinsi penempatan {esc(label)} terbanyak</h2>" + chips_html([(pv, prov_path(pv), f"{num(k)} kuota") for pv, k in tp])
+        path = jab_path(name)
+        write(dist, path, page(title, desc, path, f"Formasi CPNS 2026 Jabatan {label}", body,
+                               [("Beranda", "/"), ("Formasi CPNS 2026", "/formasi/"), (label, None)], date_mod))
+        urls.append((path, "0.7", "daily"))
+
+    # ---- instansi paling sepi pelamar (statistik BKN per instansi)
+    stat_date = parse_date(stats_updated) if stats_updated else date_mod
+    sepi = []
+    for name, its in by_ins.items():
+        st = stats.get(name)
+        kuota = sum(i["jml"] for i in its)
+        if st and kuota:
+            sepi.append((name, kuota, st["pelamar"], st.get("submit", 0)))
+    if sepi:
+        sepi.sort(key=lambda r: r[2] / r[1])
+        ratio = lambda a, b: f"{a / b:,.1f}".replace(",", "#").replace(".", ",").replace("#", ".")
+        rows_html = [[str(i + 1), f'<a href="{ins_path(n)}">{esc(SHORT_INS.get(n, n))}</a>', num(k), num(pl), num(sb),
+                      f"<b>{ratio(pl, k)}</b>", ratio(sb, k)] for i, (n, k, pl, sb) in enumerate(sepi)]
+        top3 = ", ".join(f"{SHORT_INS.get(n, n)} ({ratio(pl, k)} pelamar per kursi)" for n, k, pl, _ in sepi[:3])
+        date_txt = stats_updated.split(" ")[0:3]
+        date_txt = " ".join(date_txt) if stats_updated else date_mod
+        body = (f'<p class="lead">Per {esc(stats_updated or date_mod)}, instansi dengan pelamar paling sedikit dibandingkan kuotanya adalah {esc(top3)}. '
+                "Tabel di bawah mengurutkan seluruh instansi CPNS 2026 dari yang paling sepi pelamar.</p>"
+                '<a class="cta" href="/?tab=pelamar">Lihat radar &amp; tren pelamar lengkap di aplikasi →</a>'
+                "<h2>Peringkat instansi berdasarkan pelamar per kursi</h2>"
+                + simple_table(["#", "Instansi", "Kuota", "Pelamar", "Sudah submit", "Pelamar / kursi", "Submit / kursi"], rows_html, num_cols=(0, 2, 3, 4, 5, 6))
+                + "<h2>Cara membaca tabel ini</h2><ul>"
+                "<li><b>Pelamar / kursi</b> = jumlah pelamar terdaftar di instansi dibagi total kuota instansi. Makin kecil, makin sepi.</li>"
+                "<li>Pelamar yang <b>belum submit</b> masih bisa berpindah instansi, jadi angka submit lebih stabil daripada angka pelamar.</li>"
+                "<li>BKN hanya merilis statistik per instansi, bukan per formasi. Di dalam instansi yang ramai tetap bisa ada formasi yang sepi, dan sebaliknya. "
+                "Bandingkan juga jumlah jurusan yang diterima dan syarat tambahan di aplikasi.</li></ul>")
+        path = "/formasi/sepi-pelamar/"
+        write(dist, path, page(f"Instansi CPNS 2026 Paling Sepi Pelamar (Update {date_txt})",
+                               f"Peringkat {len(sepi)} instansi CPNS 2026 dari yang paling sepi pelamar per kursi, data BKN per {stats_updated or date_mod}. "
+                               f"Terendah: {SHORT_INS.get(sepi[0][0], sepi[0][0])}.",
+                               path, "Instansi CPNS 2026 Paling Sepi Pelamar", body,
+                               [("Beranda", "/"), ("Formasi CPNS 2026", "/formasi/"), ("Sepi pelamar", None)], stat_date))
+        urls.append((path, "0.8", "hourly"))
+
+    # ---- nilai SKD 2024 (rangkuman per instansi)
+    if skd_sum:
+        pro_note = ('<p>Rincian nilai per jabatan dan per lokasi, termasuk perbandingan dengan skor tryout Anda, tersedia di '
+                    '<a href="/?claim=pro">CPNS Radar PRO</a>.</p>')
+        for name, sk in skd_sum.items():
+            short = SHORT_INS.get(name, name)
+            eks = (f" Data 2024 diambil dari {', '.join(sk['eks'])} (nama instansi saat itu)." if sk["eks"] else "")
+            intro = (f"Rangkuman nilai SKD CPNS 2024 {name}: dari {num(sk['pl'])} peserta yang lolos ke tahap berikutnya (kode P/L) di "
+                     f"{num(sk['nj'])} jabatan, nilai terendah yang masih lolos berkisar {sk['low']}–{sk['tight']} tergantung jabatan, "
+                     f"dengan median batas lolos {sk['med']}. Nilai tertinggi yang tercatat {sk['top']}.{eks}")
+            cells = [(str(sk["low"]), "Batas lolos terendah"), (str(sk["med"]), "Median batas lolos"),
+                     (str(sk["tight"]), "Batas lolos tertinggi"), (str(sk["top"]), "Nilai tertinggi P/L")]
+            stats_box = '<div class="stats">' + "".join(f'<div class="stat"><b>{esc(a)}</b><span>{esc(b)}</span></div>' for a, b in cells) + "</div>"
+            dist_tbl = simple_table(["Median batas lolos jabatan", "Jumlah jabatan"],
+                                    [["di bawah 350 (relatif longgar)", num(sk["b1"])], ["350–399 (ketat)", num(sk["b2"])], ["400 ke atas (sangat ketat)", num(sk["b3"])]],
+                                    num_cols=(1,))
+            body = (f'<p class="lead">{esc(intro)}</p>{stats_box}'
+                    f'<a class="cta" href="{esc(app_link(instansi=name))}">Lihat formasi {esc(short)} 2026 →</a>'
+                    f"<h2>Sebaran tingkat kesulitan per jabatan</h2>{dist_tbl}"
+                    "<h2>Cara memakai angka ini</h2><ul>"
+                    "<li><b>Batas lolos</b> adalah nilai SKD terendah peserta yang lolos ke SKB pada sebuah jabatan. Targetkan skor tryout di atas median, bukan hanya di atas ambang batas.</li>"
+                    "<li>Ambang batas SKD 2024 adalah TWK 65, TIU 80, dan TKP 166 (total 311). Lolos ambang batas belum tentu lolos ke SKB karena peserta diperingkat per formasi.</li>"
+                    "<li>Formasi dan jumlah pelamar 2026 berbeda dari 2024, jadi gunakan sebagai gambaran persaingan, bukan jaminan.</li></ul>"
+                    + pro_note
+                    + f'<p><a href="{ins_path(name)}">Formasi CPNS 2026 {esc(short)}</a> · <a href="/formasi/nilai-skd-2024/">Nilai SKD 2024 instansi lain</a></p>')
+            path = skd_path(name)
+            write(dist, path, page(f"Nilai SKD CPNS 2024 {short}: Batas Lolos & Median",
+                                   f"Nilai lolos SKD CPNS 2024 {name}: batas terendah {sk['low']}, median {sk['med']}, tertinggi {sk['top']} dari "
+                                   f"{num(sk['pl'])} peserta P/L. Acuan target skor SKD CPNS 2026.",
+                                   path, f"Nilai SKD CPNS 2024 {name}", body,
+                                   [("Beranda", "/"), ("Nilai SKD 2024", "/formasi/nilai-skd-2024/"), (short, None)], date_mod))
+            urls.append((path, "0.7", "weekly"))
+        skd_rows = [[f'<a href="{skd_path(n)}">{esc(SHORT_INS.get(n, n))}</a>' + (f"<br><small>data 2024: {esc(', '.join(sk['eks']))}</small>" if sk["eks"] else ""), num(sk["nj"]), num(sk["pl"]), str(sk["low"]), f"<b>{sk['med']}</b>", str(sk["tight"])]
+                    for n, sk in sorted(skd_sum.items(), key=lambda kv: -kv[1]["med"])]
+        missing = sorted(SHORT_INS.get(n, n) for n in by_ins if n not in skd_sum)
+        body = ('<p class="lead">Berapa nilai SKD yang dibutuhkan untuk lolos CPNS? Halaman ini merangkum nilai peserta yang lolos ke SKB (kode P/L) '
+                "pada seleksi CPNS 2024, per instansi yang kembali membuka formasi di 2026. Diurutkan dari median batas lolos tertinggi.</p>"
+                '<div class="stats"><div class="stat"><b>65</b><span>Ambang batas TWK 2024</span></div><div class="stat"><b>80</b><span>Ambang batas TIU 2024</span></div>'
+                '<div class="stat"><b>166</b><span>Ambang batas TKP 2024</span></div><div class="stat"><b>311</b><span>Total ambang batas</span></div></div>'
+                "<h2>Nilai lolos SKD 2024 per instansi</h2>"
+                + simple_table(["Instansi", "Jabatan berdata", "Peserta P/L", "Batas terendah", "Median batas", "Batas tertinggi"], skd_rows, num_cols=(1, 2, 3, 4, 5))
+                + ("<p class=\"note\">Belum ada arsip nilai SKD 2024 untuk: " + esc(", ".join(missing)) + ".</p>" if missing else "")
+                + pro_note)
+        write(dist, "/formasi/nilai-skd-2024/", page(
+            "Nilai SKD CPNS 2024 per Instansi: Batas Lolos & Passing Grade",
+            f"Rangkuman nilai lolos SKD CPNS 2024 untuk {len(skd_sum)} instansi: batas lolos terendah, median, dan tertinggi. Ambang batas TWK 65, TIU 80, TKP 166.",
+            "/formasi/nilai-skd-2024/", "Nilai SKD CPNS 2024 per Instansi", body,
+            [("Beranda", "/"), ("Nilai SKD 2024", None)], date_mod))
+        urls.append(("/formasi/nilai-skd-2024/", "0.8", "weekly"))
+
+    # ---- jadwal (diambil dari CPNS_SCHEDULE_2026 di app.js)
+    schedule = load_schedule()
+    if schedule:
+        import datetime
+        today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).date().isoformat()
+        def status(st_):
+            if today > st_["end"]:
+                return "Selesai"
+            if today >= st_["start"]:
+                return "<b>Sedang berjalan</b>"
+            return "Akan datang"
+        nxt = next((x for x in schedule if x["start"] > today), None)
+        now_ = [x["name"] for x in schedule if x["start"] <= today <= x["end"]]
+        lead = "Jadwal lengkap seleksi CPNS 2026 dari pengumuman, pendaftaran SSCASN, seleksi administrasi, SKD, SKB, hingga usul NIP."
+        if now_:
+            lead += f" Tahap yang sedang berjalan: {', '.join(now_)}."
+        if nxt:
+            lead += f" Tahap berikutnya: {nxt['name']} ({nxt['label']})."
+        body = (f'<p class="lead">{esc(lead)}</p>'
+                + simple_table(["Tahapan", "Tanggal", "Status"], [[esc(x["name"]), esc(x["label"]), status(x)] for x in schedule])
+                + '<p class="note">Jadwal dapat berubah sewaktu-waktu. Selalu pastikan di pengumuman resmi '
+                  '<a href="https://sscasn.bkn.go.id" rel="noopener">sscasn.bkn.go.id</a> dan situs instansi tujuan.</p>'
+                + '<a class="cta" href="/?tab=jadwal">Buka linimasa interaktif →</a>'
+                + '<h2>Persiapan berikutnya</h2><ul><li>Cek <a href="/formasi/nilai-skd-2024/">nilai lolos SKD 2024 per instansi</a> untuk menentukan target skor.</li>'
+                  '<li>Pantau <a href="/formasi/sepi-pelamar/">instansi yang paling sepi pelamar</a>.</li>'
+                  '<li>Latihan soal SKD di <a href="/tryout/">tryout CPNS Radar</a>.</li></ul>')
+        write(dist, "/formasi/jadwal/", page(
+            "Jadwal CPNS 2026 Lengkap: Pendaftaran, SKD, SKB hingga NIP",
+            f"Jadwal seleksi CPNS 2026: pendaftaran {schedule[1]['label'] if len(schedule) > 1 else ''}, tahapan administrasi, sanggah, SKD, SKB, sampai usul NIP. Lengkap dengan status terbaru.",
+            "/formasi/jadwal/", "Jadwal Seleksi CPNS 2026", body,
+            [("Beranda", "/"), ("Jadwal CPNS 2026", None)], date_mod))
+        urls.append(("/formasi/jadwal/", "0.8", "daily"))
+
+    # ---- tentang & metodologi
+    about = (
+        '<p class="lead">CPNS Radar 2026 adalah alat bantu independen untuk mencari dan membandingkan formasi CPNS 2026 berdasarkan jurusan, '
+        "lokasi, usia, dan tingkat persaingan. Dikelola oleh @dataupdatee. Situs ini <b>tidak berafiliasi</b> dengan BKN maupun instansi pemerintah mana pun.</p>"
+        "<h2>Sumber data</h2><ul>"
+        f"<li><b>Formasi CPNS 2026</b>: API publik SSCASN BKN, ditarik otomatis beberapa kali sehari. Saat ini {num(total['formasi'])} formasi, {num(total['kuota'])} kuota, {num(total['instansi'])} instansi.</li>"
+        "<li><b>Statistik pelamar</b>: jumlah pelamar dan yang sudah submit per instansi yang dipublikasikan BKN.</li>"
+        "<li><b>Rekap resmi instansi</b>: rekap pelamar per formasi yang dipublikasikan instansi (misalnya KKP dan Kemenhut), bila tersedia.</li>"
+        "<li><b>Arsip CPNS 2024</b>: rekapitulasi resmi hasil SKD 2024 (peserta berkode P/L) dan rasio pelamar per kursi 2024 untuk jabatan yang sama.</li></ul>"
+        "<h2>Cara membaca angka</h2>"
+        "<h3>Skor Keterbukaan (12–99)</h3><p>Mengukur seberapa terbuka formasi secara struktur, dari dua hal: jumlah jurusan yang diterima (makin sedikit, makin tinggi skornya) "
+        "dan jumlah kuota (makin banyak, makin tinggi). Rumusnya: 0,78 × 100 / (1 + 0,22 × (jumlah jurusan − 1)) + min(25, 7 × log₂(kuota + 1)), dibatasi 12–99.</p>"
+        "<p><b>Batasan:</b> skor ini belum memperhitungkan jumlah pelamar, daya tarik lokasi, atau syarat tambahan. Diuji pada 2.503 formasi 2026 yang punya data 2024, "
+        "hubungannya dengan rasio pelamar per kursi 2024 tergolong lemah. Pakai sebagai saringan awal, lalu cek data pelamar dan nilai SKD 2024.</p>"
+        "<h3>Pelamar per kursi</h3><p>Jumlah pelamar instansi dibagi total kuota instansi. BKN hanya merilis angka per instansi, jadi ini rata-rata seluruh formasi di instansi tersebut. "
+        'Lihat <a href="/formasi/sepi-pelamar/">peringkat instansi paling sepi pelamar</a>.</p>'
+        "<h3>Nilai SKD 2024</h3><p>Nilai terendah peserta yang lolos ke SKB pada jabatan yang sama di seleksi 2024. "
+        'Lihat <a href="/formasi/nilai-skd-2024/">rangkuman per instansi</a>.</p>'
+        "<h2>Kontak</h2><p>Pertanyaan, koreksi data, atau kendala akses PRO: "
+        '<a href="https://wa.me/6281334667342" rel="noopener">WhatsApp admin CPNS Radar</a>.</p>'
+        "<p class=\"note\">Keputusan akhir kelulusan ditentukan oleh panitia seleksi. Selalu pastikan persyaratan di pengumuman resmi instansi dan sscasn.bkn.go.id.</p>")
+    write(dist, "/tentang/", page(
+        "Tentang CPNS Radar 2026: Sumber Data & Metodologi",
+        "Siapa pengelola CPNS Radar 2026, dari mana datanya, dan cara membaca Skor Keterbukaan, pelamar per kursi, serta nilai SKD 2024.",
+        "/tentang/", "Tentang CPNS Radar 2026", about,
+        [("Beranda", "/"), ("Tentang", None)], date_mod,
+        extra_ld={"@context": "https://schema.org", "@type": "AboutPage", "name": "Tentang CPNS Radar 2026", "url": SITE + "/tentang/",
+                  "publisher": {"@type": "Organization", "name": "CPNS Radar 2026 (@dataupdatee)", "url": SITE}}))
+    urls.append(("/tentang/", "0.5", "monthly"))
+
     # ---- hub /formasi/
     ins_sorted = sorted(by_ins.items(), key=lambda kv: -sum(i["jml"] for i in kv[1]))
     prov_sorted = sorted(by_prov.items(), key=lambda kv: -sum(i["jml"] for i in kv[1]))
     hub_ins = chips_html([(SHORT_INS.get(n, n), ins_path(n), f"{num(sum(i['jml'] for i in v))} kuota") for n, v in ins_sorted])
     hub_prov = chips_html([(n, prov_path(n), f"{num(sum(i['jml'] for i in v))} kuota") for n, v in prov_sorted])
     hub_jur = chips_html([(jurusan_label(n), jur_path(n), f"{num(sum(i['jml'] for i in by_jur[n]))} kuota") for n in jur_names])
+    hub_jab = chips_html([(title_case(n), jab_path(n), f"{num(sum(i['jml'] for i in by_jab[n]))} kuota") for n in jab_names])
+    guides = chips_html([("Jadwal CPNS 2026", "/formasi/jadwal/", ""), ("Instansi paling sepi pelamar", "/formasi/sepi-pelamar/", ""),
+                         ("Nilai SKD 2024 per instansi", "/formasi/nilai-skd-2024/", ""), ("Tentang & metodologi", "/tentang/", "")])
     hub_body = (f'<p class="lead">Seleksi CPNS 2026 membuka {num(total["formasi"])} formasi dengan total kebutuhan {num(total["kuota"])} pegawai '
                 f"dari {num(total['instansi'])} instansi pusat. Pilih instansi, provinsi, atau jurusan Anda untuk melihat daftar formasinya.</p>"
                 f'{stats_html(total)}<a class="cta" href="/">Cari formasi sesuai jurusan, lokasi, dan usia →</a>'
+                f"<h2>Panduan CPNS 2026</h2>{guides}"
                 f"<h2>Formasi CPNS 2026 per instansi</h2>{hub_ins}"
                 f"<h2>Formasi CPNS 2026 per provinsi</h2>{hub_prov}"
+                f"<h2>Formasi CPNS 2026 per jabatan</h2>{hub_jab}"
                 f"<h2>Formasi CPNS 2026 per jurusan</h2>{hub_jur}")
     write(dist, "/formasi/", page(
-        f"Formasi CPNS 2026: {num(total['formasi'])} Formasi per Instansi, Provinsi & Jurusan",
+        f"Formasi CPNS 2026: {num(total['formasi'])} Formasi per Instansi, Jabatan & Jurusan",
         f"Daftar lengkap formasi CPNS 2026 dari {num(total['instansi'])} instansi: {num(total['kuota'])} kuota. Telusuri per instansi, provinsi, atau jurusan pendidikan.",
-        "/formasi/", "Formasi CPNS 2026 per Instansi, Provinsi, dan Jurusan", hub_body,
+        "/formasi/", "Formasi CPNS 2026 per Instansi, Provinsi, Jabatan, dan Jurusan", hub_body,
         [("Beranda", "/"), ("Formasi CPNS 2026", None)], date_mod))
 
     # ---- tautan internal di beranda (di-inject ke dist/index.html)
     home_links = (
         '<nav class="seo-nav dash-header-card" aria-label="Jelajahi formasi CPNS 2026" style="margin-top:18px">'
         '<h2 style="font-size:.95rem;margin:0 0 8px">Jelajahi formasi CPNS 2026</h2>'
+        '<p style="margin:0 0 10px;font-size:.84rem;line-height:1.9"><a href="/formasi/jadwal/">Jadwal CPNS 2026</a> • '
+        '<a href="/formasi/sepi-pelamar/">Instansi paling sepi pelamar</a> • <a href="/formasi/nilai-skd-2024/">Nilai SKD 2024 per instansi</a> • '
+        '<a href="/tentang/">Tentang &amp; metodologi</a></p>'
         '<p style="margin:0 0 6px;font-size:.8rem;font-weight:700">Per instansi</p><p style="margin:0 0 10px;font-size:.84rem;line-height:1.9">'
         + " • ".join(f'<a href="{ins_path(n)}">{esc(SHORT_INS.get(n, n))}</a>' for n, _ in ins_sorted)
         + '</p><p style="margin:0 0 6px;font-size:.8rem;font-weight:700">Per provinsi</p><p style="margin:0 0 10px;font-size:.84rem;line-height:1.9">'
         + " • ".join(f'<a href="{prov_path(n)}">{esc(n)}</a>' for n, _ in prov_sorted)
+        + '</p><p style="margin:0 0 6px;font-size:.8rem;font-weight:700">Per jabatan</p><p style="margin:0 0 10px;font-size:.84rem;line-height:1.9">'
+        + " • ".join(f'<a href="{jab_path(n)}">{esc(title_case(n))}</a>' for n in jab_names[:24])
         + '</p><p style="margin:0 0 6px;font-size:.8rem;font-weight:700">Per jurusan</p><p style="margin:0;font-size:.84rem;line-height:1.9">'
         + " • ".join(f'<a href="{jur_path(n)}">{esc(jurusan_label(n))}</a>' for n in jur_names[:HOME_JURUSAN_LINKS])
         + ' • <a href="/formasi/">Lihat semua</a></p></nav>'
@@ -581,7 +864,8 @@ def main():
     with open(os.path.join(dist, "_redirects"), "w", encoding="utf-8", newline="\n") as f:
         f.write("/bandingkan / 302\n")
 
-    print(f"selesai: {len(urls)} URL (instansi {len(by_ins)}, provinsi {len(by_prov)}, jurusan {len(jur_names)}); sitemap lastmod {date_mod}")
+    print(f"selesai: {len(urls)} URL (instansi {len(by_ins)}, provinsi {len(by_prov)}, jurusan {len(jur_names)}, jabatan {len(jab_names)}, "
+          f"skd {len(skd_sum)}, jadwal {len(schedule)} tahap); sitemap lastmod {date_mod}")
 
 
 if __name__ == "__main__":
