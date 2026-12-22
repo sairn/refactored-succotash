@@ -169,11 +169,13 @@ def match_row_kualifikasi(row, ins_items):
     + kualifikasi pendidikan + potongan nama prodi (opsional)."""
     unit = cnorm(row.get("unit_organisasi"))
     jab = norm(row.get("jabatan"))
+    jf = norm(row.get("jenis_formasi"))
     want = {cnorm(x) for x in row.get("pendidikan") or [] if cnorm(x)}
     cand = [
         it for it in ins_items
         if unit in [cnorm(x) for x in str(it.get("lok") or "").split("|")]
         and (not jab or norm(it.get("jab")) == jab)
+        and (not jf or norm(it.get("jf")) == jf)
         and pend_set(it) & want
     ]
     prodi = [p for p in row.get("prodi") or [] if cnorm(p)]

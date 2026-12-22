@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "status_pelamar": "rekap pelamar sementara per formasi (menurut PNM)",
+    "label_angka": "pelamar",
+    "total_kebutuhan": 35,
+    "keterangan": "Poster 'Update Pelamar CASN Formasi Dosen dan Tenaga Kependidikan Politeknik Negeri Madiun 2026': seluruh 33 kursi dosen & 2 tendik (21 baris, No. Formasi = kode lokasi SSCASN) beserta jumlah pelamar.",
+    "tanggal_ekstrak": "2026-12-23",
+    "tanggal_posting": "2026-12-19",
+    "sumber": "Instagram @pnmofficial (Politeknik Negeri Madiun)",
+    "sumber_url": "https://www.instagram.com/p/DhJnKbBCD6B/",
+    "portal_resmi": "https://pnm.ac.id/"
+  },
+  "daftar_formasi": [
+    {
+      "id": 1,
+      "no_poster": "3528",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 5,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3528 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3528 = kode lokasi SSCASN • gabungan 4 umum & 1 disabilitas"
+    },
+    {
+      "id": 2,
+      "no_poster": "3529",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "3529 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3529 = kode lokasi SSCASN"
+    },
+    {
+      "id": 3,
+      "no_poster": "3530",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Listrik",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3530 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3530 = kode lokasi SSCASN"
+    },
+    {
+      "id": 4,
+      "no_poster": "3531",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3531 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3531 = kode lokasi SSCASN"
+    },
+    {
+      "id": 5,
+      "no_poster": "3532",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Komputer Kontrol",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3532 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3532 = kode lokasi SSCASN"
+    },
+    {
+      "id": 6,
+      "no_poster": "3533",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Perangkat Lunak",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3533 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3533 = kode lokasi SSCASN"
+    },
+    {
+      "id": 7,
+      "no_poster": "3534",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Otomotif",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3534 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3534 = kode lokasi SSCASN"
+    },
+    {
+      "id": 8,
+      "no_poster": "3535",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Otomasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3535 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3535 = kode lokasi SSCASN"
+    },
+    {
+      "id": 9,
+      "no_poster": "3536",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Perkeretaapian",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3536 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3536 = kode lokasi SSCASN"
+    },
+    {
+      "id": 10,
+      "no_poster": "3537",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Perkeretaapian",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "3537 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3537 = kode lokasi SSCASN"
+    },
+    {
+      "id": 11,
+      "no_poster": "3538",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Pemasaran Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3538 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3538 = kode lokasi SSCASN"
+    },
+    {
+      "id": 12,
+      "no_poster": "3539",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Rekayasa Konstruksi Jalan dan Jembatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3539 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3539 = kode lokasi SSCASN"
+    },
+    {
+      "id": 13,
+      "no_poster": "3540",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Rekayasa Konstruksi Jalan dan Jembatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3540 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3540 = kode lokasi SSCASN"
+    },
+    {
+      "id": 14,
+      "no_poster": "3541",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Bahasa Inggris Untuk Komunikasi Bisnis Dan Profesional",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3541 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3541 = kode lokasi SSCASN"
+    },
+    {
+      "id": 15,
+      "no_poster": "3542",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Administrasi Bisnis",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3542 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3542 = kode lokasi SSCASN"
+    },
+    {
+      "id": 16,
+      "no_poster": "3543",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Perpajakan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3543 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3543 = kode lokasi SSCASN"
+    },
+    {
+      "id": 17,
+      "no_poster": "3544",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3544 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3544 = kode lokasi SSCASN"
+    },
+    {
+      "id": 18,
+      "no_poster": "3545",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Sektor Publik",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3545 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3545 = kode lokasi SSCASN"
+    },
+    {
+      "id": 19,
+      "no_poster": "3546",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Sektor Publik",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3546 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3546 = kode lokasi SSCASN"
+    },
+    {
+      "id": 20,
+      "no_poster": "3547",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Bagian Perencanaan, Keuangan, dan Umum • Subbagian Umum",
+      "jabatan": "Penata Laksana Barang Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 52,
+      "lokasi_penempatan": [
+        "3547 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3547 = kode lokasi SSCASN"
+    },
+    {
+      "id": 21,
+      "no_poster": "3548",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Bagian Akademik dan Kemahasiswaan • Subbagian Akademik",
+      "jabatan": "Arsiparis Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 64,
+      "lokasi_penempatan": [
+        "3548 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3548 = kode lokasi SSCASN"
+    }
+  ]
+}
