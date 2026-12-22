@@ -26,6 +26,8 @@ yang tepat bila satu unit/prodi punya beberapa formasi berbeda kualifikasi (mis.
 Daftar tanpa angka (mis. poster "Formasi Minim Peminat" Polri): metadata.tanpa_angka = true,
 daftar_formasi berisi unit_organisasi = nama satker persis seperti segmen lok SSCASN + jabatan;
 kebutuhan/pelamar_submit boleh null. Kebutuhan diisi dari kuota SSCASN, pelamar_submit tetap null.
+Opsional "jenis_formasi" (UMUM, PENYANDANG DISABILITAS, ...) membatasi ke jenis formasi (jf) SSCASN itu
+(mis. lampiran perpanjangan Kemenimipas yang membedakan formasi umum & disabilitas di lokasi yang sama).
 
 Daftar tanpa angka per kualifikasi (mis. poster dosen Kemenag per kampus): baris boleh memuat
 "pendidikan": [kualifikasi] (cocok bila salah satu kualifikasi ada di pend SSCASN; set yang sama persis
@@ -137,9 +139,11 @@ def match_row_satker(row, ins_items):
     dengan unit_organisasi (agar "POLDA PAPUA" tidak ikut menangkap "POLDA PAPUA BARAT")."""
     jab = norm(row.get("jabatan"))
     unit = norm(row.get("unit_organisasi"))
+    jf = norm(row.get("jenis_formasi"))
     chosen = [
         it for it in ins_items
         if norm(it.get("jab")) == jab and unit in [norm(x) for x in str(it.get("lok") or "").split("|")]
+        and (not jf or norm(it.get("jf")) == jf)
     ]
     kuota = sum(int(it.get("jml") or 0) for it in chosen)
     return ("tepat" if chosen else "tidak_ditemukan"), [it["id"] for it in chosen], kuota

@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+    "judul_sumber": "Lampiran Pengumuman Nomor SDM/SA.02.01/23/2026 - Daftar Jabatan yang Dapat Dilamar pada Masa Perpanjangan Pendaftaran",
+    "keterangan": "Perpanjangan pendaftaran CPNS Kemenimipas 22-27 Des 2026 (Surat BKN 9002/B-KS.04.01/SD/K/2026) hanya untuk jabatan yang belum memenuhi rasio kebutuhan formasi dalam lampiran ini. Pelamar/submit pada jabatan di luar lampiran selama masa perpanjangan dinyatakan TMS pada seleksi administrasi. Sumber tidak mencantumkan jumlah pelamar; kebutuhan diisi dari kuota SSCASN.",
+    "tanpa_angka": true,
+    "status_pelamar": "belum memenuhi rasio kebutuhan formasi (dibuka pada perpanjangan 22-27 Des 2026)",
+    "tanggal_posting": "2026-12-21",
+    "tanggal_ekstrak": "2026-12-22",
+    "sumber": "Pengumuman BPSDM Kemenimipas No. SDM/SA.02.01/23/2026 (21 Des 2026)",
+    "sumber_url": "https://seleksicasn.kemenimipas.go.id/",
+    "portal_resmi": "https://seleksicasn.kemenimipas.go.id/"
+  },
+  "daftar_formasi": [
+    {
+      "id": 1,
+      "no_poster": "1",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "Kantor Wilayah Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Arsiparis Terampil",
+      "jabatan": "Arsiparis Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "Kantor Wilayah Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 2,
+      "no_poster": "2",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "Unit Pusat 1",
+      "kelompok_jabatan": "Arsiparis Terampil",
+      "jabatan": "Arsiparis Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "Unit Pusat 1"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 3,
+      "no_poster": "3",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Arsiparis Terampil",
+      "jabatan": "Arsiparis Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 4,
+      "no_poster": "4",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 2",
+      "kelompok_jabatan": "Arsiparis Terampil",
+      "jabatan": "Arsiparis Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 2"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 5,
+      "no_poster": "5",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 3",
+      "kelompok_jabatan": "Arsiparis Terampil",
+      "jabatan": "Arsiparis Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 3"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 6,
+      "no_poster": "6",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Asisten Pembimbing Kemasyarakatan Terampil",
+      "jabatan": "Asisten Pembimbing Kemasyarakatan Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 7,
+      "no_poster": "7",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 2",
+      "kelompok_jabatan": "Asisten Statistisi Terampil",
+      "jabatan": "Asisten Statistisi Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 2"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 8,
+      "no_poster": "8",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Dokter Ahli Pertama",
+      "jabatan": "Dokter Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 9,
+      "no_poster": "9",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Dokter Gigi Ahli Pertama",
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 10,
+      "no_poster": "10",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Dokumentalis Hukum",
+      "jabatan": "Dokumentalis Hukum",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 11,
+      "no_poster": "11",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 2",
+      "kelompok_jabatan": "Perekam Medis Ahli Pertama",
+      "jabatan": "Perekam Medis Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 2"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 12,
+      "no_poster": "12",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 2",
+      "kelompok_jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 2"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 13,
+      "no_poster": "13",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 3",
+      "kelompok_jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 3"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 14,
+      "no_poster": "14",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 4",
+      "kelompok_jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 4"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 15,
+      "no_poster": "15",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 5",
+      "kelompok_jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 5"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 16,
+      "no_poster": "16",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "Kantor Wilayah Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Pranata Keuangan APBN Terampil",
+      "jabatan": "Pranata Keuangan APBN Terampil",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "Kantor Wilayah Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": "Formasi penyandang disabilitas"
+    },
+    {
+      "id": 17,
+      "no_poster": "17",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "Unit Pusat 1",
+      "kelompok_jabatan": "Pranata Keuangan APBN Terampil",
+      "jabatan": "Pranata Keuangan APBN Terampil",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "Unit Pusat 1"
+      ],
+      "catatan_penempatan": "Formasi penyandang disabilitas"
+    },
+    {
+      "id": 18,
+      "no_poster": "18",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Pranata Keuangan APBN Terampil",
+      "jabatan": "Pranata Keuangan APBN Terampil",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": "Formasi penyandang disabilitas"
+    },
+    {
+      "id": 19,
+      "no_poster": "19",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 2",
+      "kelompok_jabatan": "Pranata Keuangan APBN Terampil",
+      "jabatan": "Pranata Keuangan APBN Terampil",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 2"
+      ],
+      "catatan_penempatan": "Formasi penyandang disabilitas"
+    },
+    {
+      "id": 20,
+      "no_poster": "20",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Pranata Keuangan APBN Terampil",
+      "jabatan": "Pranata Keuangan APBN Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 21,
+      "no_poster": "21",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "Kantor Wilayah Imigrasi dan Pemasyarakatan 5",
+      "kelompok_jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "Kantor Wilayah Imigrasi dan Pemasyarakatan 5"
+      ],
+      "catatan_penempatan": "Formasi penyandang disabilitas"
+    },
+    {
+      "id": 22,
+      "no_poster": "22",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": "Formasi penyandang disabilitas"
+    },
+    {
+      "id": 23,
+      "no_poster": "23",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 18",
+      "kelompok_jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 18"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 24,
+      "no_poster": "24",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 4",
+      "kelompok_jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 4"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 25,
+      "no_poster": "25",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 8",
+      "kelompok_jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 8"
+      ],
+      "catatan_penempatan": ""
+    },
+    {
+      "id": 26,
+      "no_poster": "26",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "unit_organisasi": "UPT Imigrasi dan Pemasyarakatan 1",
+      "kelompok_jabatan": "Psikolog Klinis Ahli Pertama",
+      "jabatan": "Psikolog Klinis Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": null,
+      "pelamar_submit": null,
+      "lokasi_penempatan": [
+        "UPT Imigrasi dan Pemasyarakatan 1"
+      ],
+      "catatan_penempatan": ""
+    }
+  ]
+}
