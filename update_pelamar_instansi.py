@@ -39,6 +39,7 @@ jabatan boleh kosong (= semua jabatan), dan "pelamar_submit" bila poster kampus 
 Baris tanpa jabatan & tanpa prodi dipecah per formasi SSCASN agar kursi tidak terhitung ganda.
 metadata.sumber_unit = {satker: {sumber, sumber_url}} = akun resmi tiap satker (disalin ke entry);
 metadata.label_unit / label_baris = sebutan di web (mis. "kampus" / "formasi").
+metadata.label_angka = sebutan angka pelamar_submit di web bila sumber tidak menyebut "submit" (mis. "pelamar").
 
 Format per jabatan (mis. Kementan): { metadata, daftar_jabatan:[{jabatan, kebutuhan, pelamar_submit}] }.
 Setiap baris dicocokkan ke seluruh formasi SSCASN jabatan itu (lintas unit) lewat lnorm(jabatan),
@@ -389,6 +390,7 @@ def main():
         **({"sumber_unit": meta["sumber_unit"]} if meta.get("sumber_unit") else {}),
         **({"label_unit": meta["label_unit"]} if meta.get("label_unit") else {}),
         **({"label_baris": meta["label_baris"]} if meta.get("label_baris") else {}),
+        **({"label_angka": meta["label_angka"]} if meta.get("label_angka") else {}),
         **({"catatan": meta["catatan"]} if meta.get("catatan") else {}),
         **({"perpanjangan_terbatas": meta["perpanjangan_terbatas"]} if meta.get("perpanjangan_terbatas") else {}),
         "ringkasan_unit": rekap.get("ringkasan_unit") or [],
