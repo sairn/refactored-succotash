@@ -116,6 +116,9 @@ def match_row(row, ins_items):
     jab = norm(row.get("jabatan"))
     unit = norm(row.get("unit_organisasi"))
     cand = [it for it in ins_items if norm(it.get("jab")) == jab and unit in norm(it.get("lok"))]
+    jf = norm(row.get("jenis_formasi"))
+    if jf:
+        cand = [it for it in cand if norm(it.get("jf")) == jf]
     # Opsional: "pendidikan" = daftar kualifikasi persis seperti di sumber (mis. ["S-2 Teknik Mesin"]),
     # untuk membedakan beberapa formasi di unit/prodi yang sama (poster dosen per prodi).
     pend = {norm(x) for x in row.get("pendidikan") or [] if norm(x)}

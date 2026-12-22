@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Kelautan dan Perikanan",
+    "status_pelamar": "0 pelamar submit SSCASN",
+    "total_kebutuhan": 19,
+    "total_formasi_sumber": 18,
+    "keterangan": "Poster 'Hari Terakhir Penutupan Pendaftaran CPNS': 19 formasi (kebutuhan) pada 18 jabatan belum memiliki pelamar yang menyelesaikan submit. Angka '18 jabatan' di poster = jumlah titik formasi SSCASN (jabatan x lokasi); tabel poster berisi 6 jabatan.",
+    "tanggal_ekstrak": "2026-12-23",
+    "tanggal_posting": "2026-12-20",
+    "sumber": "Instagram @kkpgoid",
+    "sumber_url": "https://www.instagram.com/p/DhM97UVmEON/",
+    "portal_resmi": "https://sdmao.kkp.go.id/"
+  },
+  "ringkasan_unit": [
+    {
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kebutuhan": 11,
+      "persentase": 57.9
+    },
+    {
+      "unit_organisasi": "Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan",
+      "kebutuhan": 8,
+      "persentase": 42.1
+    }
+  ],
+  "ringkasan_kelompok": [
+    {
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "kebutuhan": 11,
+      "persentase": 57.9
+    },
+    {
+      "kelompok_jabatan": "Terampil Non-Kapal",
+      "kebutuhan": 8,
+      "persentase": 42.1
+    }
+  ],
+  "daftar_formasi": [
+    {
+      "id": 1,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Juru Minyak Kapal Kelas II",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Tual",
+        "Biak",
+        "Cilacap"
+      ],
+      "catatan_penempatan": "Poster hanya menyebut lokasi gabungan unit (Tual, Biak, Cilacap, Lampulo, Pontianak, Batam, Jakarta, Tahuna); titik per jabatan disamakan dengan rekap 18 Des & kuota SSCASN."
+    },
+    {
+      "id": 2,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Juru Mudi Kapal Kelas II",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Lampulo",
+        "Pontianak"
+      ],
+      "catatan_penempatan": "Lampulo (1), Pontianak (2), sama dengan rekap 18 Des."
+    },
+    {
+      "id": 3,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Juru Mudi Kapal Kelas III",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Batam",
+        "Jakarta",
+        "Tual",
+        "Tahuna"
+      ],
+      "catatan_penempatan": "Batam, Jakarta, Tual, Tahuna (masing-masing 1)."
+    },
+    {
+      "id": 4,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Ditjen Pengawasan Sumber Daya Kelautan dan Perikanan",
+      "kelompok_jabatan": "Awak Kapal Pengawas",
+      "jabatan": "Kelasi Kapal Kelas II",
+      "jenis_formasi": "PUTRA/PUTRI PAPUA",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Biak"
+      ],
+      "catatan_penempatan": "Formasi Putra/Putri Papua; satu-satunya di SSCASN ada di Stasiun PSDKP Biak."
+    },
+    {
+      "id": 5,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan",
+      "kelompok_jabatan": "Terampil Non-Kapal",
+      "jabatan": "Penata Laksana Barang Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 7,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Manado",
+        "Tarakan",
+        "Baubau",
+        "Gorontalo",
+        "Palangkaraya",
+        "Sorong",
+        "Ternate"
+      ],
+      "catatan_penempatan": "7 dari 8 lokasi unit di poster (Tahuna tidak punya formasi jabatan ini di SSCASN)."
+    },
+    {
+      "id": 6,
+      "instansi": "Kementerian Kelautan dan Perikanan",
+      "unit_organisasi": "Badan Pengendalian dan Pengawasan Mutu Hasil Kelautan dan Perikanan",
+      "kelompok_jabatan": "Terampil Non-Kapal",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Tahuna"
+      ],
+      "catatan_penempatan": "Tahuna (1)."
+    }
+  ]
+}
