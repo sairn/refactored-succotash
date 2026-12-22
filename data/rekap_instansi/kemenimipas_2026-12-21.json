@@ -9,7 +9,14 @@
     "tanggal_ekstrak": "2026-12-22",
     "sumber": "Pengumuman BPSDM Kemenimipas No. SDM/SA.02.01/23/2026 (21 Des 2026)",
     "sumber_url": "https://seleksicasn.kemenimipas.go.id/",
-    "portal_resmi": "https://seleksicasn.kemenimipas.go.id/"
+    "portal_resmi": "https://seleksicasn.kemenimipas.go.id/",
+    "perpanjangan_terbatas": {
+      "mulai": "2026-12-22",
+      "selesai": "2026-12-27",
+      "dasar": "Pengumuman BPSDM Kemenimipas No. SDM/SA.02.01/23/2026",
+      "catatan": "Pelamar yang mendaftar dan/atau submit pada jabatan di luar daftar ini selama masa perpanjangan dinyatakan Tidak Memenuhi Syarat (TMS) pada seleksi administrasi."
+    },
+    "label_baris": "formasi"
   },
   "daftar_formasi": [
     {

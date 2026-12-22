@@ -28,6 +28,9 @@ daftar_formasi berisi unit_organisasi = nama satker persis seperti segmen lok SS
 kebutuhan/pelamar_submit boleh null. Kebutuhan diisi dari kuota SSCASN, pelamar_submit tetap null.
 Opsional "jenis_formasi" (UMUM, PENYANDANG DISABILITAS, ...) membatasi ke jenis formasi (jf) SSCASN itu
 (mis. lampiran perpanjangan Kemenimipas yang membedakan formasi umum & disabilitas di lokasi yang sama).
+metadata.perpanjangan_terbatas = {mulai, selesai, dasar, catatan} (YYYY-MM-DD): daftar ini satu-satunya formasi
+instansi yang boleh dilamar pada masa perpanjangan; PWA memberi peringatan TMS pada formasi instansi itu yang
+tidak ada di daftar selama mulai..selesai, dan label "dibuka pada perpanjangan" pada formasi di daftar.
 
 Daftar tanpa angka per kualifikasi (mis. poster dosen Kemenag per kampus): baris boleh memuat
 "pendidikan": [kualifikasi] (cocok bila salah satu kualifikasi ada di pend SSCASN; set yang sama persis
@@ -384,6 +387,7 @@ def main():
         **({"label_unit": meta["label_unit"]} if meta.get("label_unit") else {}),
         **({"label_baris": meta["label_baris"]} if meta.get("label_baris") else {}),
         **({"catatan": meta["catatan"]} if meta.get("catatan") else {}),
+        **({"perpanjangan_terbatas": meta["perpanjangan_terbatas"]} if meta.get("perpanjangan_terbatas") else {}),
         "ringkasan_unit": rekap.get("ringkasan_unit") or [],
         "ringkasan_kelompok": rekap.get("ringkasan_kelompok") or [],
         "formasi": formasi,
