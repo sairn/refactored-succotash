@@ -1,0 +1,1624 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "judul_sumber": "Pelamar formasi CPNS kampus Kemendiktisaintek (dihimpun dari unggahan masing-masing kampus)",
+    "status_pelamar": "jumlah pelamar per formasi menurut kampus",
+    "label_angka": "pelamar",
+    "label_unit": "kampus",
+    "label_baris": "formasi",
+    "total_kebutuhan": 134,
+    "tanggal_ekstrak": "2026-12-23",
+    "tanggal_posting": "2026-12-20",
+    "sumber": "akun resmi 3 kampus Kemendiktisaintek (dihimpun dari unggahan masing-masing kampus)",
+    "sumber_url": "",
+    "portal_resmi": "",
+    "sumber_unit": {
+      "Politeknik Negeri Semarang": {
+        "sumber": "Instagram @polinesofficial (Politeknik Negeri Semarang)",
+        "sumber_url": "https://www.instagram.com/p/DhA0RnKk_Oj/",
+        "data_per": "2026-12-16",
+        "isi": "kosong pelamar (0 pelamar), hanya formasi yang belum ada pelamarnya",
+        "portal_resmi": "https://polines.ac.id/"
+      },
+      "Politeknik Negeri Madiun": {
+        "sumber": "Instagram @pnmofficial (Politeknik Negeri Madiun)",
+        "sumber_url": "https://www.instagram.com/p/DhJnKbBCD6B/",
+        "data_per": "2026-12-19",
+        "isi": "seluruh formasi beserta jumlah pelamar",
+        "portal_resmi": "https://pnm.ac.id/"
+      },
+      "Universitas Tidar": {
+        "sumber": "Instagram @untidar.official (Universitas Tidar)",
+        "sumber_url": "https://www.instagram.com/p/DhM_vmUmOVY/",
+        "data_per": "2026-12-20",
+        "isi": "seluruh formasi beserta jumlah pelamar",
+        "portal_resmi": "https://untidar.ac.id/"
+      }
+    },
+    "catatan": "Tiap kampus merilis daftar sendiri dengan tanggal berbeda (lihat tanggal di tiap kampus): Universitas Tidar dan Politeknik Negeri Madiun mencantumkan seluruh formasi beserta jumlah pelamar, Politeknik Negeri Semarang hanya formasi yang masih 0 pelamar."
+  },
+  "daftar_formasi": [
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Prodi D-IV Teknologi Rekayasa Instalasi Listrik • Teknik Elektro, Teknik Tenaga Listrik, Rekayasa Tenaga Listrik (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Teknologi Rekayasa Instalasi Listrik"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Elektro",
+        "S-2 Teknik Tenaga Listrik",
+        "S-2 Rekayasa Tenaga Listrik"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 1
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Prodi D-III Teknik Elektronika • Bahasa Indonesia, Pendidikan Bahasa Indonesia (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Teknik Elektronika"
+      ],
+      "pendidikan": [
+        "S-2 Bahasa Indonesia",
+        "S-2 Pendidikan Bahasa Indonesia"
+      ],
+      "catatan_penempatan": "",
+      "id": 2
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Prodi D-III Konstruksi Sipil • Teknik Sipil (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Konstruksi Sipil"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Sipil"
+      ],
+      "catatan_penempatan": "",
+      "id": 3
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Prodi D-IV Teknologi Rekayasa Pembangkit Energi • Teknik Mesin (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Teknologi Rekayasa Pembangkit Energi"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Mesin"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 4
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Prodi D-IV Teknologi Rekayasa Pembangkit Energi • Teknik Elektro, Teknik Tenaga Listrik (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Teknologi Rekayasa Pembangkit Energi"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Elektro",
+        "S-2 Teknik Tenaga Listrik"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 5
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-III Keuangan dan Perbankan • Manajemen Keuangan (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Keuangan dan Perbankan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Keuangan"
+      ],
+      "catatan_penempatan": "",
+      "id": 6
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-III Keuangan dan Perbankan • Manajemen Pemasaran (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Keuangan dan Perbankan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran"
+      ],
+      "catatan_penempatan": "",
+      "id": 7
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-IV Analis Keuangan • Manajemen Pemasaran, Manajemen Strategik (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Analis Keuangan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran",
+        "S-2 Manajemen Strategik"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 8
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-IV Perbankan Syariah • Manajemen, Manajemen Bisnis, Manajemen Pemasaran (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Perbankan Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen",
+        "S-2 Manajemen Bisnis",
+        "S-2 Manajemen Pemasaran"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 9
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-IV Komputerisasi Akuntansi • Akuntansi, Akuntansi Keuangan (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Komputerisasi Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 Akuntansi",
+        "S-2 Akuntansi Keuangan"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 10
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Prodi D-IV Komputerisasi Akuntansi • Sistem Informasi, Sistem Informasi Akuntansi, Teknologi Informasi (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Komputerisasi Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 Sistem Informasi",
+        "S-2 Sistem Informasi Akuntansi",
+        "S-2 Teknologi Informasi"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 11
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-IV Manajemen Bisnis Internasional • Logistik, Logistik Agromaritim, Manajemen Logistik (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Manajemen Bisnis Internasional"
+      ],
+      "pendidikan": [
+        "S-2 Logistik",
+        "S-2 Logistik Agromaritim",
+        "S-2 Manajemen Logistik"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 12
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-IV Administrasi Bisnis Terapan • Manajemen Sistem Informasi, Sistem Informasi, Teknologi Informasi (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Administrasi Bisnis Terapan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Sistem Informasi",
+        "S-2 Sistem Informasi",
+        "S-2 Teknologi Informasi"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 13
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-IV Administrasi Bisnis Terapan • Bisnis Digital (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Administrasi Bisnis Terapan"
+      ],
+      "pendidikan": [
+        "S-2 Bisnis Digital"
+      ],
+      "catatan_penempatan": "Poster menulis S.Tr untuk prodi D-IV",
+      "id": 14
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-III Manajemen Pemasaran • Manajemen Pemasaran, Manajemen Pemasaran Digital, Pemasaran, Inovasi, Dan Teknologi, Terapan Pemasaran (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Manajemen Pemasaran"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran",
+        "S-2 Manajemen Pemasaran Digital",
+        "S-2 Pemasaran, Inovasi, Dan Teknologi",
+        "S-2 Terapan Pemasaran"
+      ],
+      "catatan_penempatan": "",
+      "id": 15
+    },
+    {
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Prodi D-III Administrasi Bisnis • Administrasi Bisnis, Ilmu Administrasi (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-III Administrasi Bisnis"
+      ],
+      "pendidikan": [
+        "S-2 Administrasi Bisnis",
+        "S-2 Ilmu Administrasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 16
+    },
+    {
+      "no_poster": "3528",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 5,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3528 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3528 = kode lokasi SSCASN • gabungan 4 umum & 1 disabilitas",
+      "id": 17
+    },
+    {
+      "no_poster": "3529",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "3529 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3529 = kode lokasi SSCASN",
+      "id": 18
+    },
+    {
+      "no_poster": "3530",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Listrik",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3530 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3530 = kode lokasi SSCASN",
+      "id": 19
+    },
+    {
+      "no_poster": "3531",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3531 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3531 = kode lokasi SSCASN",
+      "id": 20
+    },
+    {
+      "no_poster": "3532",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Komputer Kontrol",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3532 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3532 = kode lokasi SSCASN",
+      "id": 21
+    },
+    {
+      "no_poster": "3533",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Perangkat Lunak",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3533 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3533 = kode lokasi SSCASN",
+      "id": 22
+    },
+    {
+      "no_poster": "3534",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Otomotif",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3534 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3534 = kode lokasi SSCASN",
+      "id": 23
+    },
+    {
+      "no_poster": "3535",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Otomasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3535 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3535 = kode lokasi SSCASN",
+      "id": 24
+    },
+    {
+      "no_poster": "3536",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Perkeretaapian",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3536 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3536 = kode lokasi SSCASN",
+      "id": 25
+    },
+    {
+      "no_poster": "3537",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Perkeretaapian",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "3537 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3537 = kode lokasi SSCASN",
+      "id": 26
+    },
+    {
+      "no_poster": "3538",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Pemasaran Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3538 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3538 = kode lokasi SSCASN",
+      "id": 27
+    },
+    {
+      "no_poster": "3539",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Rekayasa Konstruksi Jalan dan Jembatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3539 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3539 = kode lokasi SSCASN",
+      "id": 28
+    },
+    {
+      "no_poster": "3540",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Rekayasa Konstruksi Jalan dan Jembatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3540 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3540 = kode lokasi SSCASN",
+      "id": 29
+    },
+    {
+      "no_poster": "3541",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Bahasa Inggris Untuk Komunikasi Bisnis Dan Profesional",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3541 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3541 = kode lokasi SSCASN",
+      "id": 30
+    },
+    {
+      "no_poster": "3542",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Administrasi Bisnis",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3542 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3542 = kode lokasi SSCASN",
+      "id": 31
+    },
+    {
+      "no_poster": "3543",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Perpajakan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3543 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3543 = kode lokasi SSCASN",
+      "id": 32
+    },
+    {
+      "no_poster": "3544",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3544 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3544 = kode lokasi SSCASN",
+      "id": 33
+    },
+    {
+      "no_poster": "3545",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Sektor Publik",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3545 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3545 = kode lokasi SSCASN",
+      "id": 34
+    },
+    {
+      "no_poster": "3546",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Sektor Publik",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3546 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3546 = kode lokasi SSCASN",
+      "id": 35
+    },
+    {
+      "no_poster": "3547",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Bagian Perencanaan, Keuangan, dan Umum • Subbagian Umum",
+      "jabatan": "Penata Laksana Barang Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 52,
+      "lokasi_penempatan": [
+        "3547 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3547 = kode lokasi SSCASN",
+      "id": 36
+    },
+    {
+      "no_poster": "3548",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Bagian Akademik dan Kemahasiswaan • Subbagian Akademik",
+      "jabatan": "Arsiparis Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 64,
+      "lokasi_penempatan": [
+        "3548 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3548 = kode lokasi SSCASN",
+      "id": 37
+    },
+    {
+      "no_poster": "1",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Elektro",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Elektro"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 REKAYASA ELEKTRO",
+        "S-2 REKAYASA INSTRUMENTASI DAN KONTROL",
+        "S-2 TEKNIK INSTRUMENTASI DAN KONTROL"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Elektro",
+      "id": 38
+    },
+    {
+      "no_poster": "2",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Elektro (Telekomunikasi)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Elektro"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK TELEKOMUNIKASI",
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 REKAYASA ELEKTRO",
+        "S-2 REKAYASA TELEKOMUNIKASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Elektro (Telekomunikasi)",
+      "id": 39
+    },
+    {
+      "no_poster": "3",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Mekatronika (Elektro/Instr.)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Mekatronika"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 REKAYASA ELEKTRO",
+        "S-2 REKAYASA INSTRUMENTASI DAN KONTROL",
+        "S-2 TEKNIK INSTRUMENTASI DAN KONTROL"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Mekatronika (Elektro/Instr.)",
+      "id": 40
+    },
+    {
+      "no_poster": "4",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Mekatronika (Mesin)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Mekatronika"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN",
+        "S-2 REKAYASA MESIN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Mekatronika (Mesin)",
+      "id": 41
+    },
+    {
+      "no_poster": "5",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknologi Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknologi Informasi"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 TEKNOLOGI INFORMASI",
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknologi Informasi",
+      "id": 42
+    },
+    {
+      "no_poster": "6",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Mesin",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Mesin"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MANUFAKTUR",
+        "S-2 TEKNIK MESIN",
+        "S-2 REKAYASA MANUFAKTUR",
+        "S-2 REKAYASA MESIN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Mesin",
+      "id": 43
+    },
+    {
+      "no_poster": "7",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • D-IV Tek. Rekayasa Perancangan Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Teknologi Rekayasa Perancangan Manufaktur"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MANUFAKTUR",
+        "S-2 REKAYASA MANUFAKTUR"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-IV Tek. Rekayasa Perancangan Manufaktur",
+      "id": 44
+    },
+    {
+      "no_poster": "8",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Industri",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Industri"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INDUSTRI",
+        "S-2 REKAYASA INDUSTRI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Industri",
+      "id": 45
+    },
+    {
+      "no_poster": "9",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Sipil",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Sipil"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK SIPIL",
+        "S-2 REKAYASA SIPIL"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Sipil",
+      "id": 46
+    },
+    {
+      "no_poster": "10",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ilmu Sosial dan Ilmu Politik • S-1 Ilmu Administrasi Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 4,
+      "pelamar_submit": 41,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Ilmu Administrasi Negara"
+      ],
+      "pendidikan": [
+        "S-2 ADMINISTRASI PUBLIK",
+        "S-2 KEBIJAKAN PUBLIK"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Ilmu Administrasi Negara",
+      "id": 47
+    },
+    {
+      "no_poster": "11",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ilmu Sosial dan Ilmu Politik • S-1 Hukum",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Hukum"
+      ],
+      "pendidikan": [
+        "S-2 HUKUM PIDANA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Hukum",
+      "id": 48
+    },
+    {
+      "no_poster": "12",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ilmu Sosial dan Ilmu Politik • S-1 Ilmu Komunikasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Ilmu Komunikasi"
+      ],
+      "pendidikan": [
+        "S-2 ILMU KOMUNIKASI",
+        "S-2 MEDIA DAN KOMUNIKASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Ilmu Komunikasi",
+      "id": 49
+    },
+    {
+      "no_poster": "13",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Agroteknologi (Ilmu Tanah)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Agroteknologi"
+      ],
+      "pendidikan": [
+        "S-2 ILMU TANAH",
+        "S-2 SAINS TANAH"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Agroteknologi (Ilmu Tanah)",
+      "id": 50
+    },
+    {
+      "no_poster": "14",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Agroteknologi (Entomologi)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Agroteknologi"
+      ],
+      "pendidikan": [
+        "S-2 ENTOMOLOGI PERTANIAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Agroteknologi (Entomologi)",
+      "id": 51
+    },
+    {
+      "no_poster": "15",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Agroteknologi (Agronomi)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Agroteknologi"
+      ],
+      "pendidikan": [
+        "S-3 AGRONOMI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Agroteknologi (Agronomi)",
+      "id": 52
+    },
+    {
+      "no_poster": "16",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Agribisnis",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Agribisnis"
+      ],
+      "pendidikan": [
+        "S-2 EKONOMI PERTANIAN",
+        "S-2 AGRIBISNIS",
+        "S-2 SOSIAL EKONOMI PERTANIAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Agribisnis",
+      "id": 53
+    },
+    {
+      "no_poster": "17",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Gizi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 9,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Gizi"
+      ],
+      "pendidikan": [
+        "S-2 ILMU GIZI",
+        "S-2 GIZI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Gizi",
+      "id": 54
+    },
+    {
+      "no_poster": "18",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Teknologi Pangan (S-3 Pangan)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknologi Pangan"
+      ],
+      "pendidikan": [
+        "S-3 TEKNOLOGI PANGAN DAN HASIL PERTANIAN",
+        "S-3 ILMU PANGAN",
+        "S-3 TEKNOLOGI HASIL PERTANIAN",
+        "S-3 TEKNOLOGI PANGAN",
+        "S-3 SAINS PANGAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Teknologi Pangan (S-3 Pangan)",
+      "id": 55
+    },
+    {
+      "no_poster": "19",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Teknologi Pangan (TIP)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknologi Pangan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNOLOGI INDUSTRI PERTANIAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknologi Pangan (TIP)",
+      "id": 56
+    },
+    {
+      "no_poster": "20",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Teknologi Pangan (Rek. Pertanian)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknologi Pangan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK PERTANIAN",
+        "S-2 REKAYASA PERTANIAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknologi Pangan (Rek. Pertanian)",
+      "id": 57
+    },
+    {
+      "no_poster": "21",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (S-3 Farmasi)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi D-III Farmasi"
+      ],
+      "pendidikan": [
+        "S-3 ILMU FARMASI",
+        "S-3 FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • D-III Farmasi (S-3 Farmasi)",
+      "id": 58
+    },
+    {
+      "no_poster": "22",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (Klinis)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Program Studi D-III Farmasi"
+      ],
+      "pendidikan": [
+        "S-2 FARMASI",
+        "S-2 FARMASI KLINIS",
+        "S-2 ILMU FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Farmasi (Klinis)",
+      "id": 59
+    },
+    {
+      "no_poster": "23",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (Industri)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi D-III Farmasi"
+      ],
+      "pendidikan": [
+        "S-2 FARMASI",
+        "S-2 FARMASI INDUSTRI",
+        "S-2 ILMU FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Farmasi (Industri)",
+      "id": 60
+    },
+    {
+      "no_poster": "24",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (Umum 1)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "2481 | Universitas Tidar"
+      ],
+      "pendidikan": [
+        "S-2 FARMASI",
+        "S-2 ILMU FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Farmasi (Umum 1) • kode lokasi SSCASN 2481 (asumsi urutan Umum 1/Umum 2)",
+      "id": 61
+    },
+    {
+      "no_poster": "25",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (Umum 2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "2482 | Universitas Tidar"
+      ],
+      "pendidikan": [
+        "S-2 FARMASI",
+        "S-2 ILMU FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Farmasi (Umum 2) • kode lokasi SSCASN 2482 (asumsi urutan Umum 1/Umum 2)",
+      "id": 62
+    },
+    {
+      "no_poster": "26",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Akuakultur (Budidaya)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 18,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuakultur"
+      ],
+      "pendidikan": [
+        "S-2 ILMU PERIKANAN",
+        "S-2 BUDIDAYA PERAIRAN",
+        "S-2 AKUAKULTUR"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Akuakultur (Budidaya)",
+      "id": 63
+    },
+    {
+      "no_poster": "27",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Akuakultur (Bioteknologi)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuakultur"
+      ],
+      "pendidikan": [
+        "S-2 PERIKANAN",
+        "S-2 BIOTEKNOLOGI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Akuakultur (Bioteknologi)",
+      "id": 64
+    },
+    {
+      "no_poster": "28",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Akuakultur (MSDP)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuakultur"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN SUMBER DAYA PERAIRAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Akuakultur (MSDP)",
+      "id": 65
+    },
+    {
+      "no_poster": "29",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Biologi (Pend.)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Biologi"
+      ],
+      "pendidikan": [
+        "S-2 PENDIDIKAN BIOLOGI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Pendidikan Biologi (Pend.)",
+      "id": 66
+    },
+    {
+      "no_poster": "30",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Biologi (Murni)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 14,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Biologi"
+      ],
+      "pendidikan": [
+        "S-2 BIOLOGI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Pendidikan Biologi (Murni)",
+      "id": 67
+    },
+    {
+      "no_poster": "31",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Biologi (S-3)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Biologi"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN BIOLOGI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pendidikan Biologi (S-3)",
+      "id": 68
+    },
+    {
+      "no_poster": "32",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan IPA",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 3,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan IPA"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN ILMU PENGETAHUAN ALAM"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pendidikan IPA",
+      "id": 69
+    },
+    {
+      "no_poster": "33",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Matematika",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 9,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Matematika"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN MATEMATIKA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pendidikan Matematika",
+      "id": 70
+    },
+    {
+      "no_poster": "34",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pend. Bahasa & Sastra Indonesia",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Bahasa Dan Sastra Indonesia"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN BAHASA INDONESIA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pend. Bahasa & Sastra Indonesia",
+      "id": 71
+    },
+    {
+      "no_poster": "35",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Bahasa Inggris",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Bahasa Inggris"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN BAHASA INGGRIS"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pendidikan Bahasa Inggris",
+      "id": 72
+    },
+    {
+      "no_poster": "36",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 PPKn (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 23,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Pancasila Dan Kewarganegaraan"
+      ],
+      "pendidikan": [
+        "S-2 PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 PPKn (S-2)",
+      "id": 73
+    },
+    {
+      "no_poster": "37",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 PPKn (S-3)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Pancasila Dan Kewarganegaraan"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 PPKn (S-3)",
+      "id": 74
+    },
+    {
+      "no_poster": "38",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Ekonomi Pembangunan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Ekonomi Pembangunan"
+      ],
+      "pendidikan": [
+        "S-2 EKONOMI",
+        "S-2 EKONOMI BISNIS",
+        "S-2 EKONOMI TERAPAN",
+        "S-2 EKONOMI KEUANGAN DAN PERBANKAN",
+        "S-2 EKONOMI PEMBANGUNAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Ekonomi Pembangunan",
+      "id": 75
+    },
+    {
+      "no_poster": "39",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Akuntansi (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 AKUNTANSI",
+        "S-2 ILMU AKUNTANSI",
+        "S-2 SAINS AKUNTANSI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Akuntansi (S-2)",
+      "id": 76
+    },
+    {
+      "no_poster": "40",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Akuntansi (S-3)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuntansi"
+      ],
+      "pendidikan": [
+        "S-3 ILMU AKUNTANSI",
+        "S-3 SAINS AKUNTANSI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Akuntansi (S-3)",
+      "id": 77
+    },
+    {
+      "no_poster": "41",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • D-III Akuntansi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Program Studi D-III Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 AKUNTANSI",
+        "S-2 ILMU AKUNTANSI",
+        "S-2 SAINS AKUNTANSI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Akuntansi",
+      "id": 78
+    },
+    {
+      "no_poster": "42",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • D-IV Akuntansi Perpajakan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Akuntansi Perpajakan"
+      ],
+      "pendidikan": [
+        "S-2 AKUNTANSI",
+        "S-2 ILMU AKUNTANSI",
+        "S-2 SAINS AKUNTANSI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-IV Akuntansi Perpajakan",
+      "id": 79
+    },
+    {
+      "no_poster": "43",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Manajemen",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 57,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Manajemen"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Manajemen",
+      "id": 80
+    },
+    {
+      "no_poster": "44",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Pariwisata",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pariwisata"
+      ],
+      "pendidikan": [
+        "S-2 KAJIAN PARIWISATA",
+        "S-2 PERENCANAAN KEPARIWISATAAN",
+        "S-2 PARIWISATA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Pariwisata",
+      "id": 81
+    },
+    {
+      "no_poster": "45",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Biro & UPA • Biro Akademik, Kemahasiswaan & Kerja Sama",
+      "jabatan": "Analis Kerja Sama Ahli Pertama",
+      "kebutuhan": 2,
+      "pelamar_submit": 1466,
+      "lokasi_penempatan": [
+        "Bagian Akademik"
+      ],
+      "pendidikan": [
+        "S-1 TEKNIK INFORMATIKA",
+        "S-1 AKUNTANSI",
+        "S-1 PETERNAKAN",
+        "S-1 HUKUM",
+        "S-1 PENDIDIKAN AGAMA ISLAM",
+        "S-1 EKONOMI PEMBANGUNAN",
+        "S-1 TEKNIK ELEKTRO",
+        "S-1 HUBUNGAN MASYARAKAT",
+        "S-1 MANAJAMEN"
+      ],
+      "catatan_penempatan": "Poster: Analis Kerja Sama Ahli Pertama • Biro Akademik, Kemahasiswaan & Kerja Sama • gabungan formasi Umum & Penyandang Disabilitas",
+      "id": 82
+    },
+    {
+      "no_poster": "46",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Biro & UPA • Biro Perencanaan, Keuangan & Umum",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 13,
+      "lokasi_penempatan": [
+        "Biro Perencanaan, Keuangan, dan Umum"
+      ],
+      "pendidikan": [
+        "D-III MANAJEMEN",
+        "D-III ADMINISTRASI PERKANTORAN",
+        "D-III TEKNOLOGI INFORMASI"
+      ],
+      "catatan_penempatan": "Poster: Pranata SDM Aparatur Terampil • Biro Perencanaan, Keuangan & Umum",
+      "id": 83
+    },
+    {
+      "no_poster": "47",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • Lab. Peternakan & Perikanan",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Laboratorium Peternakan dan Perikanan Jurusan Teknologi Peternakan dan Perikanan"
+      ],
+      "pendidikan": [
+        "D-III TEKNIK BUDIDAYA PERIKANAN",
+        "D-III TEKNOLOGI BUDIDAYA PERIKANAN",
+        "D-III BUDI DAYA IKAN"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Peternakan & Perikanan",
+      "id": 84
+    },
+    {
+      "no_poster": "48",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • Lab. Gizi, Tek. Pangan & Farmasi",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 41,
+      "lokasi_penempatan": [
+        "Laboratorium Gizi, Teknologi Pangan, dan Farmasi Jurusan Gizi, Teknologi Pangan, dan Farmasi"
+      ],
+      "pendidikan": [
+        "D-III TEKNIK KIMIA",
+        "D-III ANALISIS KIMIA"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Gizi, Tek. Pangan & Farmasi",
+      "id": 85
+    },
+    {
+      "no_poster": "49",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • Lab. Matematika & IPA",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 22,
+      "lokasi_penempatan": [
+        "Laboratorium Matematika dan IPA Jurusan Matematika dan IPA"
+      ],
+      "pendidikan": [
+        "D-III TEKNIK KIMIA",
+        "D-III ANALISIS KIMIA"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Matematika & IPA",
+      "id": 86
+    },
+    {
+      "no_poster": "50",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • Lab. Bahasa & Microteaching",
+      "jabatan": "Pranata Laboratorium Pendidikan Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 81,
+      "lokasi_penempatan": [
+        "Laboratorium Bahasa dan Microteaching Jurusan Pendidikan Bahasa dan Seni"
+      ],
+      "pendidikan": [
+        "S-1 TEKNOLOGI PENDIDIKAN"
+      ],
+      "catatan_penempatan": "Poster: PLP Ahli Pertama • Lab. Bahasa & Microteaching",
+      "id": 87
+    },
+    {
+      "no_poster": "51",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • Lab. Teknik Tenaga Listrik",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 19,
+      "lokasi_penempatan": [
+        "Laboratorium Teknik Tenaga Listrik Jurusan Teknik Elektro, Mekatronika, dan Informasi"
+      ],
+      "pendidikan": [
+        "D-III TEKNOLOGI LISTRIK",
+        "D-III TEKNIK ELEKTRONIKA",
+        "D-III TEKNOLOGI OTOMASI"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Teknik Tenaga Listrik",
+      "id": 88
+    },
+    {
+      "no_poster": "52",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • Lab. Bahan (Mesin & Industri)",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 15,
+      "lokasi_penempatan": [
+        "Laboratorium Bahan Jurusan Teknik Mesin dan Industri"
+      ],
+      "pendidikan": [
+        "D-III TEKNOLOGI INDUSTRI",
+        "D-III TEKNOLOGI MANUFAKTUR",
+        "D-III TEKNOLOGI METALURGI",
+        "D-III TEKNOLOGI METALURGI INDUSTRI LOGAM",
+        "D-III TEKNOLOGI PENGECORAN LOGAM"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Bahan (Mesin & Industri)",
+      "id": 89
+    },
+    {
+      "no_poster": "53",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • Lab. Jurusan Teknik Sipil",
+      "jabatan": "Pranata Laboratorium Pendidikan Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 51,
+      "lokasi_penempatan": [
+        "Laboratorium Jurusan Teknik Sipil"
+      ],
+      "pendidikan": [
+        "S-1 TEKNIK SIPIL",
+        "S-1 REKAYASA SIPIL"
+      ],
+      "catatan_penempatan": "Poster: PLP Ahli Pertama • Lab. Jurusan Teknik Sipil",
+      "id": 90
+    },
+    {
+      "no_poster": "54",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Biro & UPA • UPA Perpustakaan",
+      "jabatan": "Pustakawan Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 44,
+      "lokasi_penempatan": [
+        "Unit Penunjang Akademik Perpustakaan"
+      ],
+      "pendidikan": [
+        "S-1 ILMU INFORMASI DAN PERPUSTAKAAN",
+        "S-1 ILMU PERPUSTAKAAN DAN INFORMASI",
+        "S-1 PERPUSTAKAAN DAN SAINS INFORMASI"
+      ],
+      "catatan_penempatan": "Poster: Pustakawan Ahli Pertama • UPA Perpustakaan",
+      "id": 91
+    },
+    {
+      "no_poster": "55",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Biro & UPA • UPA Teknologi Informasi & Komunikasi",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "Unit Penunjang Akademik Teknologi Informasi dan Komunikasi"
+      ],
+      "pendidikan": [
+        "D-III REKAYASA PERANGKAT LUNAK APLIKASI",
+        "D-III TEKNOLOGI INFORMASI",
+        "D-III SISTEM INFORMASI",
+        "D-III TEKNIK INFORMATIKA"
+      ],
+      "catatan_penempatan": "Poster: Pranata Komputer Terampil • UPA Teknologi Informasi & Komunikasi",
+      "id": 92
+    }
+  ]
+}
