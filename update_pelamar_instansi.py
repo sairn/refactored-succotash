@@ -15,6 +15,8 @@ Pemakaian:
                                 semua unit; otomatis dipakai bila rekap berisi "daftar_jabatan")
                 keterisian    = status per satker x jabatan (Optimal / Belum Optimal), otomatis
                                 dipakai bila rekap berisi "daftar_keterisian"
+                per_satker    = rekap seluruh satker instansi (gabungan semua jabatan di satker itu), otomatis
+                                dipakai bila rekap berisi "daftar_satker"
 
 Format REKAP.json mengikuti rekap manual: { metadata, ringkasan_unit,
 ringkasan_kelompok, daftar_formasi:[{instansi, unit_organisasi, kelompok_jabatan,
@@ -56,6 +58,14 @@ status per kolom: O/B/- (nol)/. (kolom tidak ada)]; PWA memakai status lokasi ya
 lok formasi (setelah satker), fallback ke status satker. Ringkasan formasi/kuota dihitung per formasi.
 metadata.basis menyatakan dasar status: "pelamar" (default; pelamar vs formasi) atau "ms"
 (pelamar Memenuhi Syarat vs formasi, dipakai Kemenhut sejak data 14 Des 2026); label di PWA mengikutinya.
+
+Format per satker (mis. Kemendikdasmen): { metadata, daftar_satker:[{unit_organisasi, satker,
+kebutuhan_umum, pelamar_umum, submit_umum, kebutuhan_disabilitas, pelamar_disabilitas, submit_disabilitas}] }
+(kolom lain dari sumber boleh ikut, hanya diarsipkan). Formasi SSCASN dicocokkan lewat segmen lok TERDALAM yang
+sama dengan nama satker, lalu dipisah jf UMUM / PENYANDANG DISABILITAS. metadata.alias_satker = {segmen lok
+SSCASN: nama satker rekap} untuk segmen yang namanya berbeda. Disimpan sebagai entry["satker"] =
+[nama, indeks unit, [kursi, pelamar, submit, jumlah formasi SSCASN] umum, [...] disabilitas (bila ada)].
+Bila satu sel hanya berisi 1 formasi, angkanya berarti khusus formasi itu.
 
 Format angka pelamar per sel (melengkapi entri keterisian yang sudah ada, --jenis angka_pelamar):
 { metadata:{data_per, sumber, sumber_url}, daftar_angka_pelamar:[{unit_organisasi, satker, jabatan,
@@ -280,7 +290,7 @@ def build_keterisian(cells, ins_items):
 
 def summarize(entry):
     rows = entry.get("formasi") or []
-    if entry.get("jenis") == "keterisian":
+    if entry.get("jenis") in ("keterisian", "per_satker"):
         return {"data_per": entry.get("data_per"), **(entry.get("ringkasan") or {})}
     return {
         "data_per": entry.get("data_per"),
@@ -298,7 +308,7 @@ def main():
     ap.add_argument("--data-per", required=True, help="YYYY-MM-DD (tanggal posting sumber)")
     ap.add_argument("--judul", default="")
     ap.add_argument("--sebagian", action="store_true", help="angka_pelamar: timpa sebagian sel saja (lihat docstring)")
-    ap.add_argument("--jenis", default="formasi_sepi", choices=["formasi_sepi", "semua_formasi", "per_jabatan", "keterisian", "angka_pelamar"])
+    ap.add_argument("--jenis", default="formasi_sepi", choices=["formasi_sepi", "semua_formasi", "per_jabatan", "keterisian", "angka_pelamar", "per_satker"])
     ap.add_argument("--data-jam", default="", help="jam data menurut sumber, mis. '20.00 WIB'")
     args = ap.parse_args()
 
@@ -313,6 +323,8 @@ def main():
         return main_keterisian(args, rekap, meta)
     if rekap.get("daftar_jabatan"):
         return main_per_jabatan(args, rekap, meta)
+    if rekap.get("daftar_satker"):
+        return main_per_satker(args, rekap, meta)
     rows = rekap.get("daftar_formasi") or []
     if not rows:
         sys.exit("daftar_formasi kosong di file rekap.")
@@ -509,6 +521,113 @@ def main_per_jabatan(args, rekap, meta):
         "formasi": formasi,
     }
     save_entry(args, entry)
+
+
+SATKER_JF = {"UMUM": "umum", "PENYANDANG DISABILITAS": "disabilitas"}
+
+
+def main_per_satker(args, rekap, meta):
+    """Rekap pelamar & submit per satker x jenis formasi (gabungan semua jabatan di satker itu)."""
+    rows = rekap["daftar_satker"]
+    errors, s_idx = [], {}
+    for i, r in enumerate(rows):
+        name = str(r.get("satker") or "").strip()
+        if not name or not str(r.get("unit_organisasi") or "").strip():
+            errors.append(f"baris {i + 1}: 'satker'/'unit_organisasi' kosong")
+        if norm(name) in s_idx:
+            errors.append(f"baris {i + 1}: duplikat satker '{name}'")
+        s_idx[norm(name)] = i
+        for jf in SATKER_JF.values():
+            v = [r.get(f"{k}_{jf}") for k in ("kebutuhan", "pelamar", "submit")]
+            if any(not isinstance(x, int) or isinstance(x, bool) or x < 0 for x in v):
+                errors.append(f"baris {i + 1}: angka {jf} harus bilangan bulat >= 0 (sekarang {v!r})")
+            elif v[2] > v[1]:
+                errors.append(f"baris {i + 1}: submit {jf} {v[2]} > pelamar {v[1]}")
+    alias_in = {norm(k): norm(v) for k, v in (meta.get("alias_satker") or {}).items()}
+    errors += [f"alias_satker: '{v}' tidak ada di daftar_satker" for v in alias_in.values() if v not in s_idx]
+    for k, v in (meta.get("total") or {}).items():
+        got = sum(int(r.get(k) or 0) for r in rows)
+        if got != v:
+            errors.append(f"total {k}: metadata {v} != jumlah baris {got}")
+    if errors:
+        sys.exit("Rekap per_satker tidak valid:\n  " + "\n  ".join(errors))
+
+    instansi = str(meta.get("instansi") or "").strip()
+    ins_items = [it for it in load_mirror_items() if it.get("ins") == instansi]
+    if not ins_items:
+        sys.exit(f"Instansi '{instansi}' tidak ditemukan di mirror SSCASN.")
+
+    sel, alias, unmatched = {}, {}, []
+    for it in ins_items:
+        jf, hit = SATKER_JF.get(it.get("jf")), None
+        for seg in reversed(str(it.get("lok") or "").split("|")):
+            n = norm(seg)
+            hit = s_idx.get(alias_in.get(n, n))
+            if hit is not None:
+                if lnorm(seg) != lnorm(rows[hit]["satker"]):
+                    alias[lnorm(seg)] = hit
+                break
+        if jf is None or hit is None:
+            unmatched.append(it)
+            continue
+        c = sel.setdefault((hit, jf), [0, 0])
+        c[0] += 1
+        c[1] += int(it.get("jml") or 0)
+
+    units = list(dict.fromkeys(r["unit_organisasi"] for r in rows))
+    satker, beda, tunggal, di_bawah = [], [], 0, [0, 0]
+    for i, r in enumerate(rows):
+        out = [r["satker"], units.index(r["unit_organisasi"])]
+        for jf in SATKER_JF.values():
+            keb, pel, sub = (r[f"{k}_{jf}"] for k in ("kebutuhan", "pelamar", "submit"))
+            nf, kuota = sel.get((i, jf), (0, 0))
+            if kuota != keb:
+                beda.append((r["satker"], jf, keb, kuota))
+            if nf == 1:
+                tunggal += 1
+            if sub < keb:
+                di_bawah[0] += 1
+                di_bawah[1] += keb
+            if jf == "umum" or keb or pel:
+                out.append([keb, pel, sub, nf])
+        satker.append(out)
+
+    tot = lambda k: sum(r[f"{k}_{jf}"] for r in rows for jf in SATKER_JF.values())
+    ringkasan = {
+        "jumlah_satker": len(rows),
+        "total_formasi": sum(c[0] for c in sel.values()),
+        "total_kebutuhan": tot("kebutuhan"),
+        "total_pelamar": tot("pelamar"),
+        "total_pelamar_submit": tot("submit"),
+    }
+    print(f"{instansi}: {len(rows)} satker, {ringkasan['total_formasi']}/{len(ins_items)} formasi SSCASN cocok, "
+          f"{ringkasan['total_kebutuhan']:,} kursi, {ringkasan['total_pelamar']:,} pelamar, {ringkasan['total_pelamar_submit']:,} submit")
+    print(f"  sel berisi 1 formasi (angka khusus formasi itu): {tunggal}; sel submit < kursi: {di_bawah[0]} ({di_bawah[1]} kursi)")
+    print(f"  kuota beda dengan SSCASN: {len(beda)}; formasi tidak cocok: {len(unmatched)}; alias segmen: {alias}")
+    for b in beda[:5]:
+        print(f"    beda kuota: {b[0]} {b[1]} (rekap {b[2]} vs SSCASN {b[3]})")
+    for it in unmatched[:5]:
+        print(f"    tidak cocok: {it.get('jab')} | {it.get('jf')} | {it.get('lok')}")
+
+    save_entry(args, {
+        "key": args.key,
+        "instansi": instansi,
+        "singkatan": args.singkatan,
+        "judul": args.judul or f"Pelamar per Satuan Kerja {args.singkatan}",
+        "jenis": "per_satker",
+        "data_per": args.data_per,
+        "data_jam": args.data_jam,
+        "direkap": date.today().isoformat(),
+        "sumber": meta.get("sumber") or "",
+        "sumber_url": meta.get("sumber_url") or "",
+        "portal_resmi": meta.get("portal_resmi") or "",
+        "status_pelamar": meta.get("status_pelamar") or "",
+        **({"catatan": meta["catatan"]} if meta.get("catatan") else {}),
+        "ringkasan": ringkasan,
+        "unit": units,
+        "satker": satker,
+        **({"alias": alias} if alias else {}),
+    })
 
 
 def main_keterisian(args, rekap, meta):
