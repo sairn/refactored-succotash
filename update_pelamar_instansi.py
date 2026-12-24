@@ -38,6 +38,8 @@ Daftar tanpa angka per kualifikasi (mis. poster dosen Kemenag per kampus): baris
 "pendidikan": [kualifikasi] (cocok bila salah satu kualifikasi ada di pend SSCASN; set yang sama persis
 diutamakan), "prodi": [potongan nama prodi/lokasi] (awalan Magister/Doktor diabaikan bila perlu),
 jabatan boleh kosong (= semua jabatan), dan "pelamar_submit" bila poster kampus itu mencantumkan angka.
+"prodi_sscasn" (opsional) = ejaan di SSCASN bila berbeda dari "prodi", mis. salah ketik "Teknlogi"; hanya dipakai
+untuk pencocokan, yang tampil di web tetap "prodi".
 Baris tanpa jabatan & tanpa prodi dipecah per formasi SSCASN agar kursi tidak terhitung ganda.
 metadata.sumber_unit = {satker: {sumber, sumber_url}} = akun resmi tiap satker (disalin ke entry);
 opsional per satker: data_per, isi, via = nama media bila angka satker itu hanya didapat lewat media (web menulis
@@ -191,7 +193,7 @@ def match_row_kualifikasi(row, ins_items):
         and (not jf or norm(it.get("jf")) == jf)
         and pend_set(it) & want
     ]
-    prodi = [p for p in row.get("prodi") or [] if cnorm(p)]
+    prodi = [p for p in row.get("prodi_sscasn") or row.get("prodi") or [] if cnorm(p)]
     if prodi and cand:
         by = [it for it in cand if any(cnorm(p) in cnorm(it.get("lok")) for p in prodi)]
         if not by:
