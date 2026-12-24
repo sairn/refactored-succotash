@@ -40,6 +40,9 @@ diutamakan), "prodi": [potongan nama prodi/lokasi] (awalan Magister/Doktor diaba
 jabatan boleh kosong (= semua jabatan), dan "pelamar_submit" bila poster kampus itu mencantumkan angka.
 Baris tanpa jabatan & tanpa prodi dipecah per formasi SSCASN agar kursi tidak terhitung ganda.
 metadata.sumber_unit = {satker: {sumber, sumber_url}} = akun resmi tiap satker (disalin ke entry);
+opsional per satker: data_per, isi, via = nama media bila angka satker itu hanya didapat lewat media (web menulis
+"... via <media>", bukan "resmi"), tgl_terbit: true = data_per memakai tanggal terbit artikel karena tanggal data
+tidak disebut (web menulis "terbit", bukan "per");
 metadata.label_unit / label_baris = sebutan di web (mis. "kampus" / "formasi").
 metadata.label_angka = sebutan angka pelamar_submit di web bila sumber tidak menyebut "submit" (mis. "pelamar").
 

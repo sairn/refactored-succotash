@@ -6,7 +6,7 @@
     "total_formasi_sumber": 18,
     "keterangan": "Poster 'Hari Terakhir Penutupan Pendaftaran CPNS': 19 formasi (kebutuhan) pada 18 jabatan belum memiliki pelamar yang menyelesaikan submit. Angka '18 jabatan' di poster = jumlah titik formasi SSCASN (jabatan x lokasi); tabel poster berisi 6 jabatan.",
     "tanggal_ekstrak": "2026-12-23",
-    "tanggal_posting": "2026-12-20",
+    "tanggal_posting": "2026-12-21",
     "sumber": "Instagram @kkpgoid",
     "sumber_url": "https://www.instagram.com/p/DhM97UVmEON/",
     "portal_resmi": "https://sdmao.kkp.go.id/"
@@ -50,7 +50,7 @@
         "Biak",
         "Cilacap"
       ],
-      "catatan_penempatan": "Poster hanya menyebut lokasi gabungan unit (Tual, Biak, Cilacap, Lampulo, Pontianak, Batam, Jakarta, Tahuna); titik per jabatan disamakan dengan rekap 18 Des & kuota SSCASN."
+      "catatan_penempatan": "Poster hanya menyebut lokasi gabungan unit (Tual, Biak, Cilacap, Lampulo, Pontianak, Batam, Jakarta, Tahuna); titik per jabatan disamakan dengan rekap 19 Des & kuota SSCASN."
     },
     {
       "id": 2,
@@ -65,7 +65,7 @@
         "Lampulo",
         "Pontianak"
       ],
-      "catatan_penempatan": "Lampulo (1), Pontianak (2), sama dengan rekap 18 Des."
+      "catatan_penempatan": "Lampulo (1), Pontianak (2), sama dengan rekap 19 Des."
     },
     {
       "id": 3,

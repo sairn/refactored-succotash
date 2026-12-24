@@ -8,7 +8,7 @@
     "label_baris": "formasi",
     "total_kebutuhan": 134,
     "tanggal_ekstrak": "2026-12-23",
-    "tanggal_posting": "2026-12-20",
+    "tanggal_posting": "2026-12-21",
     "sumber": "akun resmi 3 kampus Kemendiktisaintek (dihimpun dari unggahan masing-masing kampus)",
     "sumber_url": "",
     "portal_resmi": "",
@@ -23,14 +23,14 @@
       "Politeknik Negeri Madiun": {
         "sumber": "Instagram @pnmofficial (Politeknik Negeri Madiun)",
         "sumber_url": "https://www.instagram.com/p/DhJnKbBCD6B/",
-        "data_per": "2026-12-19",
+        "data_per": "2026-12-20",
         "isi": "seluruh formasi beserta jumlah pelamar",
         "portal_resmi": "https://pnm.ac.id/"
       },
       "Universitas Tidar": {
         "sumber": "Instagram @untidar.official (Universitas Tidar)",
         "sumber_url": "https://www.instagram.com/p/DhM_vmUmOVY/",
-        "data_per": "2026-12-20",
+        "data_per": "2026-12-21",
         "isi": "seluruh formasi beserta jumlah pelamar",
         "portal_resmi": "https://untidar.ac.id/"
       }
