@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "instansi": "Kejaksaan Republik Indonesia",
+    "total_kebutuhan": 520,
+    "total_submit": 762,
+    "tanggal_ekstrak": "2026-12-25",
+    "status_pelamar": "pelamar submit jabatan Pranata Komputer Terampil (gabungan formasi umum, disabilitas, dan Papua)",
+    "sumber": "Instagram @biropegkejaksaan (Biro Kepegawaian Kejaksaan RI)",
+    "sumber_url": "https://www.instagram.com/p/DhR5pcOC6t0/",
+    "portal_resmi": "https://rekrutmen.kejaksaan.go.id/",
+    "catatan": "Sumber hanya merilis angka satu jabatan: 762 submit untuk 520 kursi Pranata Komputer Terampil per 23 Des 2026. Jabatan Kejaksaan lain (27 formasi, 1.140 kursi) belum ada angkanya."
+  },
+  "daftar_jabatan": [
+    {
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": 520,
+      "pelamar_submit": 762
+    }
+  ]
+}

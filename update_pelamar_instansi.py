@@ -50,7 +50,8 @@ metadata.label_angka = sebutan angka pelamar_submit di web bila sumber tidak men
 
 Format per jabatan (mis. Kementan): { metadata, daftar_jabatan:[{jabatan, kebutuhan, pelamar_submit}] }.
 Setiap baris dicocokkan ke seluruh formasi SSCASN jabatan itu (lintas unit) lewat lnorm(jabatan),
-dan disimpan bersama jumlah_formasi & kuota_sscasn tanpa array item_ids.
+dan disimpan bersama jumlah_formasi & kuota_sscasn tanpa array item_ids. Boleh hanya sebagian jabatan bila
+instansi baru merilis angka jabatan tertentu (mis. Kejaksaan: Pranata Komputer Terampil).
 
 Format keterisian (mis. Kemenhut): { metadata, daftar_keterisian:[{unit_organisasi, satker,
 jabatan, jenjang, status: optimal|belum_optimal|nol}] }. Formasi SSCASN dicocokkan lewat nama

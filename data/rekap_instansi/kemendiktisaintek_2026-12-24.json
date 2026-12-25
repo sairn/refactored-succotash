@@ -1,0 +1,4359 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "judul_sumber": "Pelamar formasi CPNS kampus Kemendiktisaintek (dihimpun dari unggahan masing-masing kampus)",
+    "status_pelamar": "jumlah pelamar per formasi menurut kampus",
+    "label_angka": "pelamar",
+    "label_unit": "kampus",
+    "label_baris": "formasi",
+    "total_kebutuhan": 310,
+    "tanggal_ekstrak": "2026-12-25",
+    "tanggal_posting": "2026-12-24",
+    "sumber": "17 kampus Kemendiktisaintek (semuanya dari akun/situs resmi kampus)",
+    "sumber_url": "",
+    "portal_resmi": "",
+    "sumber_unit": {
+      "Politeknik Negeri Media Kreatif": {
+        "sumber": "Instagram @polimediakreatif (Politeknik Negeri Media Kreatif)",
+        "sumber_url": "https://www.instagram.com/p/DhUVVgxBO2M/",
+        "data_per": "2026-12-24",
+        "isi": "5 formasi (5 kursi) belum ada pendaftar",
+        "portal_resmi": "https://polimedia.ac.id/"
+      },
+      "Politeknik Manufaktur Negeri Bangka Belitung": {
+        "sumber": "Instagram @polmanbabelofficial (Politeknik Manufaktur Negeri Bangka Belitung)",
+        "sumber_url": "https://www.instagram.com/p/DhTy8NKAdN1/",
+        "data_per": "2026-12-24",
+        "isi": "1 formasi (3 kursi) belum ada pelamar",
+        "portal_resmi": "https://polman-babel.ac.id/"
+      },
+      "Politeknik Negeri Subang": {
+        "sumber": "Instagram @politekniknegerisubang (Politeknik Negeri Subang)",
+        "sumber_url": "https://www.instagram.com/p/DhRjUB9tP7j/",
+        "data_per": "2026-12-23",
+        "isi": "6 formasi (9 kursi) berpeluang besar beserta jumlah pelamar",
+        "portal_resmi": "https://polsub.ac.id/"
+      },
+      "Akademi Komunitas Negeri Putra Sang Fajar Blitar": {
+        "sumber": "Instagram @aknblitar (AKN Putra Sang Fajar Blitar)",
+        "sumber_url": "https://www.instagram.com/p/DhRaMzbzu8j/",
+        "data_per": "2026-12-23",
+        "isi": "seluruh formasi beserta jumlah pelamar pada pukul 08.00 WIB",
+        "portal_resmi": "https://akb.ac.id/"
+      },
+      "Politeknik Negeri Sriwijaya": {
+        "sumber": "Instagram @polsriofficial (Politeknik Negeri Sriwijaya)",
+        "sumber_url": "https://www.instagram.com/p/DhSa4gsRtpw/",
+        "data_per": "2026-12-23",
+        "isi": "9 formasi (9 kursi) belum ada pendaftar",
+        "portal_resmi": "https://polsri.ac.id/"
+      },
+      "Politeknik Negeri Samarinda": {
+        "sumber": "Instagram @polnes.campus (Politeknik Negeri Samarinda)",
+        "sumber_url": "https://www.instagram.com/p/DhQaiq5Eg3K/",
+        "data_per": "2026-12-22",
+        "isi": "5 formasi (5 kursi) belum ada pendaftar; kode 3707 dan 3717 juga disebut masih ada slot kosong, tetapi jumlah kursinya beda dari SSCASN jadi tidak dimasukkan",
+        "portal_resmi": "https://polnes.ac.id/"
+      },
+      "Politeknik Negeri Madura": {
+        "sumber": "Instagram @poltera_jaya (Politeknik Negeri Madura)",
+        "sumber_url": "https://www.instagram.com/p/DhPs-7tu8eV/",
+        "data_per": "2026-12-22",
+        "isi": "5 formasi (6 kursi) belum ada pelamar",
+        "portal_resmi": "https://www.poltera.ac.id/"
+      },
+      "Politeknik Negeri Padang": {
+        "sumber": "Instagram @politekniknegeripadang_pnp (Politeknik Negeri Padang)",
+        "sumber_url": "https://www.instagram.com/p/DhO4z2nEvOH/",
+        "data_per": "2026-12-22",
+        "isi": "7 dari 54 formasi (8 kursi) belum ada pelamar",
+        "portal_resmi": "https://www.pnp.ac.id/"
+      },
+      "Politeknik Negeri Batam": {
+        "sumber": "Situs resmi Politeknik Negeri Batam",
+        "sumber_url": "https://www.polibatam.ac.id/pendaftaran-cpns-polibatam-2026-diperpanjang-15-kuota-formasi/",
+        "data_per": "2026-12-22",
+        "isi": "9 formasi (15 kursi) belum ada pelamar; dirilis di situs kampus 23 Des",
+        "portal_resmi": "https://www.polibatam.ac.id/"
+      },
+      "Politeknik Negeri Malang": {
+        "sumber": "Instagram @polinema_campus (Politeknik Negeri Malang)",
+        "sumber_url": "https://www.instagram.com/p/DhM9MkqRWM2/",
+        "data_per": "2026-12-21",
+        "isi": "9 formasi (10 kursi) belum ada pendaftar",
+        "portal_resmi": "https://www.polinema.ac.id/"
+      },
+      "Politeknik Negeri Semarang": {
+        "sumber": "Instagram @kepegawaian.polines (Politeknik Negeri Semarang)",
+        "sumber_url": "https://www.instagram.com/p/DhMb7OiPahT/",
+        "data_per": "2026-12-21",
+        "isi": "2 formasi (2 kursi) masih kosong pelamar",
+        "portal_resmi": "https://polines.ac.id/"
+      },
+      "Politeknik Negeri Lampung": {
+        "sumber": "Instagram @polinela.official (Politeknik Negeri Lampung)",
+        "sumber_url": "https://www.instagram.com/p/DhO0vbhkqnf/",
+        "data_per": "2026-12-21",
+        "isi": "8 dari 49 formasi (8 kursi) belum ada pelamar pada pukul 13.30 WIB",
+        "portal_resmi": "https://polinela.ac.id/"
+      },
+      "Universitas Tidar": {
+        "sumber": "Instagram @untidar.official (Universitas Tidar)",
+        "sumber_url": "https://www.instagram.com/p/DhM_vmUmOVY/",
+        "data_per": "2026-12-21",
+        "isi": "seluruh formasi beserta jumlah pelamar",
+        "portal_resmi": "https://untidar.ac.id/"
+      },
+      "Politeknik Negeri Madiun": {
+        "sumber": "Instagram @pnmofficial (Politeknik Negeri Madiun)",
+        "sumber_url": "https://www.instagram.com/p/DhJnKbBCD6B/",
+        "data_per": "2026-12-20",
+        "isi": "seluruh formasi beserta jumlah pelamar",
+        "portal_resmi": "https://pnm.ac.id/"
+      },
+      "Institut Teknologi Kalimantan": {
+        "sumber": "Instagram @itk_official (Institut Teknologi Kalimantan)",
+        "sumber_url": "https://www.instagram.com/p/DhFqkR8EcNO/",
+        "data_per": "2026-12-18",
+        "isi": "seluruh formasi dosen (87 kursi) beserta jumlah pelamar, total 76 pelamar",
+        "portal_resmi": "https://itk.ac.id/"
+      },
+      "Politeknik Elektronika Negeri Surabaya": {
+        "sumber": "Instagram @penseepis (Politeknik Elektronika Negeri Surabaya)",
+        "sumber_url": "https://www.instagram.com/p/DhGC_9OzAHE/",
+        "data_per": "2026-12-18",
+        "isi": "14 formasi (15 kursi) belum ada pendaftar",
+        "portal_resmi": "https://www.pens.ac.id/"
+      },
+      "Politeknik Manufaktur Bandung": {
+        "sumber": "Instagram @polman_bandung (Politeknik Manufaktur Bandung)",
+        "sumber_url": "https://www.instagram.com/p/DhDI1GRmBNn/",
+        "data_per": "2026-12-17",
+        "isi": "poster menyebut 15 formasi kosong peminat, yang dirinci 13 kursi di 8 formasi ini",
+        "portal_resmi": "https://polman-bandung.ac.id/"
+      }
+    },
+    "catatan": "Tiap kampus merilis daftar sendiri dengan tanggal berbeda. Universitas Tidar, Politeknik Negeri Madiun, Institut Teknologi Kalimantan, dan AKN Putra Sang Fajar Blitar mencantumkan seluruh formasi beserta jumlah pelamar, Politeknik Negeri Subang 6 formasi yang peluangnya besar, kampus lain hanya formasi yang belum ada pelamarnya. Politeknik Perkapalan Negeri Surabaya (22 Des: kode 3892, 3893, 3896, 3903) dan Universitas Bangka Belitung (24 Des: Lektor S-3 Sosiologi/Antropologi, Lektor S-3 Akuntansi/Manajemen/Ilmu Ekonomi, Asisten Ahli S-2 Hukum) hanya menyebut minim pelamar tanpa angka, jadi belum ada di daftar."
+  },
+  "daftar_formasi": [
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Media Kreatif",
+      "kelompok_jabatan": "Jurusan Teknologi Industri • Program Studi D-III Teknik Grafika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3597 | Politeknik Negeri Media Kreatif"
+      ],
+      "pendidikan": [
+        "S-2 KEAMANAN SIBER",
+        "S-2 TERAPAN FORENSIK DIGITAL DAN KEAMANAN SIBER"
+      ],
+      "kualifikasi_sumber": "S-2 Keamanan Siber / S-2 Terapan Forensik Digital dan Keamanan Siber",
+      "catatan_penempatan": "",
+      "id": 1
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Media Kreatif",
+      "kelompok_jabatan": "Jurusan Teknologi Industri • Program Studi D-III Teknik Grafika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3598 | Politeknik Negeri Media Kreatif"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Mesin",
+      "catatan_penempatan": "",
+      "id": 2
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Media Kreatif",
+      "kelompok_jabatan": "Jurusan Komunikasi • Program Studi D-IV Produksi Film dan Televisi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3604 | Politeknik Negeri Media Kreatif"
+      ],
+      "pendidikan": [
+        "S-2 PENCIPTAAN DAN PENGKAJIAN SENI"
+      ],
+      "kualifikasi_sumber": "S-2 Penciptaan dan Pengkajian Seni",
+      "catatan_penempatan": "",
+      "id": 3
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Media Kreatif",
+      "kelompok_jabatan": "Jurusan Komunikasi • Program Studi S-2 Terapan - Pemasaran, Inovasi, dan Teknologi",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3609 | Politeknik Negeri Media Kreatif"
+      ],
+      "pendidikan": [
+        "S-3 ILMU KOMPUTER",
+        "S-3 MANAJEMEN TEKNOLOGI"
+      ],
+      "kualifikasi_sumber": "S-3 Ilmu Komputer / S-3 Manajemen Teknologi",
+      "catatan_penempatan": "",
+      "id": 4
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Media Kreatif",
+      "kelompok_jabatan": "Jurusan Desain • Program Studi D-III Desain Grafis",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3613 | Politeknik Negeri Media Kreatif"
+      ],
+      "pendidikan": [
+        "S-2 SENI RUPA"
+      ],
+      "kualifikasi_sumber": "S-2 Seni Rupa",
+      "catatan_penempatan": "",
+      "id": 5
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Negeri Bangka Belitung",
+      "kelompok_jabatan": "Jurusan Informatika dan Bisnis • Program Studi D-IV Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5632 | Politeknik Manufaktur Negeri Bangka Belitung"
+      ],
+      "pendidikan": [
+        "S-2 ANIMASI",
+        "S-2 TERAPAN ANIMASI",
+        "S-2 DESAIN",
+        "S-2 DESAIN KOMUNIKASI VISUAL",
+        "S-2 DESAIN GRAFIS",
+        "S-2 DESAIN PRODUK"
+      ],
+      "kualifikasi_sumber": "S-2 Animasi, Terapan Animasi, Desain Komunikasi Visual, Desain Grafis, Desain Produk",
+      "catatan_penempatan": "Poster tidak menulis S-2 Desain, di SSCASN ada",
+      "id": 6
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Pertanian • Program Studi D-IV Teknologi Produksi Tanaman Pangan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3831 | Politeknik Negeri Subang"
+      ],
+      "pendidikan": [
+        "S-3 ILMU PERTANIAN"
+      ],
+      "kualifikasi_sumber": "S-3 Ilmu Pertanian",
+      "catatan_penempatan": "",
+      "id": 7
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Pertanian • Program Studi D-III Agroindustri",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "3832 | Politeknik Negeri Subang"
+      ],
+      "pendidikan": [
+        "S-2 TEKNOLOGI PANGAN DAN HASIL PERTANIAN",
+        "S-2 TEKNOLOGI INDUSTRI PERTANIAN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknologi Industri Pertanian / S-2 Teknologi Pangan dan Hasil Pertanian",
+      "catatan_penempatan": "",
+      "id": 8
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi dan Komputer • Program Studi D-IV Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3833 | Politeknik Negeri Subang"
+      ],
+      "pendidikan": [
+        "S-2 AKUNTANSI PERPAJAKAN",
+        "S-2 AKUNTANSI"
+      ],
+      "kualifikasi_sumber": "S-2 Akuntansi / S-2 Akuntansi Perpajakan",
+      "catatan_penempatan": "",
+      "id": 9
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknologi Rekayasa Perancangan Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "3834 | Politeknik Negeri Subang"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 TEKNIK INDUSTRI",
+        "S-2 TEKNIK INSTRUMENTASI DAN KONTROL"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Elektro / S-2 Teknik Industri / S-2 Teknik Instrumentasi dan Kontrol",
+      "catatan_penempatan": "",
+      "id": 10
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknologi Rekayasa Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3835 | Politeknik Negeri Subang"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK METALURGI",
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Mesin / S-2 Teknik Metalurgi",
+      "catatan_penempatan": "",
+      "id": 11
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Unit Penunjang Akademik Perpustakaan",
+      "jabatan": "Asisten Perpustakaan Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "3838 | Politeknik Negeri Subang"
+      ],
+      "pendidikan": [
+        "D-III ILMU PERPUSTAKAAN"
+      ],
+      "kualifikasi_sumber": "D-III Ilmu Perpustakaan",
+      "catatan_penempatan": "",
+      "id": 12
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Akademi Komunitas Negeri Putra Sang Fajar Blitar",
+      "kelompok_jabatan": "Subbagian Akademik dan Umum",
+      "jabatan": "Arsiparis Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 66,
+      "lokasi_penempatan": [
+        "6528 | Akademi Komunitas Negeri Putra Sang Fajar Blitar"
+      ],
+      "pendidikan": [
+        "D-III ADMINISTRASI BISNIS"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 13
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Akademi Komunitas Negeri Putra Sang Fajar Blitar",
+      "kelompok_jabatan": "Subbagian Akademik dan Umum",
+      "jabatan": "Analis Hukum Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 86,
+      "lokasi_penempatan": [
+        "6529 | Akademi Komunitas Negeri Putra Sang Fajar Blitar"
+      ],
+      "pendidikan": [
+        "S-1 ILMU HUKUM"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 14
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknik Mesin Produksi dan Perawatan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3782 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK INDUSTRI",
+        "S-3 TEKNIK MESIN",
+        "S-3 ILMU TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S-3 Ilmu Teknik Mesin / S-3 Teknik Mesin / S-3 Teknik Industri",
+      "catatan_penempatan": "",
+      "id": 15
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Teknologi Rekayasa Instalasi Listrik",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3790 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 REKAYASA TENAGA LISTRIK",
+        "S-2 SISTEM KONTROL"
+      ],
+      "kualifikasi_sumber": "S-2 Rekayasa Tenaga Listrik / S-2 Sistem Kontrol / S-2 Teknik Elektro",
+      "catatan_penempatan": "",
+      "id": 16
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Jurusan Teknik Kimia • Program Studi D-III Teknik Kimia",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3791 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK KIMIA",
+        "S-3 ILMU TEKNIK KIMIA"
+      ],
+      "kualifikasi_sumber": "S-3 Ilmu Teknik Kimia / S-3 Teknik Kimia",
+      "catatan_penempatan": "",
+      "id": 17
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Jurusan Teknik Kimia • Program Studi D-IV Teknologi Kimia Industri",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3793 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK PENGENDALIAN PENCEMARAN INDUSTRIAL",
+        "S-2 TEKNIK INSTRUMENTASI DAN KONTROL"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Instrumentasi dan Kontrol / S-2 Teknik Pengendalian Pencemaran Industrial",
+      "catatan_penempatan": "",
+      "id": 18
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Jurusan Teknik Kimia • Program Studi D-IV Teknologi Kimia Industri",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3794 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK INDUSTRI"
+      ],
+      "kualifikasi_sumber": "S-3 Teknik Industri",
+      "catatan_penempatan": "",
+      "id": 19
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Jurusan Teknik Komputer • Program Studi D-III Teknik Komputer",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3799 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 REKAYASA SISTEM KOMPUTER"
+      ],
+      "kualifikasi_sumber": "S-2 Rekayasa Sistem Komputer / S-2 Teknik Informatika",
+      "catatan_penempatan": "",
+      "id": 20
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Jurusan Rekayasa Teknologi dan Bisnis Pertanian • Program Studi D-IV Teknologi Produksi Tanaman Perkebunan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3806 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "S-3 AGRONOMI"
+      ],
+      "kualifikasi_sumber": "S-3 Agronomi",
+      "catatan_penempatan": "",
+      "id": 21
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Jurusan Rekayasa Teknologi dan Bisnis Pertanian • Program Studi D-IV Teknologi Rekayasa Pangan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3810 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "S-3 ILMU PANGAN",
+        "S-3 TEKNOLOGI PANGAN",
+        "S-3 REKAYASA PANGAN"
+      ],
+      "kualifikasi_sumber": "S-3 Ilmu Pangan / S-3 Rekayasa Pangan / S-3 Teknologi Pangan",
+      "catatan_penempatan": "",
+      "id": 22
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Sriwijaya",
+      "kelompok_jabatan": "Unit Penunjang Akademik Perpustakaan",
+      "jabatan": "Asisten Perpustakaan Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3811 | Politeknik Negeri Sriwijaya"
+      ],
+      "pendidikan": [
+        "D-III PERPUSTAKAAN DAN KEARSIPAN",
+        "D-III ILMU PERPUSTAKAAN",
+        "D-III PERPUSTAKAAN DAN INFORMASI"
+      ],
+      "kualifikasi_sumber": "D-III Ilmu Perpustakaan / Perpustakaan dan Informasi / Perpustakaan dan Kearsipan",
+      "catatan_penempatan": "",
+      "id": 23
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Samarinda",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi D-III Teknik Komputer",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3701 | Politeknik Negeri Samarinda"
+      ],
+      "pendidikan": [
+        "S-2 ILMU INFORMATIKA",
+        "S-2 TEKNOLOGI INFORMASI",
+        "S-2 ILMU KOMPUTER"
+      ],
+      "kualifikasi_sumber": "S-2 Ilmu Informatika / S-2 Teknologi Informasi / S-2 Ilmu Komputer",
+      "catatan_penempatan": "",
+      "id": 24
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Samarinda",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi D-III Teknik Komputer",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3702 | Politeknik Negeri Samarinda"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 TEKNIK KOMPUTER",
+        "S-2 REKAYASA ELEKTRO"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Elektro / S-2 Teknik Komputer / S-2 Rekayasa Elektro",
+      "catatan_penempatan": "",
+      "id": 25
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Samarinda",
+      "kelompok_jabatan": "Jurusan Kemaritiman • Program Studi Teknika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3719 | Politeknik Negeri Samarinda"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Elektro",
+      "catatan_penempatan": "",
+      "id": 26
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Samarinda",
+      "kelompok_jabatan": "Jurusan Kemaritiman • Program Studi Teknika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3720 | Politeknik Negeri Samarinda"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK PERKAPALAN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Perkapalan",
+      "catatan_penempatan": "",
+      "id": 27
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Samarinda",
+      "kelompok_jabatan": "Jurusan Kemaritiman • Program Studi Teknika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3721 | Politeknik Negeri Samarinda"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Mesin",
+      "catatan_penempatan": "",
+      "id": 28
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madura",
+      "kelompok_jabatan": "Jurusan Kesehatan • Program Studi D-IV Promosi Kesehatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3551 | Politeknik Negeri Madura"
+      ],
+      "pendidikan": [
+        "S-2 GIZI"
+      ],
+      "kualifikasi_sumber": "S-2 Gizi",
+      "catatan_penempatan": "",
+      "id": 29
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madura",
+      "kelompok_jabatan": "Jurusan Teknologi Kemaritiman • Program Studi D-IV Teknologi Rekayasa Keselamatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3553 | Politeknik Negeri Madura"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK PERKAPALAN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Perkapalan",
+      "catatan_penempatan": "",
+      "id": 30
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madura",
+      "kelompok_jabatan": "Jurusan Teknologi Kemaritiman • Program Studi D-IV Teknologi Rekayasa Keselamatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3554 | Politeknik Negeri Madura"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK LINGKUNGAN",
+        "S-2 TEKNIK KESELAMATAN DAN RESIKO"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Lingkungan / S-2 Teknik Keselamatan dan Resiko",
+      "catatan_penempatan": "",
+      "id": 31
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madura",
+      "kelompok_jabatan": "Jurusan Teknologi Kemaritiman • Program Studi D-IV Teknologi Rekayasa Keselamatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3555 | Politeknik Negeri Madura"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK SIPIL"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Sipil",
+      "catatan_penempatan": "",
+      "id": 32
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madura",
+      "kelompok_jabatan": "Jurusan Rekayasa Mesin dan Industri • Program Studi D-III Teknik Mesin Alat Berat Program Diploma",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3549 | Politeknik Negeri Madura"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Mesin",
+      "catatan_penempatan": "",
+      "id": 33
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Padang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi S-2 Terapan Rekayasa Perawatan Dan Restorasi Jembatan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3626 | Politeknik Negeri Padang"
+      ],
+      "pendidikan": [
+        "S-3 GEOTEKNIK"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 34
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Padang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi D-III Teknologi Sipil (Tanah Datar)",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3629 | Politeknik Negeri Padang"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK GEODESI"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 35
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Padang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Rekayasa Perancangan Mekanik",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3635 | Politeknik Negeri Padang"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 36
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Padang",
+      "kelompok_jabatan": "Jurusan Bahasa Inggris • Program Studi D-IV Komunikasi Bisnis dan Profesional",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3658 | Politeknik Negeri Padang"
+      ],
+      "pendidikan": [
+        "S-2 ILMU KOMUNIKASI"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 37
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Padang",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi D-IV Animasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3661 | Politeknik Negeri Padang"
+      ],
+      "pendidikan": [
+        "S-2 ANIMASI",
+        "S-2 DESAIN",
+        "S-2 DESAIN KOMUNIKASI VISUAL",
+        "S-2 MULTIDISIPLIN DESAIN MEDIA DIGITAL",
+        "S-2 TERAPAN INDUSTRI KREATIF"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 38
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Padang",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi D-III Manajemen Informatika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3664 | Politeknik Negeri Padang"
+      ],
+      "pendidikan": [
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA",
+        "S-2 SISTEM INFORMASI"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 39
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Padang",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi D-III Manajemen Informatika Kampus Pelalawan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3666 | Politeknik Negeri Padang"
+      ],
+      "pendidikan": [
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA",
+        "S-2 SISTEM INFORMASI"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 40
+    },
+    {
+      "no_poster": "3268",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-III Teknik Perawatan Pesawat Udara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3268 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK PENERBANGAN",
+        "S-2 TEKNIK DIRGANTARA",
+        "S-2 REKAYASA AERONAUTIKA",
+        "S-2 REKAYASA DIRGANTARA",
+        "S-2 TEKNIK PESAWAT UDARA",
+        "S-2 TEKNIK AERONAUTIKA"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 41
+    },
+    {
+      "no_poster": "3269",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-III Teknik Perawatan Pesawat Udara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3269 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MEKATRONIKA",
+        "S-2 TEKNIK TELEKOMUNIKASI",
+        "S-2 TEKNIK ELEKTRO-TELEKOMUNIKASI",
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 TEKNIK FISIKA",
+        "S-2 TEKNIK ELEKTRONIKA",
+        "S-2 REKAYASA FISIKA",
+        "S-2 REKAYASA INSTRUMENTASI DAN KONTROL",
+        "S-2 REKAYASA TELEKOMUNIKASI",
+        "S-2 TEKNIK MEKATRONIKA DAN ROBOTIKA",
+        "S-2 TEKNIK INSTRUMENTASI DAN KONTROL",
+        "S-2 TEKNIK ROBOTIKA"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 42
+    },
+    {
+      "no_poster": "3270",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-III Teknik Mesin",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3270 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MANUFAKTUR",
+        "S-2 TEKNIK MESIN",
+        "S-2 REKAYASA MANUFAKTUR",
+        "S-2 REKAYASA MESIN",
+        "S-2 REKAYASA TEKNOLOGI MANUFAKTUR"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 43
+    },
+    {
+      "no_poster": "3271",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-III Teknik Mesin",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3271 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MEKATRONIKA",
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 REKAYASA ELEKTRO",
+        "S-2 REKAYASA INSTRUMENTASI DAN KONTROL",
+        "S-2 TEKNIK MEKATRONIKA DAN ROBOTIKA",
+        "S-2 TEKNIK INSTRUMENTASI DAN KONTROL"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 44
+    },
+    {
+      "no_poster": "3272",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknologi Rekayasa Pengelasan Dan Fabrikasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3272 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MANUFAKTUR",
+        "S-2 TEKNIK MESIN",
+        "S-2 REKAYASA MANUFAKTUR",
+        "S-2 REKAYASA MESIN",
+        "S-2 TERAPAN TEKNIK MESIN",
+        "S-2 REKAYASA TEKNOLOGI MANUFAKTUR"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 45
+    },
+    {
+      "no_poster": "3275",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknologi Rekayasa Metalurgi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3275 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 ILMU DAN TEKNIK MATERIAL",
+        "S-2 TEKNIK METALURGI",
+        "S-2 TEKNIK MATERIAL",
+        "S-2 REKAYASA METALURGI",
+        "S-2 TEKNIK MATERIAL DAN METALURGI",
+        "S-2 REKAYASA MATERIAL DAN METALURGI",
+        "S-2 ILMU TEKNIK MATERIAL DAN METALURGI"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 46
+    },
+    {
+      "no_poster": "3260",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3260 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK TELEKOMUNIKASI",
+        "S-2 TEKNIK ELEKTRO-TELEKOMUNIKASI",
+        "S-2 TEKNOLOGI MEDIA DIGITAL DAN GAME",
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 TEKNIK KOMPUTER",
+        "S-2 TEKNIK MIKROELEKTRONIKA"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 47
+    },
+    {
+      "no_poster": "3266",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Teknologi Rekayasa Robotika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3266 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 TEKNOLOGI INFORMASI",
+        "S-2 ILMU KOMPUTER",
+        "S-2 REKAYASA SISTEM KOMPUTER",
+        "S-2 REKAYASA TEKNOLOGI INFORMASI"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 48
+    },
+    {
+      "no_poster": "3267",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Batam",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Teknologi Rekayasa Robotika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3267 | Politeknik Negeri Batam"
+      ],
+      "pendidikan": [
+        "S-2 DESAIN PRODUK INDUSTRI",
+        "S-2 DESAIN",
+        "S-2 DESAIN KOMUNIKASI VISUAL"
+      ],
+      "kualifikasi_sumber": "",
+      "catatan_penempatan": "",
+      "id": 49
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Sistem Kelistrikan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6373 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 REKAYASA TENAGA LISTRIK"
+      ],
+      "kualifikasi_sumber": "S-2 Rekayasa Tenaga Listrik",
+      "catatan_penempatan": "",
+      "id": 50
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-III Teknik Telekomunikasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6374 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK TELEKOMUNIKASI"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Telekomunikasi",
+      "catatan_penempatan": "",
+      "id": 51
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Jaringan Telekomunikasi Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6375 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK TELEKOMUNIKASI"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Telekomunikasi",
+      "catatan_penempatan": "",
+      "id": 52
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Jaringan Telekomunikasi Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6376 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK TELEKOMUNIKASI"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Telekomunikasi",
+      "catatan_penempatan": "",
+      "id": 53
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-III Teknik Telekomunikasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6377 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 BAHASA DAN KEBUDAYAAN INDONESIA"
+      ],
+      "kualifikasi_sumber": "S-2 Bahasa dan Kebudayaan Indonesia",
+      "catatan_penempatan": "",
+      "id": 54
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Keuangan Kampus Kediri",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6397 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 ILMU EKONOMI",
+        "S-2 KEUANGAN PUBLIK"
+      ],
+      "kualifikasi_sumber": "S-2 Ilmu Ekonomi (Peminatan Ekonomi Publik) / S-2 Keuangan Publik",
+      "catatan_penempatan": "",
+      "id": 55
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Akuntansi Manajemen Kampus Pamekasan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6399 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 TERAPAN SISTEM INFORMASI AKUNTANSI"
+      ],
+      "kualifikasi_sumber": "S-2 Terapan Sistem Informasi Akuntansi",
+      "catatan_penempatan": "",
+      "id": 56
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Administrasi Niaga • Program Studi D-III Administrasi Bisnis",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6401 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 PENDIDIKAN BAHASA MANDARIN",
+        "S-2 BAHASA MANDARIN"
+      ],
+      "kualifikasi_sumber": "S-2 Bahasa Mandarin / S-2 Pendidikan Bahasa Mandarin",
+      "catatan_penempatan": "",
+      "id": 57
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Malang",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi D-III Manajemen Informatika Kampus Pamekasan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "6405 | Politeknik Negeri Malang"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 ILMU KOMPUTER",
+        "S-2 SISTEM INFORMASI",
+        "S-2 REKAYASA TEKNOLOGI INFORMASI"
+      ],
+      "kualifikasi_sumber": "S-2 Ilmu Komputer / S-2 Rekayasa Teknologi Informasi / S-2 Sistem Informasi / S-2 Teknik Informatika",
+      "catatan_penempatan": "",
+      "id": 58
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi D-IV Administrasi Bisnis Terapan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3768 | Politeknik Negeri Semarang"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN SISTEM INFORMASI",
+        "S-2 TEKNOLOGI INFORMASI",
+        "S-2 SISTEM INFORMASI"
+      ],
+      "kualifikasi_sumber": "S-2 Manajemen Sistem Informasi / S-2 Sistem Informasi / S-2 Teknologi Informasi",
+      "catatan_penempatan": "",
+      "id": 59
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi D-IV Administrasi Bisnis Terapan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3769 | Politeknik Negeri Semarang"
+      ],
+      "pendidikan": [
+        "S-2 BISNIS DIGITAL"
+      ],
+      "kualifikasi_sumber": "S-2 Bisnis Digital",
+      "catatan_penempatan": "",
+      "id": 60
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Lampung",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi Manajemen Informatika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3469 | Politeknik Negeri Lampung"
+      ],
+      "pendidikan": [
+        "S-2 SISTEM INFORMASI"
+      ],
+      "kualifikasi_sumber": "S-2 sistem informasi",
+      "catatan_penempatan": "",
+      "id": 61
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Lampung",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi Manajemen Informatika",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3470 | Politeknik Negeri Lampung"
+      ],
+      "pendidikan": [
+        "S-3 TEKNOLOGI INFORMASI",
+        "S-3 SISTEM INFORMASI"
+      ],
+      "kualifikasi_sumber": "S-3 sistem informasi, S-3 teknologi informasi",
+      "catatan_penempatan": "",
+      "id": 62
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Lampung",
+      "kelompok_jabatan": "Jurusan Peternakan • Program Studi Agribisnis Peternakan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3480 | Politeknik Negeri Lampung"
+      ],
+      "pendidikan": [
+        "S-3 SOSIAL EKONOMI PETERNAKAN",
+        "S-3 AGRIBISNIS PETERNAKAN"
+      ],
+      "kualifikasi_sumber": "S-3 agribisnis peternakan, S-3 sosial ekonomi peternakan",
+      "catatan_penempatan": "",
+      "id": 63
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Lampung",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi • Program Studi Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3471 | Politeknik Negeri Lampung"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK ELEKTRO DAN INFORMATIKA"
+      ],
+      "kualifikasi_sumber": "S-3 teknik elektro dan informatika",
+      "catatan_penempatan": "",
+      "id": 64
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Lampung",
+      "kelompok_jabatan": "Jurusan Peternakan • Program Studi Teknologi Produksi Ternak",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3481 | Politeknik Negeri Lampung"
+      ],
+      "pendidikan": [
+        "S-3 PETERNAKAN",
+        "S-3 ILMU DAN TEKNOLOGI PRODUKSI TERNAK",
+        "S-3 REPRODUKSI DAN PEMULIAAN TERNAK"
+      ],
+      "kualifikasi_sumber": "S-3 ilmu dan teknologi produksi ternak, S3 peternakan, S3 reproduksi dan pemuliaan ternak",
+      "catatan_penempatan": "",
+      "id": 65
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Lampung",
+      "kelompok_jabatan": "Jurusan Budidaya Tanaman Perkebunan • Program Studi Produksi dan Manajemen Industri Perkebunan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3483 | Politeknik Negeri Lampung"
+      ],
+      "pendidikan": [
+        "S-3 ILMU PERTANIAN"
+      ],
+      "kualifikasi_sumber": "S-3 ilmu pertanian",
+      "catatan_penempatan": "",
+      "id": 66
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Lampung",
+      "kelompok_jabatan": "Jurusan Peternakan • Program Studi Teknologi Pakan Ternak",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3502 | Politeknik Negeri Lampung"
+      ],
+      "pendidikan": [
+        "S-3 NUTRISI DAN MAKANAN TERNAK"
+      ],
+      "kualifikasi_sumber": "S-3 nutrisi dan makanan ternak",
+      "catatan_penempatan": "",
+      "id": 67
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Lampung",
+      "kelompok_jabatan": "Jurusan Ekonomi dan Bisnis • Program Studi Pengelolaan Perhotelan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3510 | Politeknik Negeri Lampung"
+      ],
+      "pendidikan": [
+        "S-3 PARIWISATA",
+        "S-3 PERHOTELAN"
+      ],
+      "kualifikasi_sumber": "S-3 pariwisata, S-3 perhotelan",
+      "catatan_penempatan": "",
+      "id": 68
+    },
+    {
+      "no_poster": "1",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Elektro",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Elektro"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 REKAYASA ELEKTRO",
+        "S-2 REKAYASA INSTRUMENTASI DAN KONTROL",
+        "S-2 TEKNIK INSTRUMENTASI DAN KONTROL"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Elektro",
+      "id": 69
+    },
+    {
+      "no_poster": "2",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Elektro (Telekomunikasi)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Elektro"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK TELEKOMUNIKASI",
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 REKAYASA ELEKTRO",
+        "S-2 REKAYASA TELEKOMUNIKASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Elektro (Telekomunikasi)",
+      "id": 70
+    },
+    {
+      "no_poster": "3",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Mekatronika (Elektro/Instr.)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Mekatronika"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 REKAYASA ELEKTRO",
+        "S-2 REKAYASA INSTRUMENTASI DAN KONTROL",
+        "S-2 TEKNIK INSTRUMENTASI DAN KONTROL"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Mekatronika (Elektro/Instr.)",
+      "id": 71
+    },
+    {
+      "no_poster": "4",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Mekatronika (Mesin)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Mekatronika"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN",
+        "S-2 REKAYASA MESIN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Mekatronika (Mesin)",
+      "id": 72
+    },
+    {
+      "no_poster": "5",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknologi Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknologi Informasi"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 TEKNOLOGI INFORMASI",
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknologi Informasi",
+      "id": 73
+    },
+    {
+      "no_poster": "6",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Mesin",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Mesin"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MANUFAKTUR",
+        "S-2 TEKNIK MESIN",
+        "S-2 REKAYASA MANUFAKTUR",
+        "S-2 REKAYASA MESIN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Mesin",
+      "id": 74
+    },
+    {
+      "no_poster": "7",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • D-IV Tek. Rekayasa Perancangan Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Teknologi Rekayasa Perancangan Manufaktur"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MANUFAKTUR",
+        "S-2 REKAYASA MANUFAKTUR"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-IV Tek. Rekayasa Perancangan Manufaktur",
+      "id": 75
+    },
+    {
+      "no_poster": "8",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Industri",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Industri"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INDUSTRI",
+        "S-2 REKAYASA INDUSTRI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Industri",
+      "id": 76
+    },
+    {
+      "no_poster": "9",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • S-1 Teknik Sipil",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknik Sipil"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK SIPIL",
+        "S-2 REKAYASA SIPIL"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknik Sipil",
+      "id": 77
+    },
+    {
+      "no_poster": "10",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ilmu Sosial dan Ilmu Politik • S-1 Ilmu Administrasi Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 4,
+      "pelamar_submit": 41,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Ilmu Administrasi Negara"
+      ],
+      "pendidikan": [
+        "S-2 ADMINISTRASI PUBLIK",
+        "S-2 KEBIJAKAN PUBLIK"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Ilmu Administrasi Negara",
+      "id": 78
+    },
+    {
+      "no_poster": "11",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ilmu Sosial dan Ilmu Politik • S-1 Hukum",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Hukum"
+      ],
+      "pendidikan": [
+        "S-2 HUKUM PIDANA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Hukum",
+      "id": 79
+    },
+    {
+      "no_poster": "12",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ilmu Sosial dan Ilmu Politik • S-1 Ilmu Komunikasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Ilmu Komunikasi"
+      ],
+      "pendidikan": [
+        "S-2 ILMU KOMUNIKASI",
+        "S-2 MEDIA DAN KOMUNIKASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Ilmu Komunikasi",
+      "id": 80
+    },
+    {
+      "no_poster": "13",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Agroteknologi (Ilmu Tanah)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Agroteknologi"
+      ],
+      "pendidikan": [
+        "S-2 ILMU TANAH",
+        "S-2 SAINS TANAH"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Agroteknologi (Ilmu Tanah)",
+      "id": 81
+    },
+    {
+      "no_poster": "14",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Agroteknologi (Entomologi)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Agroteknologi"
+      ],
+      "pendidikan": [
+        "S-2 ENTOMOLOGI PERTANIAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Agroteknologi (Entomologi)",
+      "id": 82
+    },
+    {
+      "no_poster": "15",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Agroteknologi (Agronomi)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Agroteknologi"
+      ],
+      "pendidikan": [
+        "S-3 AGRONOMI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Agroteknologi (Agronomi)",
+      "id": 83
+    },
+    {
+      "no_poster": "16",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Agribisnis",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Agribisnis"
+      ],
+      "pendidikan": [
+        "S-2 EKONOMI PERTANIAN",
+        "S-2 AGRIBISNIS",
+        "S-2 SOSIAL EKONOMI PERTANIAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Agribisnis",
+      "id": 84
+    },
+    {
+      "no_poster": "17",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Gizi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 9,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Gizi"
+      ],
+      "pendidikan": [
+        "S-2 ILMU GIZI",
+        "S-2 GIZI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Gizi",
+      "id": 85
+    },
+    {
+      "no_poster": "18",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Teknologi Pangan (S-3 Pangan)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknologi Pangan"
+      ],
+      "pendidikan": [
+        "S-3 TEKNOLOGI PANGAN DAN HASIL PERTANIAN",
+        "S-3 ILMU PANGAN",
+        "S-3 TEKNOLOGI HASIL PERTANIAN",
+        "S-3 TEKNOLOGI PANGAN",
+        "S-3 SAINS PANGAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Teknologi Pangan (S-3 Pangan)",
+      "id": 86
+    },
+    {
+      "no_poster": "19",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Teknologi Pangan (TIP)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknologi Pangan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNOLOGI INDUSTRI PERTANIAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknologi Pangan (TIP)",
+      "id": 87
+    },
+    {
+      "no_poster": "20",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Teknologi Pangan (Rek. Pertanian)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Teknologi Pangan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK PERTANIAN",
+        "S-2 REKAYASA PERTANIAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Teknologi Pangan (Rek. Pertanian)",
+      "id": 88
+    },
+    {
+      "no_poster": "21",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (S-3 Farmasi)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi D-III Farmasi"
+      ],
+      "pendidikan": [
+        "S-3 ILMU FARMASI",
+        "S-3 FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • D-III Farmasi (S-3 Farmasi)",
+      "id": 89
+    },
+    {
+      "no_poster": "22",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (Klinis)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Program Studi D-III Farmasi"
+      ],
+      "pendidikan": [
+        "S-2 FARMASI",
+        "S-2 FARMASI KLINIS",
+        "S-2 ILMU FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Farmasi (Klinis)",
+      "id": 90
+    },
+    {
+      "no_poster": "23",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (Industri)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi D-III Farmasi"
+      ],
+      "pendidikan": [
+        "S-2 FARMASI",
+        "S-2 FARMASI INDUSTRI",
+        "S-2 ILMU FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Farmasi (Industri)",
+      "id": 91
+    },
+    {
+      "no_poster": "24",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (Umum 1)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "2481 | Universitas Tidar"
+      ],
+      "pendidikan": [
+        "S-2 FARMASI",
+        "S-2 ILMU FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Farmasi (Umum 1) • kode lokasi SSCASN 2481 (asumsi urutan Umum 1/Umum 2)",
+      "id": 92
+    },
+    {
+      "no_poster": "25",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • D-III Farmasi (Umum 2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "2482 | Universitas Tidar"
+      ],
+      "pendidikan": [
+        "S-2 FARMASI",
+        "S-2 ILMU FARMASI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Farmasi (Umum 2) • kode lokasi SSCASN 2482 (asumsi urutan Umum 1/Umum 2)",
+      "id": 93
+    },
+    {
+      "no_poster": "26",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Akuakultur (Budidaya)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 18,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuakultur"
+      ],
+      "pendidikan": [
+        "S-2 ILMU PERIKANAN",
+        "S-2 BUDIDAYA PERAIRAN",
+        "S-2 AKUAKULTUR"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Akuakultur (Budidaya)",
+      "id": 94
+    },
+    {
+      "no_poster": "27",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Akuakultur (Bioteknologi)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuakultur"
+      ],
+      "pendidikan": [
+        "S-2 PERIKANAN",
+        "S-2 BIOTEKNOLOGI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Akuakultur (Bioteknologi)",
+      "id": 95
+    },
+    {
+      "no_poster": "28",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • S-1 Akuakultur (MSDP)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuakultur"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN SUMBER DAYA PERAIRAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Akuakultur (MSDP)",
+      "id": 96
+    },
+    {
+      "no_poster": "29",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Biologi (Pend.)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Biologi"
+      ],
+      "pendidikan": [
+        "S-2 PENDIDIKAN BIOLOGI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Pendidikan Biologi (Pend.)",
+      "id": 97
+    },
+    {
+      "no_poster": "30",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Biologi (Murni)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 14,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Biologi"
+      ],
+      "pendidikan": [
+        "S-2 BIOLOGI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Pendidikan Biologi (Murni)",
+      "id": 98
+    },
+    {
+      "no_poster": "31",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Biologi (S-3)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Biologi"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN BIOLOGI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pendidikan Biologi (S-3)",
+      "id": 99
+    },
+    {
+      "no_poster": "32",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan IPA",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 3,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan IPA"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN ILMU PENGETAHUAN ALAM"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pendidikan IPA",
+      "id": 100
+    },
+    {
+      "no_poster": "33",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Matematika",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 9,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Matematika"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN MATEMATIKA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pendidikan Matematika",
+      "id": 101
+    },
+    {
+      "no_poster": "34",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pend. Bahasa & Sastra Indonesia",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Bahasa Dan Sastra Indonesia"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN BAHASA INDONESIA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pend. Bahasa & Sastra Indonesia",
+      "id": 102
+    },
+    {
+      "no_poster": "35",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 Pendidikan Bahasa Inggris",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Bahasa Inggris"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN BAHASA INGGRIS"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Pendidikan Bahasa Inggris",
+      "id": 103
+    },
+    {
+      "no_poster": "36",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 PPKn (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 23,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Pancasila Dan Kewarganegaraan"
+      ],
+      "pendidikan": [
+        "S-2 PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 PPKn (S-2)",
+      "id": 104
+    },
+    {
+      "no_poster": "37",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • S-1 PPKn (S-3)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pendidikan Pancasila Dan Kewarganegaraan"
+      ],
+      "pendidikan": [
+        "S-3 PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 PPKn (S-3)",
+      "id": 105
+    },
+    {
+      "no_poster": "38",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Ekonomi Pembangunan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Ekonomi Pembangunan"
+      ],
+      "pendidikan": [
+        "S-2 EKONOMI",
+        "S-2 EKONOMI BISNIS",
+        "S-2 EKONOMI TERAPAN",
+        "S-2 EKONOMI KEUANGAN DAN PERBANKAN",
+        "S-2 EKONOMI PEMBANGUNAN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Ekonomi Pembangunan",
+      "id": 106
+    },
+    {
+      "no_poster": "39",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Akuntansi (S-2)",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 AKUNTANSI",
+        "S-2 ILMU AKUNTANSI",
+        "S-2 SAINS AKUNTANSI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Akuntansi (S-2)",
+      "id": 107
+    },
+    {
+      "no_poster": "40",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Akuntansi (S-3)",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Akuntansi"
+      ],
+      "pendidikan": [
+        "S-3 ILMU AKUNTANSI",
+        "S-3 SAINS AKUNTANSI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Lektor • S-1 Akuntansi (S-3)",
+      "id": 108
+    },
+    {
+      "no_poster": "41",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • D-III Akuntansi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Program Studi D-III Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 AKUNTANSI",
+        "S-2 ILMU AKUNTANSI",
+        "S-2 SAINS AKUNTANSI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-III Akuntansi",
+      "id": 109
+    },
+    {
+      "no_poster": "42",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • D-IV Akuntansi Perpajakan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Program Studi D-IV Akuntansi Perpajakan"
+      ],
+      "pendidikan": [
+        "S-2 AKUNTANSI",
+        "S-2 ILMU AKUNTANSI",
+        "S-2 SAINS AKUNTANSI"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • D-IV Akuntansi Perpajakan",
+      "id": 110
+    },
+    {
+      "no_poster": "43",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Manajemen",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 57,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Manajemen"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Manajemen",
+      "id": 111
+    },
+    {
+      "no_poster": "44",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Ekonomi • S-1 Pariwisata",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Program Studi S-1 Pariwisata"
+      ],
+      "pendidikan": [
+        "S-2 KAJIAN PARIWISATA",
+        "S-2 PERENCANAAN KEPARIWISATAAN",
+        "S-2 PARIWISATA"
+      ],
+      "catatan_penempatan": "Poster: Dosen Asisten Ahli • S-1 Pariwisata",
+      "id": 112
+    },
+    {
+      "no_poster": "45",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Biro & UPA • Biro Akademik, Kemahasiswaan & Kerja Sama",
+      "jabatan": "Analis Kerja Sama Ahli Pertama",
+      "kebutuhan": 2,
+      "pelamar_submit": 1466,
+      "lokasi_penempatan": [
+        "Bagian Akademik"
+      ],
+      "pendidikan": [
+        "S-1 TEKNIK INFORMATIKA",
+        "S-1 AKUNTANSI",
+        "S-1 PETERNAKAN",
+        "S-1 HUKUM",
+        "S-1 PENDIDIKAN AGAMA ISLAM",
+        "S-1 EKONOMI PEMBANGUNAN",
+        "S-1 TEKNIK ELEKTRO",
+        "S-1 HUBUNGAN MASYARAKAT",
+        "S-1 MANAJAMEN"
+      ],
+      "catatan_penempatan": "Poster: Analis Kerja Sama Ahli Pertama • Biro Akademik, Kemahasiswaan & Kerja Sama • gabungan formasi Umum & Penyandang Disabilitas",
+      "id": 113
+    },
+    {
+      "no_poster": "46",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Biro & UPA • Biro Perencanaan, Keuangan & Umum",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 13,
+      "lokasi_penempatan": [
+        "Biro Perencanaan, Keuangan, dan Umum"
+      ],
+      "pendidikan": [
+        "D-III MANAJEMEN",
+        "D-III ADMINISTRASI PERKANTORAN",
+        "D-III TEKNOLOGI INFORMASI"
+      ],
+      "catatan_penempatan": "Poster: Pranata SDM Aparatur Terampil • Biro Perencanaan, Keuangan & Umum",
+      "id": 114
+    },
+    {
+      "no_poster": "47",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • Lab. Peternakan & Perikanan",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Laboratorium Peternakan dan Perikanan Jurusan Teknologi Peternakan dan Perikanan"
+      ],
+      "pendidikan": [
+        "D-III TEKNIK BUDIDAYA PERIKANAN",
+        "D-III TEKNOLOGI BUDIDAYA PERIKANAN",
+        "D-III BUDI DAYA IKAN"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Peternakan & Perikanan",
+      "id": 115
+    },
+    {
+      "no_poster": "48",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Pertanian • Lab. Gizi, Tek. Pangan & Farmasi",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 41,
+      "lokasi_penempatan": [
+        "Laboratorium Gizi, Teknologi Pangan, dan Farmasi Jurusan Gizi, Teknologi Pangan, dan Farmasi"
+      ],
+      "pendidikan": [
+        "D-III TEKNIK KIMIA",
+        "D-III ANALISIS KIMIA"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Gizi, Tek. Pangan & Farmasi",
+      "id": 116
+    },
+    {
+      "no_poster": "49",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • Lab. Matematika & IPA",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 22,
+      "lokasi_penempatan": [
+        "Laboratorium Matematika dan IPA Jurusan Matematika dan IPA"
+      ],
+      "pendidikan": [
+        "D-III TEKNIK KIMIA",
+        "D-III ANALISIS KIMIA"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Matematika & IPA",
+      "id": 117
+    },
+    {
+      "no_poster": "50",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Keguruan dan Ilmu Pendidikan • Lab. Bahasa & Microteaching",
+      "jabatan": "Pranata Laboratorium Pendidikan Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 81,
+      "lokasi_penempatan": [
+        "Laboratorium Bahasa dan Microteaching Jurusan Pendidikan Bahasa dan Seni"
+      ],
+      "pendidikan": [
+        "S-1 TEKNOLOGI PENDIDIKAN"
+      ],
+      "catatan_penempatan": "Poster: PLP Ahli Pertama • Lab. Bahasa & Microteaching",
+      "id": 118
+    },
+    {
+      "no_poster": "51",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • Lab. Teknik Tenaga Listrik",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 19,
+      "lokasi_penempatan": [
+        "Laboratorium Teknik Tenaga Listrik Jurusan Teknik Elektro, Mekatronika, dan Informasi"
+      ],
+      "pendidikan": [
+        "D-III TEKNOLOGI LISTRIK",
+        "D-III TEKNIK ELEKTRONIKA",
+        "D-III TEKNOLOGI OTOMASI"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Teknik Tenaga Listrik",
+      "id": 119
+    },
+    {
+      "no_poster": "52",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • Lab. Bahan (Mesin & Industri)",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 15,
+      "lokasi_penempatan": [
+        "Laboratorium Bahan Jurusan Teknik Mesin dan Industri"
+      ],
+      "pendidikan": [
+        "D-III TEKNOLOGI INDUSTRI",
+        "D-III TEKNOLOGI MANUFAKTUR",
+        "D-III TEKNOLOGI METALURGI",
+        "D-III TEKNOLOGI METALURGI INDUSTRI LOGAM",
+        "D-III TEKNOLOGI PENGECORAN LOGAM"
+      ],
+      "catatan_penempatan": "Poster: PLP Terampil • Lab. Bahan (Mesin & Industri)",
+      "id": 120
+    },
+    {
+      "no_poster": "53",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Fakultas Teknik • Lab. Jurusan Teknik Sipil",
+      "jabatan": "Pranata Laboratorium Pendidikan Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 51,
+      "lokasi_penempatan": [
+        "Laboratorium Jurusan Teknik Sipil"
+      ],
+      "pendidikan": [
+        "S-1 TEKNIK SIPIL",
+        "S-1 REKAYASA SIPIL"
+      ],
+      "catatan_penempatan": "Poster: PLP Ahli Pertama • Lab. Jurusan Teknik Sipil",
+      "id": 121
+    },
+    {
+      "no_poster": "54",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Biro & UPA • UPA Perpustakaan",
+      "jabatan": "Pustakawan Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 44,
+      "lokasi_penempatan": [
+        "Unit Penunjang Akademik Perpustakaan"
+      ],
+      "pendidikan": [
+        "S-1 ILMU INFORMASI DAN PERPUSTAKAAN",
+        "S-1 ILMU PERPUSTAKAAN DAN INFORMASI",
+        "S-1 PERPUSTAKAAN DAN SAINS INFORMASI"
+      ],
+      "catatan_penempatan": "Poster: Pustakawan Ahli Pertama • UPA Perpustakaan",
+      "id": 122
+    },
+    {
+      "no_poster": "55",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Universitas Tidar",
+      "kelompok_jabatan": "Biro & UPA • UPA Teknologi Informasi & Komunikasi",
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "Unit Penunjang Akademik Teknologi Informasi dan Komunikasi"
+      ],
+      "pendidikan": [
+        "D-III REKAYASA PERANGKAT LUNAK APLIKASI",
+        "D-III TEKNOLOGI INFORMASI",
+        "D-III SISTEM INFORMASI",
+        "D-III TEKNIK INFORMATIKA"
+      ],
+      "catatan_penempatan": "Poster: Pranata Komputer Terampil • UPA Teknologi Informasi & Komunikasi",
+      "id": 123
+    },
+    {
+      "no_poster": "3528",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 5,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3528 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3528 = kode lokasi SSCASN • gabungan 4 umum & 1 disabilitas",
+      "id": 124
+    },
+    {
+      "no_poster": "3529",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "3529 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3529 = kode lokasi SSCASN",
+      "id": 125
+    },
+    {
+      "no_poster": "3530",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Listrik",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3530 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3530 = kode lokasi SSCASN",
+      "id": 126
+    },
+    {
+      "no_poster": "3531",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3531 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3531 = kode lokasi SSCASN",
+      "id": 127
+    },
+    {
+      "no_poster": "3532",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Komputer Kontrol",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3532 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3532 = kode lokasi SSCASN",
+      "id": 128
+    },
+    {
+      "no_poster": "3533",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Perangkat Lunak",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3533 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3533 = kode lokasi SSCASN",
+      "id": 129
+    },
+    {
+      "no_poster": "3534",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Otomotif",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3534 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3534 = kode lokasi SSCASN",
+      "id": 130
+    },
+    {
+      "no_poster": "3535",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknologi Rekayasa Otomasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3535 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3535 = kode lokasi SSCASN",
+      "id": 131
+    },
+    {
+      "no_poster": "3536",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Perkeretaapian",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3536 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3536 = kode lokasi SSCASN",
+      "id": 132
+    },
+    {
+      "no_poster": "3537",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Perkeretaapian",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "3537 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3537 = kode lokasi SSCASN",
+      "id": 133
+    },
+    {
+      "no_poster": "3538",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Pemasaran Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3538 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3538 = kode lokasi SSCASN",
+      "id": 134
+    },
+    {
+      "no_poster": "3539",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Rekayasa Konstruksi Jalan dan Jembatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3539 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3539 = kode lokasi SSCASN",
+      "id": 135
+    },
+    {
+      "no_poster": "3540",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Teknik • Program Studi Teknik Rekayasa Konstruksi Jalan dan Jembatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3540 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3540 = kode lokasi SSCASN",
+      "id": 136
+    },
+    {
+      "no_poster": "3541",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Bahasa Inggris Untuk Komunikasi Bisnis Dan Profesional",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3541 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3541 = kode lokasi SSCASN",
+      "id": 137
+    },
+    {
+      "no_poster": "3542",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Administrasi Bisnis",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3542 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3542 = kode lokasi SSCASN",
+      "id": 138
+    },
+    {
+      "no_poster": "3543",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Perpajakan",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3543 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3543 = kode lokasi SSCASN",
+      "id": 139
+    },
+    {
+      "no_poster": "3544",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3544 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3544 = kode lokasi SSCASN",
+      "id": 140
+    },
+    {
+      "no_poster": "3545",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Sektor Publik",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3545 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3545 = kode lokasi SSCASN",
+      "id": 141
+    },
+    {
+      "no_poster": "3546",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi Akuntansi Sektor Publik",
+      "jabatan": "Dosen Lektor",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3546 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3546 = kode lokasi SSCASN",
+      "id": 142
+    },
+    {
+      "no_poster": "3547",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Bagian Perencanaan, Keuangan, dan Umum • Subbagian Umum",
+      "jabatan": "Penata Laksana Barang Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 52,
+      "lokasi_penempatan": [
+        "3547 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3547 = kode lokasi SSCASN",
+      "id": 143
+    },
+    {
+      "no_poster": "3548",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Madiun",
+      "kelompok_jabatan": "Bagian Akademik dan Kemahasiswaan • Subbagian Akademik",
+      "jabatan": "Arsiparis Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 64,
+      "lokasi_penempatan": [
+        "3548 | Politeknik Negeri Madiun"
+      ],
+      "catatan_penempatan": "No. formasi poster 3548 = kode lokasi SSCASN",
+      "id": 144
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Arsitektur",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "5402 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ARSITEKTUR"
+      ],
+      "kualifikasi_sumber": "S-2 Arsitektur",
+      "catatan_penempatan": "",
+      "id": 145
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Perencanaan Wilayah dan Kota",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5407 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 RANCANG KOTA",
+        "S-2 PERENCANAAN WILAYAH DAN KOTA"
+      ],
+      "kualifikasi_sumber": "S-2 PWK / Rancang Kota",
+      "catatan_penempatan": "",
+      "id": 146
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Perencanaan Wilayah dan Kota",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5406 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 ARSITEKTUR"
+      ],
+      "kualifikasi_sumber": "S-3 Arsitektur",
+      "catatan_penempatan": "",
+      "id": 147
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Geomatika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5408 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK GEODESI DAN GEOMATIKA",
+        "S-2 TEKNIK GEOMATIKA",
+        "S-2 TEKNIK GEODESI"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Geodesi / Geomatika",
+      "catatan_penempatan": "",
+      "id": 148
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Geomatika",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5409 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK GEODESI",
+        "S-3 TEKNIK GEOMATIKA",
+        "S-3 TEKNIK GEODESI DAN GEOMATIKA"
+      ],
+      "kualifikasi_sumber": "S-3 Teknik Geodesi / Geomatika",
+      "catatan_penempatan": "",
+      "id": 149
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Kelautan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5410 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK KELAUTAN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Kelautan",
+      "catatan_penempatan": "",
+      "id": 150
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Kelautan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5411 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK PERKAPALAN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Perkapalan",
+      "catatan_penempatan": "",
+      "id": 151
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Lingkungan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5412 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK LINGKUNGAN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Lingkungan",
+      "catatan_penempatan": "",
+      "id": 152
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Perkapalan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5413 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK SISTEM PERKAPALAN",
+        "S-2 TEKNIK PERKAPALAN",
+        "S-2 TEKNIK KELAUTAN",
+        "S-2 REKAYASA PERKAPALAN"
+      ],
+      "kualifikasi_sumber": "S-2 Perkapalan / Kelautan dan rumpun",
+      "catatan_penempatan": "",
+      "id": 153
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Sipil",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "5403 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 REKAYASA TRANSPORTASI",
+        "S-2 TEKNIK GEOLOGI",
+        "S-2 TEKNIK SIPIL",
+        "S-2 REKAYASA INFRASTRUKTUR",
+        "S-2 TERAPAN REKAYASA INFRASTRUKTUR"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Sipil dan rumpun",
+      "catatan_penempatan": "",
+      "id": 154
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Sistem Perkapalan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5414 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN TEKNOLOGI",
+        "S-2 TEKNIK SISTEM PERKAPALAN",
+        "S-2 TEKNIK TRANSPORTASI LAUT",
+        "S-2 TEKNIK PERKAPALAN",
+        "S-2 TEKNIK KELAUTAN",
+        "S-2 REKAYASA PERKAPALAN",
+        "S-2 REKAYASA SISTEM PERKAPALAN"
+      ],
+      "kualifikasi_sumber": "S-2 Sistem Perkapalan dan rumpun",
+      "catatan_penempatan": "",
+      "id": 155
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Transportasi Laut",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5415 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK TRANSPORTASI LAUT",
+        "S-2 TEKNIK PERKAPALAN",
+        "S-2 TEKNIK KELAUTAN",
+        "S-2 REKAYASA PERKAPALAN",
+        "S-2 REKAYASA TRANSPORTASI LAUT"
+      ],
+      "kualifikasi_sumber": "S-2 Transportasi Laut dan rumpun",
+      "catatan_penempatan": "",
+      "id": 156
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Teknik Transportasi Laut",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5416 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN TEKNOLOGI",
+        "S-2 LOGISTIK",
+        "S-2 TEKNIK TRANSPORTASI LAUT",
+        "S-2 TEKNIK LOGISTIK",
+        "S-2 TEKNIK INDUSTRI",
+        "S-2 TEKNIK PERKAPALAN"
+      ],
+      "kualifikasi_sumber": "S-2 Logistik dan rumpun",
+      "catatan_penempatan": "",
+      "id": 157
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Pembangunan Berkelanjutan • Program Studi Desain Komunikasi Visual",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5404 | Institut Teknologi Kalimantan",
+        "5405 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 DESAIN",
+        "S-2 PENCIPTAAN DAN PENGKAJIAN SENI",
+        "S-2 MULTIDISIPLIN DESAIN MEDIA DIGITAL"
+      ],
+      "kualifikasi_sumber": "S-2 Desain / Seni",
+      "catatan_penempatan": "Dua formasi kembar di SSCASN (kode 5404 & 5405, masing-masing 1 kursi)",
+      "id": 158
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Rekayasa Keselamatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5424 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Elektro",
+      "catatan_penempatan": "",
+      "id": 159
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Rekayasa Keselamatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5425 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK KOMPUTER"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Komputer",
+      "catatan_penempatan": "",
+      "id": 160
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Teknik Industri",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5419 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK SISTEM DAN INDUSTRI",
+        "S-2 TEKNIK INDUSTRI",
+        "S-2 TEKNIK DAN MANAJEMEN INDUSTRI"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Industri",
+      "catatan_penempatan": "",
+      "id": 161
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Teknik Industri",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5420 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK INDUSTRI",
+        "S-3 TEKNIK DAN MANAJEMEN INDUSTRI"
+      ],
+      "kualifikasi_sumber": "S-3 Teknik Industri",
+      "catatan_penempatan": "",
+      "id": 162
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Teknik Kimia",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "5423 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK KIMIA"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Kimia",
+      "catatan_penempatan": "",
+      "id": 163
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Teknik Logistik",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "5426 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK LOGISTIK",
+        "S-2 SISTEM DAN TEKNIK TRANSPORTASI",
+        "S-2 TEKNIK INDUSTRI",
+        "S-2 TEKNIK DAN MANAJEMEN INDUSTRI",
+        "S-2 TRANSPORTASI",
+        "S-2 TEKNIK TRANSPORTASI",
+        "S-2 MANAJEMEN LOGISTIK"
+      ],
+      "kualifikasi_sumber": "S-2 Logistik / Industri / Transportasi",
+      "catatan_penempatan": "",
+      "id": 164
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Teknik Material dan Metalurgi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5421 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ILMU DAN TEKNIK MATERIAL",
+        "S-2 TEKNIK METALURGI",
+        "S-2 TEKNIK KIMIA",
+        "S-2 TEKNIK MATERIAL",
+        "S-2 TEKNIK PERTAMBANGAN",
+        "S-2 TEKNIK MESIN",
+        "S-2 TEKNIK MATERIAL DAN METALURGI"
+      ],
+      "kualifikasi_sumber": "S-2 Material / Metalurgi dan rumpun",
+      "catatan_penempatan": "",
+      "id": 165
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Teknik Mesin",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5418 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Mesin",
+      "catatan_penempatan": "",
+      "id": 166
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Teknik Mesin",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5417 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK ENERGI"
+      ],
+      "kualifikasi_sumber": "S-3 Teknik Energi",
+      "catatan_penempatan": "",
+      "id": 167
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Rekayasa dan Teknologi Industri • Program Studi Teknologi Pangan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "5422 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ILMU PANGAN",
+        "S-2 TEKNOLOGI HASIL PERTANIAN",
+        "S-2 TEKNOLOGI PANGAN"
+      ],
+      "kualifikasi_sumber": "S-2 Ilmu / Teknologi Pangan",
+      "catatan_penempatan": "",
+      "id": 168
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Prodi Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "",
+      "kebutuhan": 4,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "5391 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA",
+        "S-2 SISTEM INFORMASI",
+        "S-2 TEKNIK KOMPUTER"
+      ],
+      "kualifikasi_sumber": "S-2 Informatika / SI / Ilmu Komputer",
+      "catatan_penempatan": "Gabungan formasi umum (3 kursi) dan penyandang disabilitas (1 kursi)",
+      "id": 169
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Prodi Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "5392 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ILMU MANAJEMEN",
+        "S-2 ADMINISTRASI BISNIS",
+        "S-2 TEKNIK INDUSTRI",
+        "S-2 SAINS MANAJEMEN",
+        "S-2 MANAJEMEN",
+        "S-2 MANAJEMEN BISNIS",
+        "S-2 MANAJEMEN INOVASI",
+        "S-2 KEPEMIMPINAN DAN INOVASI KEBIJAKAN"
+      ],
+      "kualifikasi_sumber": "S-2 Manajemen / Bisnis / Teknik Industri",
+      "catatan_penempatan": "",
+      "id": 170
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Prodi Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "5393 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ILMU MANAJEMEN",
+        "S-2 ADMINISTRASI BISNIS",
+        "S-2 SAINS MANAJEMEN",
+        "S-2 MANAJEMEN",
+        "S-2 MANAJEMEN BISNIS",
+        "S-2 MANAJEMEN INOVASI"
+      ],
+      "kualifikasi_sumber": "S-2 Manajemen / Manajemen Inovasi",
+      "catatan_penempatan": "",
+      "id": 171
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Prodi Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5394 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ILMU MANAJEMEN",
+        "S-2 ADMINISTRASI BISNIS",
+        "S-2 SAINS MANAJEMEN",
+        "S-2 MANAJEMEN",
+        "S-2 MANAJEMEN BISNIS"
+      ],
+      "kualifikasi_sumber": "S-2 Manajemen / Administrasi Bisnis",
+      "catatan_penempatan": "",
+      "id": 172
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5376 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 PENDIDIKAN PANCASILA DAN KEWARGANEGARAAN",
+        "S-2 ILMU POLITIK",
+        "S-2 ILMU SOSIAL",
+        "S-2 HUKUM"
+      ],
+      "kualifikasi_sumber": "S-2 PPKn / Ilmu Sosial / Politik / Hukum",
+      "catatan_penempatan": "",
+      "id": 173
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Fisika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5379 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 FISIKA",
+        "S-2 FISIKA MEDIS"
+      ],
+      "kualifikasi_sumber": "S-2 Fisika / Fisika Medis",
+      "catatan_penempatan": "",
+      "id": 174
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Ilmu Aktuaria",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5383 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ILMU AKTUARIA",
+        "S-2 SAINS AKTUARIA"
+      ],
+      "kualifikasi_sumber": "S-2 Ilmu / Sains Aktuaria",
+      "catatan_penempatan": "",
+      "id": 175
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Ilmu Aktuaria",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5384 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 STATISTIKA",
+        "S-2 STATISTIKA TERAPAN"
+      ],
+      "kualifikasi_sumber": "S-2 Statistika",
+      "catatan_penempatan": "",
+      "id": 176
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Ilmu Aktuaria",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5385 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ILMU INFORMATIKA",
+        "S-2 KECERDASAN BUATAN",
+        "S-2 ILMU KOMPUTER",
+        "S-2 SISTEM INFORMASI",
+        "S-2 KECERDASAN ARTIFISIAL",
+        "S-2 SAINS DATA"
+      ],
+      "kualifikasi_sumber": "S-2 Ilmu Komputer / Sains Data / AI",
+      "catatan_penempatan": "",
+      "id": 177
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Ilmu Aktuaria",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5386 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 EKONOMI"
+      ],
+      "kualifikasi_sumber": "S-2 Ekonomi",
+      "catatan_penempatan": "",
+      "id": 178
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Ilmu Aktuaria",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5382 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 MATEMATIKA",
+        "S-3 STATISTIKA DAN SAINS DATA",
+        "S-3 STATISTIKA"
+      ],
+      "kualifikasi_sumber": "S-3 Matematika / Statistika",
+      "catatan_penempatan": "",
+      "id": 179
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Informatika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5389 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 ILMU INFORMATIKA",
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA",
+        "S-2 TEKNIK KOMPUTER"
+      ],
+      "kualifikasi_sumber": "S-2 Informatika / Ilmu Komputer",
+      "catatan_penempatan": "",
+      "id": 180
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Informatika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5390 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 ILMU INFORMATIKA",
+        "S-2 FORENSIK DIGITAL DAN KEAMANAN SIBER",
+        "S-2 KEAMANAN SIBER",
+        "S-2 TEKNOLOGI INFORMASI",
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA",
+        "S-2 KECERDASAN BUATAN KEAMANAN SIBER"
+      ],
+      "kualifikasi_sumber": "S-2 Informatika / Keamanan Siber",
+      "catatan_penempatan": "",
+      "id": 181
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Magister Manajemen Teknologi",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "5395 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 MANAJEMEN",
+        "S-3 ADMINISTRASI BISNIS",
+        "S-3 ILMU AKUNTANSI",
+        "S-3 MANAJEMEN SISTEM INFORMASI",
+        "S-3 ILMU EKONOMI",
+        "S-3 ILMU MANAJEMEN",
+        "S-3 MANAJEMEN DAN BISNIS",
+        "S-3 SAINS MANAJEMEN",
+        "S-3 TEKNOLOGI INFORMASI",
+        "S-3 SISTEM INFORMASI",
+        "S-3 MANAJEMEN TEKNOLOGI"
+      ],
+      "kualifikasi_sumber": "S-3 Manajemen / Ekonomi / SI",
+      "catatan_penempatan": "",
+      "id": 182
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Magister Manajemen Teknologi",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5396 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 MANAJEMEN",
+        "S-3 ADMINISTRASI BISNIS",
+        "S-3 ILMU LINGKUNGAN",
+        "S-3 TEKNIK MESIN",
+        "S-3 ILMU MANAJEMEN",
+        "S-3 TEKNIK ELEKTRO",
+        "S-3 MANAJEMEN DAN BISNIS",
+        "S-3 SAINS MANAJEMEN",
+        "S-3 FISIKA",
+        "S-3 MANAJEMEN TEKNOLOGI",
+        "S-3 ENERGI"
+      ],
+      "kualifikasi_sumber": "S-3 Manajemen / Teknik / Energi",
+      "catatan_penempatan": "",
+      "id": 183
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Magister Manajemen Teknologi",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5397 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 MANAJEMEN",
+        "S-3 TEKNIK INDUSTRI",
+        "S-3 ADMINISTRASI BISNIS",
+        "S-3 TEKNIK SIPIL",
+        "S-3 ILMU MANAJEMEN",
+        "S-3 TEKNIK DAN MANAJEMEN INDUSTRI",
+        "S-3 PERENCANAAN WILAYAH DAN KOTA",
+        "S-3 MANAJEMEN DAN BISNIS",
+        "S-3 SAINS MANAJEMEN",
+        "S-3 MANAJEMEN TEKNOLOGI"
+      ],
+      "kualifikasi_sumber": "S-3 Manajemen / T. Industri / Sipil / PWK",
+      "catatan_penempatan": "",
+      "id": 184
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Matematika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5378 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 MATEMATIKA"
+      ],
+      "kualifikasi_sumber": "S-2 Matematika",
+      "catatan_penempatan": "",
+      "id": 185
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Sistem Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5377 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN TEKNOLOGI",
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 TEKNOLOGI INFORMASI",
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA",
+        "S-2 SISTEM INFORMASI",
+        "S-2 TEKNIK INFORMATIKA DAN KOMPUTER"
+      ],
+      "kualifikasi_sumber": "S-2 SI / Informatika / TI",
+      "catatan_penempatan": "",
+      "id": 186
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Statistika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5380 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 STATISTIKA",
+        "S-2 STATISTIKA TERAPAN",
+        "S-2 STATISTIKA DAN SAINS DATA"
+      ],
+      "kualifikasi_sumber": "S-2 Statistika / Sains Data",
+      "catatan_penempatan": "",
+      "id": 187
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Statistika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5381 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA",
+        "S-2 SISTEM INFORMASI",
+        "S-2 SAINS KOMPUTASI",
+        "S-2 SAINS DATA"
+      ],
+      "kualifikasi_sumber": "S-2 Informatika / Sains Data / Komputasi",
+      "catatan_penempatan": "",
+      "id": 188
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Teknik Biomedis",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5398 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 BIOMEDIK",
+        "S-2 TEKNIK BIOMEDIS"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Elektro / Biomedis",
+      "catatan_penempatan": "",
+      "id": 189
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Teknik Biomedis",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5399 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 INFORMATIKA",
+        "S-2 SISTEM INFORMASI"
+      ],
+      "kualifikasi_sumber": "S-2 Informatika / SI",
+      "catatan_penempatan": "",
+      "id": 190
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Teknik Biomedis",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5400 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Elektro",
+      "catatan_penempatan": "",
+      "id": 191
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Teknik Elektro",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "5387 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK TELEKOMUNIKASI",
+        "S-2 TEKNIK TENAGA LISTRIK",
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 TEKNIK SISTEM ENERGI",
+        "S-2 TEKNIK FISIKA",
+        "S-2 TEKNIK KOMPUTER"
+      ],
+      "kualifikasi_sumber": "S-2 Elektro / Energi / Telekomunikasi",
+      "catatan_penempatan": "",
+      "id": 192
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Teknik Elektro",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "5388 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-3 TEKNIK ELEKTRO DAN INFORMATIKA",
+        "S-3 TEKNIK ELEKTRO",
+        "S-3 OPTO ELEKTROTEKNIKA DAN APLIKASI LASER",
+        "S-3 FOTONIKA"
+      ],
+      "kualifikasi_sumber": "S-3 Teknik Elektro / Fotonika",
+      "catatan_penempatan": "",
+      "id": 193
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Institut Teknologi Kalimantan",
+      "kelompok_jabatan": "Fakultas Sains dan Teknologi Informasi • Program Studi Teknologi Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5401 | Institut Teknologi Kalimantan"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 FORENSIK DIGITAL DAN KEAMANAN SIBER",
+        "S-2 KEAMANAN SIBER",
+        "S-2 TEKNOLOGI INFORMASI",
+        "S-2 ILMU KOMPUTER",
+        "S-2 INFORMATIKA",
+        "S-2 SISTEM INFORMASI"
+      ],
+      "kualifikasi_sumber": "S-2 TI / Informatika / Keamanan Siber",
+      "catatan_penempatan": "",
+      "id": 194
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Teknologi Rekayasa Internet",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5579 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MANAJEMEN INDUSTRI",
+        "S-2 MANAJEMEN INDUSTRI",
+        "S-2 MANAJEMEN",
+        "S-2 MANAJEMEN BISNIS",
+        "S-2 MANAJEMEN INOVASI"
+      ],
+      "kualifikasi_sumber": "S-2 Manajemen; Manajemen Bisnis; Manajemen Industri; Manajemen Inovasi; Teknik Manajemen Industri",
+      "catatan_penempatan": "",
+      "id": 195
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknik Informatika dan Komputer • Program Studi D-IV Sains Data Terapan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5601 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 ADMINISTRASI BISNIS",
+        "S-2 MANAJEMEN BISNIS"
+      ],
+      "kualifikasi_sumber": "S-2 Administrasi Bisnis; Manajemen Bisnis",
+      "catatan_penempatan": "",
+      "id": 196
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknik Informatika dan Komputer • Program Studi D-IV Teknik Informatika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5598 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK INFORMATIKA",
+        "S-2 REKAYASA PERANGKAT LUNAK",
+        "S-2 TEKNIK INFORMATIKA DAN KOMPUTER"
+      ],
+      "kualifikasi_sumber": "S-2 Rekayasa Perangkat Lunak; Teknik Informatika; Teknik Informatika dan Komputer",
+      "catatan_penempatan": "",
+      "id": 197
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknik Mekanika Dan Energi • Program Studi Sistem Pembangkit Energi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5587 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Mesin",
+      "catatan_penempatan": "",
+      "id": 198
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknik Mekanika Dan Energi • Program Studi Teknik Mekatronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5580 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO",
+        "S-2 TERAPAN TEKNIK ELEKTRO"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Elektro; Terapan Teknik Elektro",
+      "catatan_penempatan": "",
+      "id": 199
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknik Mekanika Dan Energi • Program Studi Teknologi Rekayasa Perancangan Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5581 | Politeknik Elektronika Negeri Surabaya",
+        "5584 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S-2 Teknik Mesin",
+      "catatan_penempatan": "Kode 5581 dan 5584, masing-masing 1 kursi",
+      "id": 200
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknologi Multimedia Kreatif • Program Studi D-IV Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5595 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN BISNIS",
+        "S-2 BISNIS DIGITAL",
+        "S-2 MANAJEMEN BISNIS DIGITAL"
+      ],
+      "kualifikasi_sumber": "S-2 Bisnis Digital; Manajemen Bisnis; Manajemen Bisnis Digital",
+      "catatan_penempatan": "",
+      "id": 201
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknologi Multimedia Kreatif • Program Studi D-IV Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5597 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 AKUNTANSI",
+        "S-2 AKUNTANSI TERAPAN",
+        "S-2 EKONOMI AKUNTANSI"
+      ],
+      "kualifikasi_sumber": "S-2 Akuntansi; Akuntansi Terapan; Ekonomi Akuntansi",
+      "catatan_penempatan": "",
+      "id": 202
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknologi Multimedia Kreatif • Program Studi D-IV Teknologi Game",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5589 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNOLOGI MEDIA DIGITAL DAN GAME",
+        "S-2 TERAPAN ANIMASI"
+      ],
+      "kualifikasi_sumber": "S-2 Terapan Animasi; Teknologi Media Digital dan Game (basic D-IV Teknologi Game)",
+      "catatan_penempatan": "",
+      "id": 203
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknologi Multimedia Kreatif • Program Studi D-IV Teknologi Rekayasa Multimedia",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5591 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 TEKNOLOGI MEDIA DIGITAL DAN GAME",
+        "S-2 ANIMASI",
+        "S-2 TERAPAN ANIMASI"
+      ],
+      "kualifikasi_sumber": "S-2 Animasi; Teknologi Media Digital dan Game; Terapan Animasi",
+      "catatan_penempatan": "",
+      "id": 204
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknologi Multimedia Kreatif • Program Studi D-IV Teknologi Rekayasa Multimedia",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5592 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 ANIMASI",
+        "S-2 TERAPAN ANIMASI"
+      ],
+      "kualifikasi_sumber": "S-2 Animasi; Terapan Animasi",
+      "catatan_penempatan": "",
+      "id": 205
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknologi Multimedia Kreatif • Program Studi D-IV Teknologi Rekayasa Multimedia",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5593 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 ANIMASI",
+        "S-2 TERAPAN ANIMASI",
+        "S-2 MULTIDISIPLIN DESAIN MEDIA DIGITAL"
+      ],
+      "kualifikasi_sumber": "S-2 Animasi; Multidisiplin Desain Media Digital; Terapan Animasi",
+      "catatan_penempatan": "",
+      "id": 206
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Elektronika Negeri Surabaya",
+      "kelompok_jabatan": "Jurusan Teknologi Multimedia Kreatif • Program Studi D-IV Teknologi Rekayasa Multimedia",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5594 | Politeknik Elektronika Negeri Surabaya"
+      ],
+      "pendidikan": [
+        "S-2 MANAJEMEN",
+        "S-2 MANAJEMEN BISNIS",
+        "S-2 MANAJEMEN DAN KEWIRAUSAHAAN"
+      ],
+      "kualifikasi_sumber": "S-2 Manajemen; Manajemen Bisnis; Manajemen dan Kewirausahaan",
+      "catatan_penempatan": "",
+      "id": 207
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Bandung",
+      "kelompok_jabatan": "Jurusan Teknik Manufaktur • Program Studi Teknologi Pembuatan Perkakas Presisi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5613 | Politeknik Manufaktur Bandung"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S2 Teknik Mesin (basic S1 Teknik Mesin)",
+      "catatan_penempatan": "",
+      "id": 208
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Bandung",
+      "kelompok_jabatan": "Jurusan Teknik Manufaktur • Program Studi Teknologi Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5614 | Politeknik Manufaktur Bandung"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S2 Teknik Mesin (basic Teknik Mesin / D4 Teknologi Rekayasa Manufaktur / D4 Teknik Mesin)",
+      "catatan_penempatan": "",
+      "id": 209
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Bandung",
+      "kelompok_jabatan": "Jurusan Teknik Manufaktur • Program Studi Teknologi Rekayasa Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5615 | Politeknik Manufaktur Bandung"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S2 Teknik Mesin (basic S1 Teknik Mesin / D4 Teknologi Rekayasa Manufaktur)",
+      "catatan_penempatan": "",
+      "id": 210
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Bandung",
+      "kelompok_jabatan": "Jurusan Teknik Pengecoran Logam • Program Studi Teknologi Pengecoran Logam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5620 | Politeknik Manufaktur Bandung"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK METALURGI",
+        "S-2 TEKNIK MATERIAL",
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S2 Teknik Material, S2 Teknik Mesin, S2 Teknik Metalurgi",
+      "catatan_penempatan": "",
+      "id": 211
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Bandung",
+      "kelompok_jabatan": "Jurusan Teknik Perancangan Manufaktur • Program Studi Rekayasa Perancangan Mekanik",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5618 | Politeknik Manufaktur Bandung"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S2 Teknik Mesin (basic S1 Teknik Mesin / D4 Teknologi Rekayasa Manufaktur)",
+      "catatan_penempatan": "",
+      "id": 212
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Bandung",
+      "kelompok_jabatan": "Jurusan Teknik Otomasi Manufaktur dan Mekatronika • Program Studi Teknologi Rekayasa Otomasi Kampus 2 Majalengka",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5624 | Politeknik Manufaktur Bandung"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S2 Teknik Mesin (basic D4 Teknologi Rekayasa Otomasi / D4 Teknologi Rekayasa Manufaktur)",
+      "catatan_penempatan": "",
+      "id": 213
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Bandung",
+      "kelompok_jabatan": "Jurusan Teknik Otomasi Manufaktur dan Mekatronika • Program Studi Teknologi Rekayasa Mekatronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5622 | Politeknik Manufaktur Bandung"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK ELEKTRO"
+      ],
+      "kualifikasi_sumber": "S2 Teknik Elektro (basic D4 Teknik Mesin dan Manufaktur)",
+      "catatan_penempatan": "",
+      "id": 214
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Manufaktur Bandung",
+      "kelompok_jabatan": "Jurusan Teknik Otomasi Manufaktur dan Mekatronika • Program Studi Teknologi Rekayasa Sistem Aerial Nirawak",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "5628 | Politeknik Manufaktur Bandung"
+      ],
+      "pendidikan": [
+        "S-2 TEKNIK DIRGANTARA",
+        "S-2 TEKNIK FISIKA",
+        "S-2 TEKNIK MESIN"
+      ],
+      "kualifikasi_sumber": "S2 Teknik Dirgantara, S2 Teknik Fisika, S2 Teknik Mesin",
+      "catatan_penempatan": "",
+      "id": 215
+    }
+  ]
+}
