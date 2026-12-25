@@ -6,7 +6,7 @@
     "status_pelamar": "kosong / minim peminat menurut kampus",
     "tanggal_posting": "2026-12-25",
     "tanggal_ekstrak": "2026-12-25",
-    "sumber": "keterangan resmi 24 PTKIN (dihimpun dari unggahan/pernyataan masing-masing kampus)",
+    "sumber": "keterangan resmi 25 PTKIN (dihimpun dari unggahan/pernyataan masing-masing kampus)",
     "sumber_url": "",
     "sumber_unit": {
       "UIN K.H. Abdurrahman Wahid Pekalongan": {
@@ -32,6 +32,12 @@
         "sumber_url": "https://www.instagram.com/p/DhRueKnyN74/",
         "data_per": "2026-12-23",
         "isi": "6 formasi (7 kursi) masih sepi pesaing"
+      },
+      "UIN Sultanah Nahrasiyah Lhokseumawe": {
+        "sumber": "Instagram @uinsuna.official",
+        "sumber_url": "https://www.instagram.com/p/DhXYtaWn3IF/",
+        "data_per": "2026-12-23",
+        "isi": "13 formasi (24 kursi) baru dilamar 0–1 orang pada pukul 10.19 WIB; total 622 pelamar untuk 99 kursi"
       },
       "UIN Raden Intan Lampung": {
         "sumber": "Instagram @uinradenintan",
@@ -96,40 +102,38 @@
       "UIN Sjech M Djamil Djambek Bukittinggi": {
         "sumber": "Instagram @uinsmddbukittinggi",
         "sumber_url": "https://www.instagram.com/uinsmddbukittinggi/",
-        "data_per": "2026-12-19"
-      },
-      "UIN Imam Bonjol Padang": {
-        "sumber": "Situs resmi uinib.ac.id",
-        "sumber_url": "https://uinib.ac.id/",
-        "data_per": "2026-12-19"
+        "data_per": "2026-12-19",
+        "isi": "31 formasi (69 kursi) yang kualifikasinya belum terisi; dihimpun 19 Des dari unggahan kampus"
       },
       "UIN Sunan Kudus": {
         "sumber": "Instagram @iain_kudus",
         "sumber_url": "https://www.instagram.com/iain_kudus/",
         "data_per": "2026-12-19",
-        "isi": "18 formasi (31 kursi) 0 pelamar"
+        "isi": "18 formasi (31 kursi) 0 pelamar; dihimpun 19 Des dari unggahan kampus"
       },
       "UIN Mahmud Yunus Batusangkar": {
         "sumber": "Instagram @uinmybatusangkar",
         "sumber_url": "https://www.instagram.com/uinmybatusangkar/",
         "data_per": "2026-12-19",
-        "isi": "7 formasi (15 kursi) beserta jumlah pelamar, total 11 pelamar"
+        "isi": "7 formasi (15 kursi) beserta jumlah pelamar, total 11 pelamar; dihimpun 19 Des dari unggahan kampus"
       },
       "UIN Sultan Aji Muhammad Idris Samarinda": {
         "sumber": "Instagram @uinsisamarinda",
         "sumber_url": "https://www.instagram.com/uinsisamarinda/",
-        "data_per": "2026-12-19"
-      },
-      "IAIN Pontianak": {
-        "sumber": "Instagram @iainptk_official",
-        "sumber_url": "https://www.instagram.com/iainptk_official/",
-        "data_per": "2026-12-19"
+        "data_per": "2026-12-19",
+        "isi": "34 formasi (73 kursi) minim peminat; dihimpun 19 Des dari unggahan kampus"
       },
       "UIN Syekh Wasil Kediri": {
         "sumber": "Instagram @uinsw_kediri",
         "sumber_url": "https://www.instagram.com/p/DhH5je2kROD/",
         "data_per": "2026-12-19",
         "isi": "20 formasi Dosen Asisten Ahli (52 kursi) minim pendaftar; Manajemen Bisnis Syariah dan Pariwisata Syariah gabungan umum dan disabilitas"
+      },
+      "UIN Imam Bonjol Padang": {
+        "sumber": "Instagram @kepegawaian_uinib",
+        "sumber_url": "https://www.instagram.com/p/DhE5ACRSSze/",
+        "data_per": "2026-12-18",
+        "isi": "3 formasi (8 kursi) kosong"
       },
       "UIN Palangka Raya": {
         "sumber": "Instagram @uin_palangkarayaofficial",
@@ -149,6 +153,12 @@
         "via": "Harian Mercusuar",
         "data_per": "2026-12-17",
         "isi": "10 formasi (16 kursi) belum ada pelamar; total 394 pelamar untuk 109 kursi; \"S-2 Statistik\" ditulis di prodi PIAUD, di SSCASN adanya di Manajemen Pendidikan Islam"
+      },
+      "IAIN Pontianak": {
+        "sumber": "Instagram @iainptk_official",
+        "sumber_url": "https://www.instagram.com/p/DhAAVmWCisE/",
+        "data_per": "2026-12-16",
+        "isi": "25 formasi (27 kursi) minim peminat"
       }
     },
     "label_unit": "kampus",
@@ -961,6 +971,216 @@
         "S-2 Pendidikan Guru Madrasah Ibtidaiyah"
       ],
       "catatan_penempatan": "Masih sepi pesaing (diunggah 23 Des 2026). Formasi penyandang disabilitas"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Statistika",
+        "S-2 Statistika Terapan"
+      ],
+      "prodi": [
+        "Tadris Matematika"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-2 Hukum Internasional",
+        "S-2 Ilmu Hukum"
+      ],
+      "prodi": [
+        "Ahwal Al-Syakhsiyyah"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB). Formasi penyandang disabilitas"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-2 Psikologi Islam",
+        "S-2 Bimbingan dan Konseling Islam"
+      ],
+      "prodi": [
+        "Bimbingan dan Konseling Islam"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB). Formasi penyandang disabilitas"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pendidikan": [
+        "S-2 Sains Data"
+      ],
+      "prodi": [
+        "Tadris Matematika"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Teknik Komputer"
+      ],
+      "prodi": [
+        "Hukum Tata Negara"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Manajemen dan Bisnis",
+        "S-2 Manajemen dan Kewirausahaan"
+      ],
+      "prodi": [
+        "Ekonomi Syariah"
+      ],
+      "prodi_sscasn": [
+        "Ekonomi Syari`ah"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-3 Akuntansi"
+      ],
+      "prodi": [
+        "Akuntansi Syariah"
+      ],
+      "prodi_sscasn": [
+        "Akuntansi Syari`ah"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-3 Teknologi Informasi",
+        "S-3 Sistem Informatika"
+      ],
+      "prodi": [
+        "Komunikasi dan Penyiaran Islam"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-3 Evaluasi Pendidikan"
+      ],
+      "prodi": [
+        "Manajemen Pendidikan Islam"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-3 Statistika",
+        "S-3 Bisnis Digital"
+      ],
+      "prodi": [
+        "Manajemen Pendidikan Islam"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-3 Psikologi",
+        "S-3 Psikologi Terapan"
+      ],
+      "prodi": [
+        "Pendidikan Agama Islam"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-3 Pendidikan Anak Usia Dini",
+        "S-3 Pendidikan",
+        "S-3 Pendidikan Digital"
+      ],
+      "prodi": [
+        "Pendidikan Agama Islam"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-3 Pendidikan Bahasa Indonesia"
+      ],
+      "prodi": [
+        "Tadris Bahasa Indonesia"
+      ],
+      "catatan_penempatan": "Baru dilamar 0-1 orang (data 23 Des 2026 10.19 WIB)"
     },
     {
       "instansi": "Kementerian Agama",
@@ -2808,45 +3028,6 @@
     },
     {
       "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Imam Bonjol Padang",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "pendidikan": [
-        "S-2 Arkeologi"
-      ],
-      "prodi": [
-        "Sejarah Peradaban Islam"
-      ],
-      "catatan_penempatan": "Formasi kosong (slide 3)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Imam Bonjol Padang",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "pendidikan": [
-        "S-2 Aktuaria"
-      ],
-      "prodi": [
-        "Matematika"
-      ],
-      "catatan_penempatan": "Formasi kosong (slide 3)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Imam Bonjol Padang",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Lektor",
-      "pendidikan": [
-        "S-3 Hukum Keluarga Islam"
-      ],
-      "prodi": [
-        "Pendidikan Agama Islam"
-      ],
-      "catatan_penempatan": "Formasi kosong (slide 3)"
-    },
-    {
-      "instansi": "Kementerian Agama",
       "unit_organisasi": "UIN Sunan Kudus",
       "kelompok_jabatan": "Dosen",
       "jabatan": "Dosen Asisten Ahli",
@@ -3747,6 +3928,666 @@
     },
     {
       "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Komunikasi dan Penyiaran Islam"
+      ],
+      "prodi": [
+        "Jurnalistik Islam"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Ilmu Komunikasi",
+        "S-2 Jurnalistik"
+      ],
+      "prodi": [
+        "Jurnalistik Islam"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Film dan Televisi",
+        "S-2 Kajian Film, Televisi, dan Media"
+      ],
+      "prodi": [
+        "Komunikasi dan Penyiaran Islam"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Psikologi Klinis"
+      ],
+      "prodi": [
+        "Psikologi Islam"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Sastra Indonesia"
+      ],
+      "prodi": [
+        "Studi Agama"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Informatika",
+        "S-2 Sistem Informasi",
+        "S-2 Teknik Informatika"
+      ],
+      "prodi": [
+        "Tadris IPA"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Sains Data",
+        "S-2 Sains Data dan Kecerdasan Buatan",
+        "S-2 Statistika",
+        "S-2 Statistika dan Sains Data"
+      ],
+      "prodi": [
+        "Tadris IPA"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Pendidikan Islam Anak Usia Dini"
+      ],
+      "prodi": [
+        "Pendidikan Guru Madrasah Ibtidaiyah"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pendidikan": [
+        "S-2 Pendidikan Seni Tari dan Pertunjukan"
+      ],
+      "prodi": [
+        "Pendidikan Guru Madrasah Ibtidaiyah"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Sistem Informasi",
+        "S-2 Teknik Informatika"
+      ],
+      "prodi": [
+        "Manajemen Pendidikan Islam"
+      ],
+      "prodi_sscasn": [
+        "Manajemen Pendidikan Agama Islam"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Bimbingan dan Konseling"
+      ],
+      "prodi": [
+        "Pendidikan Agama Islam"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Sistem Informasi",
+        "S-2 Teknik Informatika"
+      ],
+      "prodi": [
+        "Tadris Matematika"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pendidikan": [
+        "S-2 Sains Data",
+        "S-2 Statistika"
+      ],
+      "prodi": [
+        "Tadris Matematika"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Hukum Tata Negara (Siyasah)"
+      ],
+      "prodi": [
+        "Hukum Tata Negara (Siyasah)"
+      ],
+      "prodi_sscasn": [
+        "Hukum Tatanegara (Siyasah Syar'iyyah)"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Teknologi Informasi"
+      ],
+      "prodi": [
+        "Hukum Tata Negara (Siyasah)"
+      ],
+      "prodi_sscasn": [
+        "Hukum Tatanegara (Siyasah Syar'iyyah)"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Hukum Islam"
+      ],
+      "prodi": [
+        "Hukum Tata Negara (Siyasah)"
+      ],
+      "prodi_sscasn": [
+        "Hukum Tatanegara (Siyasah Syar'iyyah)"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Ilmu Hukum"
+      ],
+      "prodi": [
+        "Hukum Keluarga Islam"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Bisnis",
+        "S-2 Bisnis Digital",
+        "S-2 Marketing"
+      ],
+      "prodi": [
+        "Manajemen Bisnis Syariah"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026). Gabungan formasi umum dan penyandang disabilitas"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Perbankan Syariah"
+      ],
+      "prodi": [
+        "Perbankan Syariah"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Syekh Wasil Kediri",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Pariwisata"
+      ],
+      "prodi": [
+        "Pariwisata Syariah"
+      ],
+      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026). Gabungan formasi umum dan penyandang disabilitas"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Imam Bonjol Padang",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "pendidikan": [
+        "S-2 Arkeologi"
+      ],
+      "prodi": [
+        "Sejarah Peradaban Islam"
+      ],
+      "catatan_penempatan": "Formasi kosong (slide 3)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Imam Bonjol Padang",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "pendidikan": [
+        "S-2 Aktuaria"
+      ],
+      "prodi": [
+        "Matematika"
+      ],
+      "catatan_penempatan": "Formasi kosong (slide 3)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Imam Bonjol Padang",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "pendidikan": [
+        "S-3 Hukum Keluarga Islam"
+      ],
+      "prodi": [
+        "Pendidikan Agama Islam"
+      ],
+      "catatan_penempatan": "Formasi kosong (slide 3)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Palangka Raya",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "pendidikan": [
+        "S-3 Antropologi Sosial",
+        "S-3 Hukum",
+        "S-3 Hukum Islam",
+        "S-3 Sosiologi Agama"
+      ],
+      "prodi": [
+        "Doktor Studi Islam"
+      ],
+      "catatan_penempatan": "Formasi minim peminat (slide 14)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Palangka Raya",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "pendidikan": [
+        "S-2 Astronomi"
+      ],
+      "prodi": [
+        "Hukum Keluarga Islam"
+      ],
+      "catatan_penempatan": "Formasi minim peminat (slide 14)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Palangka Raya",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "pendidikan": [
+        "S-3 Pendidikan Bahasa Indonesia"
+      ],
+      "prodi": [
+        "Pendidikan Guru Madrasah Ibtidaiyah"
+      ],
+      "catatan_penempatan": "Formasi minim peminat (slide 14)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Palangka Raya",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "pendidikan": [
+        "S-3 Ekonomi Syariah",
+        "S-3 Ilmu Manajemen"
+      ],
+      "prodi": [
+        "Magister Ekonomi Syariah"
+      ],
+      "catatan_penempatan": "Formasi minim peminat (slide 14)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Palangka Raya",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "pendidikan": [
+        "S-3 Administrasi Pendidikan",
+        "S-3 Manajemen Pendidikan"
+      ],
+      "prodi": [
+        "Manajemen Pendidikan Islam"
+      ],
+      "catatan_penempatan": "Formasi minim peminat (slide 14)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Palangka Raya",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "pendidikan": [
+        "S-3 Antropologi Sosial"
+      ],
+      "prodi": [
+        "Ilmu Al-Qur'an dan Tafsir"
+      ],
+      "catatan_penempatan": "Formasi minim peminat (slide 14)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "STAIN Majene",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Manajemen Keuangan Syariah"
+      ],
+      "prodi": [
+        "Akuntansi Syariah"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 18 Des 2026 16.22 WITA)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "STAIN Majene",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pendidikan": [
+        "S-2 Teknologi Informasi"
+      ],
+      "prodi": [
+        "Komunikasi Penyiaran Islam"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 18 Des 2026 16.22 WITA)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "STAIN Majene",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-3 Pendidikan Agama Islam"
+      ],
+      "prodi": [
+        "Pendidikan Agama Islam (Magister)"
+      ],
+      "prodi_sscasn": [
+        "Pendidikan Agama Islam Program Magister"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 18 Des 2026 16.22 WITA)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-2 Akuntansi Syariah"
+      ],
+      "prodi": [
+        "Ekonomi Syariah"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Ekonomi Terapan"
+      ],
+      "prodi": [
+        "Ekonomi Syariah"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Ekonomi"
+      ],
+      "prodi": [
+        "Ekonomi Syariah"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Bisnis Digital"
+      ],
+      "prodi": [
+        "Perbankan Syariah"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Pengembangan Kurikulum"
+      ],
+      "prodi": [
+        "Pendidikan Guru Madrasah Ibtidaiyah"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Musik",
+        "S-2 Seni",
+        "S-2 Tari"
+      ],
+      "prodi": [
+        "Pendidikan Guru Madrasah Ibtidaiyah"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pendidikan": [
+        "S-2 Pendidikan Khusus"
+      ],
+      "prodi": [
+        "Pendidikan Islam Anak Usia Dini"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-2 Statistik"
+      ],
+      "prodi": [
+        "Manajemen Pendidikan Islam"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026). Sumber menyebut prodi PIAUD; di SSCASN S-2 Statistik FTIK hanya ada di Manajemen Pendidikan Islam",
+      "prodi_sscasn": [
+        "Manajeman Pendidikan Islam"
+      ]
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-2 Sejarah Peradaban Islam"
+      ],
+      "prodi": [
+        "Pendidikan Agama Islam"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Datokarama Palu",
+      "kelompok_jabatan": "Dosen",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pendidikan": [
+        "S-2 Studi Al Qur'an dan Hadits"
+      ],
+      "prodi": [
+        "Ilmu Alqur`an dan Tafsir"
+      ],
+      "pelamar_submit": 0,
+      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
+    },
+    {
+      "instansi": "Kementerian Agama",
       "unit_organisasi": "IAIN Pontianak",
       "kelompok_jabatan": "Dosen",
       "jabatan": "Dosen Lektor",
@@ -4075,627 +4916,6 @@
         "Magister Pendidikan Agama Islam"
       ],
       "catatan_penempatan": "Formasi minim peminat (slide 11-13)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Komunikasi dan Penyiaran Islam"
-      ],
-      "prodi": [
-        "Jurnalistik Islam"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Ilmu Komunikasi",
-        "S-2 Jurnalistik"
-      ],
-      "prodi": [
-        "Jurnalistik Islam"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Film dan Televisi",
-        "S-2 Kajian Film, Televisi, dan Media"
-      ],
-      "prodi": [
-        "Komunikasi dan Penyiaran Islam"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Psikologi Klinis"
-      ],
-      "prodi": [
-        "Psikologi Islam"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Sastra Indonesia"
-      ],
-      "prodi": [
-        "Studi Agama"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Informatika",
-        "S-2 Sistem Informasi",
-        "S-2 Teknik Informatika"
-      ],
-      "prodi": [
-        "Tadris IPA"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Sains Data",
-        "S-2 Sains Data dan Kecerdasan Buatan",
-        "S-2 Statistika",
-        "S-2 Statistika dan Sains Data"
-      ],
-      "prodi": [
-        "Tadris IPA"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Pendidikan Islam Anak Usia Dini"
-      ],
-      "prodi": [
-        "Pendidikan Guru Madrasah Ibtidaiyah"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 4,
-      "pendidikan": [
-        "S-2 Pendidikan Seni Tari dan Pertunjukan"
-      ],
-      "prodi": [
-        "Pendidikan Guru Madrasah Ibtidaiyah"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Sistem Informasi",
-        "S-2 Teknik Informatika"
-      ],
-      "prodi": [
-        "Manajemen Pendidikan Islam"
-      ],
-      "prodi_sscasn": [
-        "Manajemen Pendidikan Agama Islam"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Bimbingan dan Konseling"
-      ],
-      "prodi": [
-        "Pendidikan Agama Islam"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Sistem Informasi",
-        "S-2 Teknik Informatika"
-      ],
-      "prodi": [
-        "Tadris Matematika"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 4,
-      "pendidikan": [
-        "S-2 Sains Data",
-        "S-2 Statistika"
-      ],
-      "prodi": [
-        "Tadris Matematika"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Hukum Tata Negara (Siyasah)"
-      ],
-      "prodi": [
-        "Hukum Tata Negara (Siyasah)"
-      ],
-      "prodi_sscasn": [
-        "Hukum Tatanegara (Siyasah Syar'iyyah)"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Teknologi Informasi"
-      ],
-      "prodi": [
-        "Hukum Tata Negara (Siyasah)"
-      ],
-      "prodi_sscasn": [
-        "Hukum Tatanegara (Siyasah Syar'iyyah)"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Hukum Islam"
-      ],
-      "prodi": [
-        "Hukum Tata Negara (Siyasah)"
-      ],
-      "prodi_sscasn": [
-        "Hukum Tatanegara (Siyasah Syar'iyyah)"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Ilmu Hukum"
-      ],
-      "prodi": [
-        "Hukum Keluarga Islam"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Bisnis",
-        "S-2 Bisnis Digital",
-        "S-2 Marketing"
-      ],
-      "prodi": [
-        "Manajemen Bisnis Syariah"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026). Gabungan formasi umum dan penyandang disabilitas"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Perbankan Syariah"
-      ],
-      "prodi": [
-        "Perbankan Syariah"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Syekh Wasil Kediri",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Pariwisata"
-      ],
-      "prodi": [
-        "Pariwisata Syariah"
-      ],
-      "catatan_penempatan": "Minim pendaftar (diunggah 19 Des 2026). Gabungan formasi umum dan penyandang disabilitas"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Palangka Raya",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Lektor",
-      "pendidikan": [
-        "S-3 Antropologi Sosial",
-        "S-3 Hukum",
-        "S-3 Hukum Islam",
-        "S-3 Sosiologi Agama"
-      ],
-      "prodi": [
-        "Doktor Studi Islam"
-      ],
-      "catatan_penempatan": "Formasi minim peminat (slide 14)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Palangka Raya",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "pendidikan": [
-        "S-2 Astronomi"
-      ],
-      "prodi": [
-        "Hukum Keluarga Islam"
-      ],
-      "catatan_penempatan": "Formasi minim peminat (slide 14)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Palangka Raya",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Lektor",
-      "pendidikan": [
-        "S-3 Pendidikan Bahasa Indonesia"
-      ],
-      "prodi": [
-        "Pendidikan Guru Madrasah Ibtidaiyah"
-      ],
-      "catatan_penempatan": "Formasi minim peminat (slide 14)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Palangka Raya",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Lektor",
-      "pendidikan": [
-        "S-3 Ekonomi Syariah",
-        "S-3 Ilmu Manajemen"
-      ],
-      "prodi": [
-        "Magister Ekonomi Syariah"
-      ],
-      "catatan_penempatan": "Formasi minim peminat (slide 14)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Palangka Raya",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Lektor",
-      "pendidikan": [
-        "S-3 Administrasi Pendidikan",
-        "S-3 Manajemen Pendidikan"
-      ],
-      "prodi": [
-        "Manajemen Pendidikan Islam"
-      ],
-      "catatan_penempatan": "Formasi minim peminat (slide 14)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Palangka Raya",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Lektor",
-      "pendidikan": [
-        "S-3 Antropologi Sosial"
-      ],
-      "prodi": [
-        "Ilmu Al-Qur'an dan Tafsir"
-      ],
-      "catatan_penempatan": "Formasi minim peminat (slide 14)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "STAIN Majene",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Manajemen Keuangan Syariah"
-      ],
-      "prodi": [
-        "Akuntansi Syariah"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 18 Des 2026 16.22 WITA)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "STAIN Majene",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 3,
-      "pendidikan": [
-        "S-2 Teknologi Informasi"
-      ],
-      "prodi": [
-        "Komunikasi Penyiaran Islam"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 18 Des 2026 16.22 WITA)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "STAIN Majene",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Lektor",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 1,
-      "pendidikan": [
-        "S-3 Pendidikan Agama Islam"
-      ],
-      "prodi": [
-        "Pendidikan Agama Islam (Magister)"
-      ],
-      "prodi_sscasn": [
-        "Pendidikan Agama Islam Program Magister"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 18 Des 2026 16.22 WITA)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 1,
-      "pendidikan": [
-        "S-2 Akuntansi Syariah"
-      ],
-      "prodi": [
-        "Ekonomi Syariah"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Ekonomi Terapan"
-      ],
-      "prodi": [
-        "Ekonomi Syariah"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Ekonomi"
-      ],
-      "prodi": [
-        "Ekonomi Syariah"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Bisnis Digital"
-      ],
-      "prodi": [
-        "Perbankan Syariah"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Pengembangan Kurikulum"
-      ],
-      "prodi": [
-        "Pendidikan Guru Madrasah Ibtidaiyah"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Musik",
-        "S-2 Seni",
-        "S-2 Tari"
-      ],
-      "prodi": [
-        "Pendidikan Guru Madrasah Ibtidaiyah"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 2,
-      "pendidikan": [
-        "S-2 Pendidikan Khusus"
-      ],
-      "prodi": [
-        "Pendidikan Islam Anak Usia Dini"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 1,
-      "pendidikan": [
-        "S-2 Statistik"
-      ],
-      "prodi": [
-        "Manajemen Pendidikan Islam"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026). Sumber menyebut prodi PIAUD; di SSCASN S-2 Statistik FTIK hanya ada di Manajemen Pendidikan Islam",
-      "prodi_sscasn": [
-        "Manajeman Pendidikan Islam"
-      ]
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 1,
-      "pendidikan": [
-        "S-2 Sejarah Peradaban Islam"
-      ],
-      "prodi": [
-        "Pendidikan Agama Islam"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
-    },
-    {
-      "instansi": "Kementerian Agama",
-      "unit_organisasi": "UIN Datokarama Palu",
-      "kelompok_jabatan": "Dosen",
-      "jabatan": "Dosen Asisten Ahli",
-      "jenis_formasi": "UMUM",
-      "kebutuhan": 1,
-      "pendidikan": [
-        "S-2 Studi Al Qur'an dan Hadits"
-      ],
-      "prodi": [
-        "Ilmu Alqur`an dan Tafsir"
-      ],
-      "pelamar_submit": 0,
-      "catatan_penempatan": "Belum ada pelamar (per 17 Des 2026)"
     }
   ]
 }
