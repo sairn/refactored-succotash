@@ -481,13 +481,17 @@ def main_per_jabatan(args, rekap, meta):
         kuota = sum(int(it.get("jml") or 0) for it in its)
         if its and kuota != r["kebutuhan"]:
             kuota_diffs.append((jab, r["kebutuhan"], kuota, len(its)))
-        formasi.append({
+        row_out = {
             "jabatan": jab,
             "kebutuhan": r["kebutuhan"],
             "pelamar_submit": r["pelamar_submit"],
             "jumlah_formasi": len(its),
             "kuota_sscasn": kuota,
-        })
+        }
+        for opt in ("data_per", "data_jam", "sumber_url"):
+            if r.get(opt):
+                row_out[opt] = str(r[opt]).strip()
+        formasi.append(row_out)
 
     unmatched_mirror = [(k, len(v), sum(int(x.get("jml") or 0) for x in v)) for k, v in by_jab.items() if k not in matched_keys]
     formasi.sort(key=lambda r: (r["pelamar_submit"] / r["kebutuhan"] if r["kebutuhan"] else 999999, r["pelamar_submit"], r["jabatan"].lower()))
@@ -523,6 +527,7 @@ def main_per_jabatan(args, rekap, meta):
         "sumber_url": meta.get("sumber_url") or "",
         "portal_resmi": meta.get("portal_resmi") or "",
         "status_pelamar": meta.get("status_pelamar") or "",
+        **({"catatan": meta["catatan"]} if meta.get("catatan") else {}),
         "ringkasan": ringkasan,
         "formasi": formasi,
     }

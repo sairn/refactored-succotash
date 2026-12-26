@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "instansi": "Kejaksaan Republik Indonesia",
+    "total_kebutuhan": 780,
+    "total_submit": 2667,
+    "tanggal_ekstrak": "2026-12-26",
+    "status_pelamar": "pelamar submit per jabatan (gabungan jenis formasi; baru 2 jabatan yang dirilis)",
+    "sumber": "Instagram @biropegkejaksaan (Biro Kepegawaian Kejaksaan RI)",
+    "sumber_url": "https://www.instagram.com/biropegkejaksaan/",
+    "portal_resmi": "https://rekrutmen.kejaksaan.go.id/",
+    "catatan": "Sumber baru merilis angka dua jabatan: Pranata Komputer Terampil (762 submit / 520 kursi per 23 Des 2026) dan Sandiman Ahli Pertama (1.905 submit / 260 kursi per 25 Des 2026 pukul 18.00 WIB, disampaikan lewat sandi Morse di video resmi @biropegkejaksaan). Jabatan Kejaksaan lain (24 formasi, 880 kursi) belum ada angkanya."
+  },
+  "daftar_jabatan": [
+    {
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": 520,
+      "pelamar_submit": 762,
+      "data_per": "2026-12-23",
+      "sumber_url": "https://www.instagram.com/p/DhR5pcOC6t0/"
+    },
+    {
+      "jabatan": "Sandiman Ahli Pertama",
+      "kebutuhan": 260,
+      "pelamar_submit": 1905,
+      "data_per": "2026-12-25",
+      "data_jam": "18.00 WIB",
+      "sumber_url": "https://www.instagram.com/p/DhX7V-1iTS_/"
+    }
+  ]
+}
