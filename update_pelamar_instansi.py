@@ -64,6 +64,8 @@ status per kolom: O/B/- (nol)/. (kolom tidak ada)]; PWA memakai status lokasi ya
 lok formasi (setelah satker), fallback ke status satker. Ringkasan formasi/kuota dihitung per formasi.
 metadata.basis menyatakan dasar status: "pelamar" (default; pelamar vs formasi) atau "ms"
 (pelamar Memenuhi Syarat vs formasi, dipakai Kemenhut sejak data 14 Des 2026); label di PWA mengikutinya.
+metadata.data_per_unit (opsional) = {unit_organisasi: "YYYY-MM-DD"} untuk unit yang tidak dimuat di berkas terbaru
+dan statusnya disalin dari rekap sebelumnya; PWA menulis tanggal itu di kartu formasi unit tersebut.
 
 Format per satker (mis. Kemendikdasmen): { metadata, daftar_satker:[{unit_organisasi, satker,
 kebutuhan_umum, pelamar_umum, submit_umum, kebutuhan_disabilitas, pelamar_disabilitas, submit_disabilitas}] }
@@ -689,6 +691,12 @@ def main_keterisian(args, rekap, meta):
     }
     lokasi = build_lokasi(rekap.get("daftar_lokasi") or [], satkers, kolom, sel, ins_items, ringkasan)
 
+    per_unit = meta.get("data_per_unit") or {}
+    for u, tgl in per_unit.items():
+        date.fromisoformat(tgl)
+        if u not in units:
+            sys.exit(f"data_per_unit: unit organisasi '{u}' tidak ada di rekap.")
+
     entry = {
         "key": args.key,
         "instansi": instansi,
@@ -703,6 +711,7 @@ def main_keterisian(args, rekap, meta):
         "keterangan_status": meta.get("keterangan_status") or {},
         # dasar hitungan status: "pelamar" (pelamar vs formasi) atau "ms" (pelamar Memenuhi Syarat vs formasi)
         "basis": meta.get("basis") or "pelamar",
+        **({"data_per_unit": per_unit} if per_unit else {}),
         "ringkasan": ringkasan,
         "unit": units,
         "satker": [[name, units.index(unit)] for name, unit in satkers],
