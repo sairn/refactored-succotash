@@ -52,6 +52,10 @@ Format per jabatan (mis. Kementan): { metadata, daftar_jabatan:[{jabatan, kebutu
 Setiap baris dicocokkan ke seluruh formasi SSCASN jabatan itu (lintas unit) lewat lnorm(jabatan),
 dan disimpan bersama jumlah_formasi & kuota_sscasn tanpa array item_ids. Boleh hanya sebagian jabatan bila
 instansi baru merilis angka jabatan tertentu (mis. Kejaksaan: Pranata Komputer Terampil).
+Opsional per baris: "anggota": [jabatan SSCASN] bila sumber hanya merilis angka satu kelompok (mis. Tenaga
+Kesehatan = 11 jabatan), dan "rasio" bila sumber hanya merilis rata-rata pelamar per kursi: pelamar_submit dihitung
+rasio x kebutuhan (web menulisnya dengan tanda +-), sedangkan totalnya memakai metadata.total_submit yang resmi.
+metadata.akhir = true: angka akhir setelah pendaftaran ditutup.
 
 Format keterisian (mis. Kemenhut): { metadata, daftar_keterisian:[{unit_organisasi, satker,
 jabatan, jenjang, status: optimal|belum_optimal|nol}] }. Formasi SSCASN dicocokkan lewat nama
@@ -304,7 +308,8 @@ def summarize(entry):
         "data_per": entry.get("data_per"),
         "jumlah_jabatan": len(rows),
         "total_kebutuhan": sum(int(r.get("kebutuhan") or 0) for r in rows),
-        "total_pelamar_submit": sum(int(r.get("pelamar_submit") or 0) for r in rows),
+        "total_pelamar_submit": entry["ringkasan"]["total_pelamar_submit"] if entry.get("dari_rasio")
+        else sum(int(r.get("pelamar_submit") or 0) for r in rows),
     }
 
 
@@ -444,21 +449,32 @@ def save_entry(args, entry):
 
 def main_per_jabatan(args, rekap, meta):
     """Rekap pelamar submit per jabatan (gabungan seluruh unit), cocokkan lewat lnorm(jabatan)."""
-    rows = rekap["daftar_jabatan"]
+    rows = [dict(r) for r in rekap["daftar_jabatan"]]
     errors, seen = [], set()
     for i, r in enumerate(rows, 1):
         jab = str(r.get("jabatan") or "").strip()
         if not jab:
             errors.append(f"baris {i}: 'jabatan' kosong")
-        else:
-            key = lnorm(jab)
-            if key in seen:
-                errors.append(f"baris {i}: duplikat jabatan '{jab}'")
+        for nama in [jab, *(r.get("anggota") or [])]:
+            key = lnorm(nama)
+            if key and key in seen:
+                errors.append(f"baris {i}: duplikat jabatan '{nama}'")
             seen.add(key)
+        if "rasio" in r:
+            if not isinstance(r["rasio"], (int, float)) or isinstance(r["rasio"], bool) or r["rasio"] <= 0:
+                errors.append(f"baris {i}: 'rasio' harus angka > 0 (sekarang {r['rasio']!r})")
+            elif isinstance(r.get("kebutuhan"), int):
+                r["pelamar_submit"] = round(r["rasio"] * r["kebutuhan"])
         for k in ("kebutuhan", "pelamar_submit"):
             v = r.get(k)
             if not isinstance(v, int) or isinstance(v, bool) or v < 0:
                 errors.append(f"baris {i}: '{k}' harus bilangan bulat >= 0 (sekarang {v!r})")
+    dari_rasio = any("rasio" in r for r in rows)
+    if dari_rasio and not errors:
+        # rasio sumber dibulatkan 1 desimal: total resmi harus masih di dalam rentang pembulatannya
+        lo, hi = (sum((r["rasio"] + d) * r["kebutuhan"] if "rasio" in r else r["pelamar_submit"] for r in rows) for d in (-0.05, 0.05))
+        if not isinstance(meta.get("total_submit"), int) or not lo <= meta["total_submit"] <= hi:
+            errors.append(f"metadata.total_submit {meta.get('total_submit')!r} tidak cocok dengan rasio x kebutuhan ({lo:.0f}-{hi:.0f})")
     if errors:
         sys.exit("Rekap per_jabatan tidak valid:\n  " + "\n  ".join(errors))
 
@@ -474,19 +490,23 @@ def main_per_jabatan(args, rekap, meta):
     formasi, unmatched, kuota_diffs, matched_keys = [], [], [], set()
     for r in rows:
         jab = str(r["jabatan"]).strip()
-        k = lnorm(jab)
-        its = by_jab.get(k) or []
-        if not its:
-            unmatched.append(jab)
-        else:
-            matched_keys.add(k)
+        its = []
+        for nama in r.get("anggota") or [jab]:
+            k = lnorm(nama)
+            its += by_jab.get(k) or []
+            if k in by_jab:
+                matched_keys.add(k)
+            else:
+                unmatched.append(nama)
         kuota = sum(int(it.get("jml") or 0) for it in its)
         if its and kuota != r["kebutuhan"]:
             kuota_diffs.append((jab, r["kebutuhan"], kuota, len(its)))
         row_out = {
             "jabatan": jab,
+            **({"anggota": r["anggota"]} if r.get("anggota") else {}),
             "kebutuhan": r["kebutuhan"],
             "pelamar_submit": r["pelamar_submit"],
+            **({"rasio": r["rasio"]} if "rasio" in r else {}),
             "jumlah_formasi": len(its),
             "kuota_sscasn": kuota,
         }
@@ -502,10 +522,11 @@ def main_per_jabatan(args, rekap, meta):
         "jumlah_jabatan": len(formasi),
         "total_formasi": sum(r["jumlah_formasi"] for r in formasi),
         "total_kebutuhan": sum(r["kebutuhan"] for r in formasi),
-        "total_pelamar_submit": sum(r["pelamar_submit"] for r in formasi),
+        "total_pelamar_submit": meta["total_submit"] if dari_rasio else sum(r["pelamar_submit"] for r in formasi),
         "belum_penuh": sum(1 for r in formasi if r["pelamar_submit"] < r["kebutuhan"]),
     }
-    print(f"{instansi}: {len(matched_keys)}/{len(formasi)} jabatan cocok, {ringkasan['total_formasi']} formasi, "
+    n_nama = sum(len(r.get("anggota") or [r["jabatan"]]) for r in rows)
+    print(f"{instansi}: {len(matched_keys)}/{n_nama} jabatan cocok, {ringkasan['total_formasi']} formasi, "
           f"{ringkasan['total_kebutuhan']:,} kebutuhan, {ringkasan['total_pelamar_submit']:,} submit")
     print(f"  belum penuh: {ringkasan['belum_penuh']}; unmatched rekap: {len(unmatched)}; "
           f"kuota beda: {len(kuota_diffs)}; unmatched mirror: {len(unmatched_mirror)}")
@@ -530,6 +551,8 @@ def main_per_jabatan(args, rekap, meta):
         "portal_resmi": meta.get("portal_resmi") or "",
         "status_pelamar": meta.get("status_pelamar") or "",
         **({"catatan": meta["catatan"]} if meta.get("catatan") else {}),
+        **({"akhir": True} if meta.get("akhir") else {}),
+        **({"dari_rasio": True} if dari_rasio else {}),
         "ringkasan": ringkasan,
         "formasi": formasi,
     }

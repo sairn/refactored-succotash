@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "instansi": "Kejaksaan Republik Indonesia",
+    "total_kebutuhan": 1660,
+    "total_submit": 15064,
+    "tanggal_ekstrak": "2026-12-28",
+    "akhir": true,
+    "status_pelamar": "angka akhir pendaftaran; rata-rata pelamar per kursi tiap kelompok jabatan",
+    "sumber": "Instagram @biropegkejaksaan (Biro Kepegawaian Kejaksaan RI)",
+    "sumber_url": "https://www.instagram.com/p/Dhe3f_yiDyf/",
+    "portal_resmi": "https://rekrutmen.kejaksaan.go.id/",
+    "catatan": "Video \"Data akhir pendaftaran, 27 Desember 2026\" (28 Des 2026) menyebut 15.064 pelamar untuk 1.660 formasi dan rata-rata pelamar untuk 1 formasi: Pranata Komputer Terampil 1,7; Sandiman Ahli Pertama 8,0; Tenaga Kesehatan 22,1; Calon Jaksa 9,9 (2023: 7,6; 2024: 6,1). Jumlah pelamar tiap kelompok dihitung dari rata-rata itu dikali jumlah kursi SSCASN, jadi jumlahnya sedikit berbeda dari total resmi. Angka sebelumnya: Pranata Komputer 762 (23 Des), Sandiman 1.905 (25 Des 18.00 WIB)."
+  },
+  "daftar_jabatan": [
+    {
+      "jabatan": "Jaksa Ahli Pertama",
+      "kebutuhan": 600,
+      "rasio": 9.9
+    },
+    {
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": 520,
+      "rasio": 1.7
+    },
+    {
+      "jabatan": "Sandiman Ahli Pertama",
+      "kebutuhan": 260,
+      "rasio": 8.0
+    },
+    {
+      "jabatan": "Tenaga Kesehatan",
+      "anggota": [
+        "Dokter Ahli Pertama",
+        "Perawat Terampil",
+        "Perawat Ahli Pertama",
+        "Apoteker Ahli Pertama",
+        "Asisten Apoteker Terampil",
+        "Dokter Gigi Ahli Pertama",
+        "Psikolog Klinis Ahli Pertama",
+        "Pranata Laboratorium Kesehatan Terampil",
+        "Terapis Gigi dan Mulut Terampil",
+        "Dokter Ahli Muda",
+        "Fisikawan Medis Ahli Pertama"
+      ],
+      "kebutuhan": 280,
+      "rasio": 22.1
+    }
+  ]
+}
