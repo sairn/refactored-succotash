@@ -1,0 +1,2412 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Agama",
+    "judul_sumber": "Jumlah pelamar akhir CPNS 2026 tiap formasi, dihimpun dari unggahan masing-masing kampus",
+    "status_pelamar": "angka akhir menurut kampus",
+    "akhir": true,
+    "label_angka": "pelamar",
+    "label_unit": "kampus",
+    "label_baris": "formasi",
+    "total_kebutuhan": 283,
+    "total_pelamar": 2332,
+    "tanggal_posting": "2026-12-31",
+    "tanggal_ekstrak": "2027-01-01",
+    "sumber": "akun resmi 3 kampus: UIN Antasari Banjarmasin, UIN Sultan Aji Muhammad Idris Samarinda, dan UIN Sultanah Nahrasiyah Lhokseumawe",
+    "sumber_url": "",
+    "portal_resmi": "",
+    "catatan": "Beberapa kampus Kemenag lain baru merilis totalnya: UIN Alauddin Makassar 1.732 pelamar untuk 135 kursi (30 Des), UIN Prof. K.H. Saifuddin Zuhri Purwokerto 1.405 pelamar untuk 102 kursi (28 Des), STAHN Jawa Dwipa Klaten 163 pelamar untuk 30 kursi (31 Des), dan STABN Raden Wijaya Wonogiri 129 pelamar untuk 21 kursi (31 Des).",
+    "sumber_unit": {
+      "UIN Antasari Banjarmasin": {
+        "sumber": "Instagram @kepegawaian.uinantasari",
+        "sumber_url": "https://www.instagram.com/p/DhmnASRGI0s/",
+        "data_per": "2026-12-31",
+        "isi": "seluruh formasi beserta jumlah pelamarnya: 763 pelamar untuk 91 kursi",
+        "portal_resmi": "https://www.uin-antasari.ac.id/"
+      },
+      "UIN Sultan Aji Muhammad Idris Samarinda": {
+        "sumber": "Instagram @uinsisamarinda",
+        "sumber_url": "https://www.instagram.com/p/DhhdpYckmf8/",
+        "data_per": "2026-12-29",
+        "isi": "seluruh formasi beserta jumlah pelamarnya: 866 pelamar untuk 93 kursi",
+        "portal_resmi": "https://www.uinsi.ac.id/"
+      },
+      "UIN Sultanah Nahrasiyah Lhokseumawe": {
+        "sumber": "Instagram @uinsuna.official",
+        "sumber_url": "https://www.instagram.com/p/Dhnhi9VmDCW/",
+        "data_per": "2026-12-28",
+        "isi": "seluruh formasi beserta jumlah pelamarnya: 703 pelamar untuk 99 kursi; 8 formasi (11 kursi) tanpa pelamar",
+        "portal_resmi": "https://www.uinsuna.ac.id/"
+      }
+    }
+  },
+  "daftar_formasi": [
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 143,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Bahasa Arab",
+        "S-2 Manajemen Pendidikan",
+        "S-2 Sastra Arab",
+        "S-2 Manajemen dan Kewirausahaan"
+      ],
+      "catatan_penempatan": "",
+      "id": 1
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Tadris Bahasa Inggris",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 28,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Tadris Bahasa Inggris Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Bahasa Inggris"
+      ],
+      "catatan_penempatan": "",
+      "id": 2
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Pendidikan Islam Anak Usia Dini",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 23,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Pendidikan Islam Anak Usia Dini Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Anak Usia Dini",
+        "S-2 Pendidikan Musik"
+      ],
+      "catatan_penempatan": "",
+      "id": 3
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Pendidikan Guru Madrasah Ibtidaiyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 22,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Pendidikan Guru Madrasah Ibtidaiyah Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Pancasila dan Kewarganegaraan",
+        "S-2 Pendidikan Jasmani",
+        "S-2 Pendidikan Olahraga"
+      ],
+      "catatan_penempatan": "",
+      "id": 4
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Pendidikan Guru Madrasah Ibtidaiyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 14,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Pendidikan Guru Madrasah Ibtidaiyah Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Bahasa Indonesia"
+      ],
+      "catatan_penempatan": "",
+      "id": 5
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Pendidikan Agama Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Pendidikan Agama Islam Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Penelitian dan Evaluasi Pendidikan"
+      ],
+      "catatan_penempatan": "",
+      "id": 6
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Ilmu Perpustakaan dan Informasi Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Ilmu Perpustakaan dan Informasi Islam Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Sains Informasi",
+        "S-2 Perpustakaan dan Sains Informasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 7
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Bimbingan dan Konseling Pendidikan Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Bimbingan dan Konseling Pendidikan Islam Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Bimbingan dan Konseling"
+      ],
+      "catatan_penempatan": "",
+      "id": 8
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Pendidikan Agama Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Pendidikan Agama Islam Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Statistika",
+        "S-2 Statistika Terapan"
+      ],
+      "catatan_penempatan": "",
+      "id": 9
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Pendidikan Agama Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Pendidikan Agama Islam Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Filsafat Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 10
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Pendidikan Guru Madrasah Ibtidaiyah",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Pendidikan Guru Madrasah Ibtidaiyah Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Dasar"
+      ],
+      "catatan_penempatan": "",
+      "id": 11
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Pendidikan Bahasa Arab",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Pendidikan Bahasa Arab Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Bahasa Arab",
+        "S-3 Sastra Arab"
+      ],
+      "catatan_penempatan": "",
+      "id": 12
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Keguruan • Jurusan Tadris Kimia",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Tarbiyah dan Keguruan | Jurusan Tadris Kimia Fakultas Tarbiyah dan Keguruan"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Kimia"
+      ],
+      "catatan_penempatan": "",
+      "id": 13
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Dakwah dan Ilmu Komunikasi • Jurusan Teknologi Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 5,
+      "pelamar_submit": 17,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Dakwah dan Ilmu Komunikasi | Jurusan Teknologi Informasi Fakultas Dakwah dan Ilmu Komunikasi"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Informatika",
+        "S-2 Teknik Elektro",
+        "S-2 Sistem Informasi",
+        "S-2 Teknik Informatika dan Komputer",
+        "S-2 Teknik Komputer",
+        "S-2 Teknik Elektronika",
+        "S-2 Sains Komputasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 14
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Dakwah dan Ilmu Komunikasi • Jurusan Manajemen Dakwah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Dakwah dan Ilmu Komunikasi | Jurusan Manajemen Dakwah Fakultas Dakwah dan Ilmu Komunikasi"
+      ],
+      "pendidikan": [
+        "S-2 Studi Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 15
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Dakwah dan Ilmu Komunikasi • Jurusan Teknologi Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Dakwah dan Ilmu Komunikasi | Jurusan Teknologi Informasi Fakultas Dakwah dan Ilmu Komunikasi"
+      ],
+      "pendidikan": [
+        "S-2 Statistika",
+        "S-2 Matematika"
+      ],
+      "catatan_penempatan": "",
+      "id": 16
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Dakwah dan Ilmu Komunikasi • Jurusan Bimbingan dan Penyuluhan Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Dakwah dan Ilmu Komunikasi | Jurusan Bimbingan dan Penyuluhan Islam Fakultas Dakwah dan Ilmu Komunikasi"
+      ],
+      "pendidikan": [
+        "S-2 Bimbingan dan Konseling Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 17
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Dakwah dan Ilmu Komunikasi • Program Studi S-1 Rekayasa Keselamatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 5,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Dakwah dan Ilmu Komunikasi | Program Studi S-1 Rekayasa Keselamatan"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Industri",
+        "S-2 Rekayasa Industri"
+      ],
+      "catatan_penempatan": "",
+      "id": 18
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi S-1 Manajemen Bisnis Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 131,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ekonomi dan Bisnis Islam | Program Studi S-1 Manajemen Bisnis Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Manajemen",
+        "S-2 Manajemen dan Bisnis",
+        "S-2 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 19
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Jurusan Ekonomi Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 23,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ekonomi dan Bisnis Islam | Jurusan Ekonomi Syariah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi Syariah",
+        "S-2 Ilmu Ekonomi"
+      ],
+      "catatan_penempatan": "",
+      "id": 20
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Jurusan Akuntansi Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 15,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ekonomi dan Bisnis Islam | Jurusan Akuntansi Syariah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Akuntansi",
+        "S-2 Ilmu Akuntansi"
+      ],
+      "catatan_penempatan": "",
+      "id": 21
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi S-1 Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 10,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ekonomi dan Bisnis Islam | Program Studi S-1 Bisnis Digital"
+      ],
+      "pendidikan": [
+        "S-2 Teknologi Informasi",
+        "S-2 Ilmu Komputer",
+        "S-2 Desain Grafis",
+        "S-2 Bisnis Digital"
+      ],
+      "catatan_penempatan": "",
+      "id": 22
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Pascasarjana • Program Studi S-2 Pendidikan Bahasa Inggris",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Pascasarjana | Program Studi S-2 Pendidikan Bahasa Inggris"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Bahasa Inggris",
+        "S-3 Bahasa Inggris"
+      ],
+      "catatan_penempatan": "",
+      "id": 23
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Pascasarjana • Program Studi S-3 Studi Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Pascasarjana | Program Studi S-3 Studi Islam"
+      ],
+      "pendidikan": [
+        "S-3 Studi Agama-Agama",
+        "S-3 Teologi",
+        "S-3 Inter-Religious Studies"
+      ],
+      "catatan_penempatan": "",
+      "id": 24
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Pascasarjana • Program Studi S-2 Pendidikan Agama Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Pascasarjana | Program Studi S2 Pendidikan Agama Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Psikologi Pendidikan"
+      ],
+      "catatan_penempatan": "",
+      "id": 25
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ushuluddin dan Humaniora • Jurusan Psikologi Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 7,
+      "pelamar_submit": 36,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ushuluddin dan Humaniora | Jurusan Psikologi Islam Fakultas Ushuluddin dan Humaniora"
+      ],
+      "pendidikan": [
+        "S-2 Psikologi",
+        "S-2 Psikologi Klinis"
+      ],
+      "catatan_penempatan": "",
+      "id": 26
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ushuluddin dan Humaniora • Jurusan Studi Agama-Agama",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 20,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ushuluddin dan Humaniora | Jurusan Studi Agama - Agama Fakultas Ushuluddin dan Humaniora"
+      ],
+      "pendidikan": [
+        "S-2 Studi Agama-Agama"
+      ],
+      "catatan_penempatan": "",
+      "id": 27
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ushuluddin dan Humaniora • Jurusan Akidah dan Filsafat Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 15,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ushuluddin dan Humaniora | Jurusan Akidah dan Filsafat Islam Fakultas Ushuluddin dan Humaniora"
+      ],
+      "pendidikan": [
+        "S-2 Pemikiran Islam",
+        "S-2 Filsafat Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 28
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ushuluddin dan Humaniora • Jurusan Ilmu Al-Qur'an dan Tafsir",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 9,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ushuluddin dan Humaniora | Jurusan Ilmu Al-Qur`An dan Tafsir Fakultas Ushuluddin dan Humaniora"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Al-Qur'an dan Tafsir"
+      ],
+      "catatan_penempatan": "",
+      "id": 29
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ushuluddin dan Humaniora • Jurusan Ilmu Hadits",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ushuluddin dan Humaniora | Jurusan Ilmu Hadits Fakultas Ushuluddin dan Humaniora"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Hadis"
+      ],
+      "catatan_penempatan": "",
+      "id": 30
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Ushuluddin dan Humaniora • Jurusan Ilmu Al-Qur'an dan Tafsir",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 2,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Ushuluddin dan Humaniora | Jurusan Ilmu Al-Qur`An dan Tafsir Fakultas Ushuluddin dan Humaniora"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Al-Qur'an dan Tafsir"
+      ],
+      "catatan_penempatan": "",
+      "id": 31
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Syariah • Jurusan Hukum Keluarga Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 135,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Syariah | Jurusan Hukum Keluarga Islam Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ahwal Al-Syakhsiyah",
+        "S-2 Hukum Keluarga Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 32
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Syariah • Jurusan Perbandingan Mazhab",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 24,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Syariah | Jurusan Perbandingan Mazhab Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ushul Fiqh",
+        "S-2 Fiqh",
+        "S-2 Ilmu Fiqh",
+        "S-2 Hukum Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 33
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Syariah • Jurusan Hukum Ekonomi Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 23,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Syariah | Jurusan Hukum Ekonomi Syariah Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Hukum"
+      ],
+      "catatan_penempatan": "",
+      "id": 34
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Syariah • Jurusan Hukum Tata Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Syariah | Jurusan Hukum Tata Negara Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Politik"
+      ],
+      "catatan_penempatan": "",
+      "id": 35
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Syariah • Jurusan Hukum Ekonomi Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Syariah | Jurusan Hukum Ekonomi Syariah Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Hukum Internasional"
+      ],
+      "catatan_penempatan": "",
+      "id": 36
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Antasari Banjarmasin",
+      "kelompok_jabatan": "Fakultas Syariah • Jurusan Hukum Tata Negara",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Antasari Banjarmasin | Fakultas Syariah | Jurusan Hukum Tata Negara Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-3 Hukum Pidana"
+      ],
+      "catatan_penempatan": "",
+      "id": 37
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Pendidikan Agama Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 108,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Pendidikan Agama Islam"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Agama Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 38
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Pascasarjana",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 15,
+      "pelamar_submit": 71,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Biologi",
+        "S-3 Ekonomi Syariah",
+        "S-3 Ilmu Al-Quran dan Tafsir",
+        "S-3 Manajemen Pendidikan Islam",
+        "S-3 Pendidikan Teknologi dan Kejuruan",
+        "S-3 Psikologi Pendidikan Islam",
+        "S-3 Bimbingan dan Konseling Islam",
+        "S-3 Ekonomi Islam",
+        "S-3 Manajemen Pendidikan",
+        "S-3 Ilmu Agama Islam",
+        "S-3 Studi Islam",
+        "S-3 Pemikiran Islam",
+        "S-3 Bimbingan dan Konseling",
+        "S-3 Hukum Islam",
+        "S-3 Pendidikan Agama Islam",
+        "S-3 Hadis",
+        "S-3 Evaluasi Pendidikan"
+      ],
+      "catatan_penempatan": "",
+      "id": 39
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi S-1 Manajemen Bisnis Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 48,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ekonomi dan Bisnis Islam | Program Studi S-1 Manajemen Bisnis Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 40
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 47,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Manajemen Pendidikan Islam"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pendidikan Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 41
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Manajemen Pendidikan Islam"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pendidikan Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 42
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Hukum Tata Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 45,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Hukum Tata Negara"
+      ],
+      "pendidikan": [
+        "S-2 Administrasi Publik",
+        "S-2 Hukum"
+      ],
+      "catatan_penempatan": "",
+      "id": 43
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Ahwal Syakhshiyyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 43,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Ahwal Syakhshiyyah"
+      ],
+      "pendidikan": [
+        "S-2 Hukum Keluarga Islam",
+        "S-2 Ahwal Al Syakhsiyyah"
+      ],
+      "catatan_penempatan": "",
+      "id": 44
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Tadris Bahasa Inggris",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 38,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Tadris Bahasa Inggris"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Bahasa Inggris",
+        "S-2 Sastra Inggris"
+      ],
+      "catatan_penempatan": "",
+      "id": 45
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi S-1 Manajemen Bisnis Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 33,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ekonomi dan Bisnis Islam | Program Studi S-1 Manajemen Bisnis Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi Syariah"
+      ],
+      "catatan_penempatan": "",
+      "id": 46
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Tadris Biologi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 33,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Tadris Biologi"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Biologi",
+        "S-2 Biologi"
+      ],
+      "catatan_penempatan": "",
+      "id": 47
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Pendidikan Bahasa Arab",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 31,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Pendidikan Bahasa Arab"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Bahasa Arab",
+        "S-2 Sastra Arab"
+      ],
+      "catatan_penempatan": "",
+      "id": 48
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Ilmu Al-Qur'an dan Tafsir",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 30,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Ilmu Al-qur'an dan Tafsir"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Al-Qur'an dan Tafsir"
+      ],
+      "catatan_penempatan": "",
+      "id": 49
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Manajemen Dakwah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 26,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Manajemen Dakwah"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Dakwah",
+        "S-2 Komunikasi dan Penyiaran Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 50
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Pendidikan Agama Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 25,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Pendidikan Agama Islam"
+      ],
+      "pendidikan": [
+        "S-2 Teknologi Pendidikan"
+      ],
+      "catatan_penempatan": "",
+      "id": 51
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Pendidikan Matematika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 22,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Pendidikan Matematika"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Matematika"
+      ],
+      "catatan_penempatan": "",
+      "id": 52
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Tadris Biologi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 22,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Tadris Biologi"
+      ],
+      "pendidikan": [
+        "S-2 Promosi Kesehatan",
+        "S-2 Kesehatan Masyarakat"
+      ],
+      "catatan_penempatan": "",
+      "id": 53
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Bimbingan Konseling Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 22,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Bimbingan Konseling Islam"
+      ],
+      "pendidikan": [
+        "S-2 Psikologi",
+        "S-2 Psikologi Pendidikan"
+      ],
+      "catatan_penempatan": "",
+      "id": 54
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi S-1 Perbankan Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 20,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ekonomi dan Bisnis Islam | Program Studi S-1 Perbankan Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi Syariah",
+        "S-2 Akuntansi"
+      ],
+      "catatan_penempatan": "",
+      "id": 55
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Pendidikan Guru Madrasah Ibtidaiyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 19,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Pendidikan Guru Madrasah Ibtidaiyah"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Guru Madrasah Ibtidaiyah"
+      ],
+      "catatan_penempatan": "",
+      "id": 56
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Pendidikan Agama Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 18,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Pendidikan Agama Islam"
+      ],
+      "pendidikan": [
+        "S-2 Studi Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 57
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Hukum Tata Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 15,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Hukum Tata Negara"
+      ],
+      "pendidikan": [
+        "S-2 Hukum Tata Negara (Siyasah)"
+      ],
+      "catatan_penempatan": "",
+      "id": 58
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Hukum Tata Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 13,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Hukum Tata Negara"
+      ],
+      "pendidikan": [
+        "S-2 Hubungan Internasional",
+        "S-2 Ilmu Pemerintahan",
+        "S-2 Ilmu Politik"
+      ],
+      "catatan_penempatan": "",
+      "id": 59
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Pendidikan Guru Raudhatul Athfal",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 13,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Pendidikan Guru Raudhatul Athfal"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Islam Anak Usia Dini"
+      ],
+      "catatan_penempatan": "",
+      "id": 60
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Jurusan Ekonomi Syariah • Program Studi Manajemen Bisnis Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 12,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ekonomi dan Bisnis Islam | Jurusan Ekonomi Syariah Fakultas Ekonomi dan Bisnis Islam | Program Studi Manajemen Bisnis Islam Jurusan Ekonomi Syariah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi Syariah",
+        "S-2 Ekonomi Terapan",
+        "S-2 Hukum Bisnis",
+        "S-2 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 61
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Jurusan Ekonomi Syariah • Program Studi Manajemen Bisnis Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ekonomi dan Bisnis Islam | Jurusan Ekonomi Syariah Fakultas Ekonomi dan Bisnis Islam | Program Studi Manajemen Bisnis Islam Jurusan Ekonomi Syariah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi Syariah",
+        "S-2 Ekonomi Terapan",
+        "S-2 Hukum Bisnis",
+        "S-2 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 62
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Muamalah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Muamalah"
+      ],
+      "pendidikan": [
+        "S-2 Ahwal Al-Syakhsiyah",
+        "S-2 Hukum Keluarga Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 63
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Ilmu Lingkungan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Ilmu Lingkungan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Lingkungan",
+        "S-2 Ilmu Lingkungan",
+        "S-2 Teknik Lingkungan"
+      ],
+      "catatan_penempatan": "",
+      "id": 64
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Hukum Tata Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 9,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Hukum Tata Negara"
+      ],
+      "pendidikan": [
+        "S-2 Kenotariatan"
+      ],
+      "catatan_penempatan": "",
+      "id": 65
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Tadris Biologi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 9,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Tadris Biologi"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Gizi"
+      ],
+      "catatan_penempatan": "",
+      "id": 66
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Bimbingan Konseling Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Bimbingan Konseling Islam"
+      ],
+      "pendidikan": [
+        "S-2 Bimbingan dan Konseling"
+      ],
+      "catatan_penempatan": "",
+      "id": 67
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Ahwal Syakhshiyyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Ahwal Syakhshiyyah"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Hukum",
+        "S-2 Ilmu Politik",
+        "S-2 Hukum"
+      ],
+      "catatan_penempatan": "",
+      "id": 68
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Pendidikan Guru Madrasah Ibtidaiyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Pendidikan Guru Madrasah Ibtidaiyah"
+      ],
+      "pendidikan": [
+        "S-2 Sejarah Peradaban Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 69
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Informatika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Informatika"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Informatika",
+        "S-2 Ilmu Komputer",
+        "S-2 Rekayasa Komputer"
+      ],
+      "catatan_penempatan": "",
+      "id": 70
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Komunikasi dan Penyiaran Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Komunikasi dan Penyiaran Islam"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Dakwah",
+        "S-2 Komunikasi Penyiaran Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 71
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Manajemen Pendidikan Islam"
+      ],
+      "pendidikan": [
+        "S-2 Filsafat Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 72
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Ilmu Hadis",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Ilmu Hadis"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Hadis"
+      ],
+      "catatan_penempatan": "",
+      "id": 73
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi S-1 Perbankan Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ekonomi dan Bisnis Islam | Program Studi S-1 Perbankan Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi dan Keuangan Syari'ah"
+      ],
+      "catatan_penempatan": "",
+      "id": 74
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Hukum Tata Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Hukum Tata Negara"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Hukum"
+      ],
+      "catatan_penempatan": "",
+      "id": 75
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi S-1 Ilmu Lingkungan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi S-1 Ilmu Lingkungan"
+      ],
+      "pendidikan": [
+        "S-2 Teknologi Industri Pertanian",
+        "S-2 Teknik Industri",
+        "S-2 Rekayasa Industri",
+        "S-2 Rekayasa Industri dan Manajemen",
+        "S-2 Rekayasa Industri Pertanian",
+        "S-2 Bioteknologi Industri"
+      ],
+      "catatan_penempatan": "",
+      "id": 76
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Komunikasi dan Penyiaran Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Komunikasi dan Penyiaran Islam"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Komunikasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 77
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi S-1 Hukum Tata Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Syariah | Program Studi S-1 Hukum Tata Negara"
+      ],
+      "pendidikan": [
+        "S-2 Studi Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 78
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Komunikasi dan Penyiaran Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Komunikasi dan Penyiaran Islam"
+      ],
+      "pendidikan": [
+        "S-2 Sains Informasi",
+        "S-2 Perpustakaan dan Sains Informasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 79
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi S-1 Ekonomi Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ekonomi dan Bisnis Islam | Program Studi S-1 Ekonomi Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi",
+        "S-2 Ilmu Ekonomi"
+      ],
+      "catatan_penempatan": "",
+      "id": 80
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi S-1 Manajemen Bisnis Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ekonomi dan Bisnis Islam | Program Studi S-1 Manajemen Bisnis Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Ekonomi"
+      ],
+      "catatan_penempatan": "",
+      "id": 81
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultan Aji Muhammad Idris Samarinda",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi S-1 Sistem Informasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultan Aji Muhammad Idris Samarinda | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi S-1 Sistem Informasi"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu Komputer",
+        "S-2 Sistem Informasi",
+        "S-2 Teknik Komputer",
+        "S-2 Rekayasa Komputer"
+      ],
+      "catatan_penempatan": "",
+      "id": 82
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 132,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Manajemen Pendidikan Islam Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pendidikan",
+        "S-2 Administrasi Pendidikan"
+      ],
+      "catatan_penempatan": "",
+      "id": 83
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Pendidikan Guru Madrasah Ibtidaiyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 65,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Pendidikan Guru Madrasah Ibtidaiyah Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Kepelatihan Olahraga",
+        "S-2 Ilmu Keolahragaan",
+        "S-2 Pendidikan Olahraga",
+        "S-2 Kesehatan Masyarakat"
+      ],
+      "catatan_penempatan": "",
+      "id": 84
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Tadris Bahasa Indonesia",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 60,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Tadris Bahasa Indonesia Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Sastra Indonesia",
+        "S-2 Pendidikan Bahasa Indonesia",
+        "S-2 Pendidikan Bahasa dan Sastra Indonesia"
+      ],
+      "catatan_penempatan": "",
+      "id": 85
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi Komunikasi dan Penyiaran Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 54,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi Komunikasi dan Penyiaran Islam Fakultas Ushuluddin, Adab, dan Dakwah"
+      ],
+      "pendidikan": [
+        "S-2 Komunikasi dan Penyiaran Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 86
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Pendidikan Guru Madrasah Ibtidaiyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 48,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Pendidikan Guru Madrasah Ibtidaiyah Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Khusus",
+        "S-2 Pendidikan Dasar"
+      ],
+      "catatan_penempatan": "",
+      "id": 87
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi Perbankan Syari'ah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 47,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ekonomi dan Bisnis Islam | Program Studi Perbankan Syari`ah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Bisnis",
+        "S-2 Ekonomi Syariah",
+        "S-2 Bisnis Digital"
+      ],
+      "catatan_penempatan": "",
+      "id": 88
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi Ahwal Al-Syakhsiyyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 45,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Syariah | Program Studi Ahwal Al-Syakhsiyyah Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Hukum Internasional",
+        "S-2 Ilmu Hukum"
+      ],
+      "catatan_penempatan": "",
+      "id": 89
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi Ekonomi Syari'ah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 43,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ekonomi dan Bisnis Islam | Program Studi Ekonomi Syari`ah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Administrasi Bisnis",
+        "S-2 Manajemen",
+        "S-2 Sistem Informasi",
+        "S-2 Bisnis Digital",
+        "S-2 Sains Data"
+      ],
+      "catatan_penempatan": "",
+      "id": 90
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Tadris Matematika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 37,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Tadris Matematika Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Kimia",
+        "S-2 Kimia Terapan"
+      ],
+      "catatan_penempatan": "",
+      "id": 91
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi Ilmu Al-Qur'an dan Tafsir",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 30,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi Ilmu Al-Qur`an dan Tafsir Fakultas Ushuluddin, Adab, dan Dakwah"
+      ],
+      "pendidikan": [
+        "S-2 Tafsir",
+        "S-2 Tafsir Al-Quran",
+        "S-2 Ilmu Al-Quran"
+      ],
+      "catatan_penempatan": "",
+      "id": 92
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Pendidikan Islam Anak Usia Dini",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 15,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Pendidikan Islam Anak Usia Dini Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Anak Usia Dini",
+        "S-2 Pendidikan Anak Usia Dini Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 93
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi Akuntansi Syari'ah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 13,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ekonomi dan Bisnis Islam | Program Studi Akuntansi Syari`ah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Akuntansi Syariah",
+        "S-2 Perbankan Syariah"
+      ],
+      "catatan_penempatan": "",
+      "id": 94
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 13,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Manajemen Pendidikan Islam Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Informatika",
+        "S-2 Pendidikan Teknologi Informasi",
+        "S-2 Ilmu Komputer"
+      ],
+      "catatan_penempatan": "",
+      "id": 95
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Pendidikan Islam Anak Usia Dini",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Pendidikan Islam Anak Usia Dini Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Psikologi Islam",
+        "S-2 Bimbingan dan Konseling Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 96
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Tadris Matematika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 10,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Tadris Matematika Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Informatika",
+        "S-2 Teknologi Informasi",
+        "S-2 Ilmu Komputer",
+        "S-2 Matematika",
+        "S-2 Sistem Informasi",
+        "S-2 Teknik Komputer"
+      ],
+      "catatan_penempatan": "",
+      "id": 97
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi Bimbingan dan Konseling Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 10,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi Bimbingan Dan Konseling Islam Fakultas Ushuluddin, Adab, dan Dakwah"
+      ],
+      "pendidikan": [
+        "S-2 Psikologi Islam",
+        "S-2 Bimbingan dan Konseling Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 98
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi Ilmu Falaq",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Syariah | Program Studi Ilmu Falaq Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Astronomi",
+        "S-2 Ilmu Falak"
+      ],
+      "catatan_penempatan": "",
+      "id": 99
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Pendidikan Guru Madrasah Ibtidaiyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Pendidikan Guru Madrasah Ibtidaiyah Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Anak Usia Dini",
+        "S-2 Psikologi",
+        "S-2 Psikologi Klinis"
+      ],
+      "catatan_penempatan": "",
+      "id": 100
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Pendidikan Islam Anak Usia Dini",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Pendidikan Islam Anak Usia Dini Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Anak Usia Dini",
+        "S-2 Pendidikan Dasar"
+      ],
+      "catatan_penempatan": "",
+      "id": 101
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi Komunikasi dan Penyiaran Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi Komunikasi dan Penyiaran Islam Fakultas Ushuluddin, Adab, dan Dakwah"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Informatika",
+        "S-2 Teknologi Informasi",
+        "S-2 Sistem Informasi",
+        "S-2 Teknik Komputer"
+      ],
+      "catatan_penempatan": "",
+      "id": 102
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi Bimbingan dan Konseling Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi Bimbingan Dan Konseling Islam Fakultas Ushuluddin, Adab, dan Dakwah"
+      ],
+      "pendidikan": [
+        "S-2 Psikologi Klinis"
+      ],
+      "catatan_penempatan": "",
+      "id": 103
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi Ekonomi Syari'ah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ekonomi dan Bisnis Islam | Program Studi Ekonomi Syari`ah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi dan Bisnis",
+        "S-2 Manajemen Finansial"
+      ],
+      "catatan_penempatan": "",
+      "id": 104
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi Ekonomi Syari'ah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ekonomi dan Bisnis Islam | Program Studi Ekonomi Syari`ah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen dan Bisnis",
+        "S-2 Manajemen dan Kewirausahaan"
+      ],
+      "catatan_penempatan": "",
+      "id": 105
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi Hukum Tata Negara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Syariah | Program Studi Hukum Tata Negara Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Komputer"
+      ],
+      "catatan_penempatan": "",
+      "id": 106
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Tadris Matematika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Tadris Matematika Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Sains Data"
+      ],
+      "catatan_penempatan": "",
+      "id": 107
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Syariah • Program Studi Ahwal Al-Syakhsiyyah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Syariah | Program Studi Ahwal Al-Syakhsiyyah Fakultas Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Hukum Internasional",
+        "S-2 Ilmu Hukum"
+      ],
+      "catatan_penempatan": "",
+      "id": 108
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Tadris Matematika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Tadris Matematika Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-2 Statistika",
+        "S-2 Statistika Terapan"
+      ],
+      "catatan_penempatan": "",
+      "id": 109
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ushuluddin, Adab, dan Dakwah • Program Studi Bimbingan dan Konseling Islam",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "PENYANDANG DISABILITAS",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ushuluddin, Adab, dan Dakwah | Program Studi Bimbingan Dan Konseling Islam Fakultas Ushuluddin, Adab, dan Dakwah"
+      ],
+      "pendidikan": [
+        "S-2 Psikologi Islam",
+        "S-2 Bimbingan dan Konseling Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 110
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Manajemen Pendidikan Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Manajemen Pendidikan",
+        "S-3 Administrasi Pendidikan"
+      ],
+      "catatan_penempatan": "",
+      "id": 111
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Pendidikan Agama Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Pendidikan Agama Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Ilmu Pengetahuan Alam",
+        "S-3 Pendidikan Dasar",
+        "S-3 Pendidikan Agama Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 112
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Hukum Keluarga Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Hukum Keluarga Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Anak Usia Dini"
+      ],
+      "catatan_penempatan": "",
+      "id": 113
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Manajemen Pendidikan Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Anak Usia Dini",
+        "S-3 Pendidikan Dasar"
+      ],
+      "catatan_penempatan": "",
+      "id": 114
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi Ekonomi Syari'ah",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ekonomi dan Bisnis Islam | Program Studi Ekonomi Syari`ah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-3 Perbankan Syariah",
+        "S-3 Ekonomi Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 115
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Tadris Bahasa Indonesia",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Tadris Bahasa Indonesia Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Bahasa Indonesia"
+      ],
+      "catatan_penempatan": "",
+      "id": 116
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Tarbiyah dan Ilmu Keguruan • Program Studi Tadris Matematika",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Tarbiyah dan Ilmu Keguruan | Program Studi Tadris Matematika Fakultas Tarbiyah dan Ilmu Keguruan"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Matematika",
+        "S-3 Matematika",
+        "S-3 Matematika Terapan"
+      ],
+      "catatan_penempatan": "",
+      "id": 117
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Manajemen Pendidikan Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Teknologi Pendidikan"
+      ],
+      "catatan_penempatan": "",
+      "id": 118
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Pendidikan Agama Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Pendidikan Agama Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Pendidikan Anak Usia Dini",
+        "S-3 Pendidikan",
+        "S-3 Pendidikan Digital"
+      ],
+      "catatan_penempatan": "",
+      "id": 119
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Manajemen Pendidikan Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Evaluasi Pendidikan"
+      ],
+      "catatan_penempatan": "Kampus menulis 5 kelompok formasi Lektor (6 kursi) tanpa pelamar, tetapi tidak menyebut namanya. Formasi ini salah satunya: di SSCASN hanya lima formasi Lektor ini yang tidak ada di daftar kampus.",
+      "id": 120
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Komunikasi dan Penyiaran Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Komunikasi dan Penyiaran Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Teknologi Informasi",
+        "S-3 Sistem Informatika"
+      ],
+      "catatan_penempatan": "Kampus menulis 5 kelompok formasi Lektor (6 kursi) tanpa pelamar, tetapi tidak menyebut namanya. Formasi ini salah satunya: di SSCASN hanya lima formasi Lektor ini yang tidak ada di daftar kampus.",
+      "id": 121
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Fakultas Ekonomi dan Bisnis Islam • Program Studi Akuntansi Syari'ah",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Fakultas Ekonomi dan Bisnis Islam | Program Studi Akuntansi Syari`ah Fakultas Ekonomi dan Bisnis Islam"
+      ],
+      "pendidikan": [
+        "S-3 Akuntansi"
+      ],
+      "catatan_penempatan": "Kampus menulis 5 kelompok formasi Lektor (6 kursi) tanpa pelamar, tetapi tidak menyebut namanya. Formasi ini salah satunya: di SSCASN hanya lima formasi Lektor ini yang tidak ada di daftar kampus.",
+      "id": 122
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Manajemen Pendidikan Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Manajemen Pendidikan Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Statistika",
+        "S-3 Bisnis Digital"
+      ],
+      "catatan_penempatan": "Kampus menulis 5 kelompok formasi Lektor (6 kursi) tanpa pelamar, tetapi tidak menyebut namanya. Formasi ini salah satunya: di SSCASN hanya lima formasi Lektor ini yang tidak ada di daftar kampus.",
+      "id": 123
+    },
+    {
+      "no_poster": "",
+      "instansi": "Kementerian Agama",
+      "unit_organisasi": "UIN Sultanah Nahrasiyah Lhokseumawe",
+      "kelompok_jabatan": "Pascasarjana • Program Studi Pendidikan Agama Islam",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "Kementerian Agama | UIN Sultanah Nahrasiyah Lhokseumawe | Pascasarjana | Program Studi Pendidikan Agama Islam Pascasarjana"
+      ],
+      "pendidikan": [
+        "S-3 Psikologi",
+        "S-3 Psikologi Terapan"
+      ],
+      "catatan_penempatan": "Kampus menulis 5 kelompok formasi Lektor (6 kursi) tanpa pelamar, tetapi tidak menyebut namanya. Formasi ini salah satunya: di SSCASN hanya lima formasi Lektor ini yang tidak ada di daftar kampus.",
+      "id": 124
+    }
+  ]
+}

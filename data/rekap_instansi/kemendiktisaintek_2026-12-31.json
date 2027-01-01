@@ -1,0 +1,1316 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "judul_sumber": "Jumlah pelamar akhir CPNS 2026 tiap formasi, dihimpun dari unggahan masing-masing kampus",
+    "status_pelamar": "angka akhir menurut kampus",
+    "akhir": true,
+    "label_angka": "pelamar",
+    "label_unit": "kampus",
+    "label_baris": "formasi",
+    "total_kebutuhan": 96,
+    "total_pelamar": 3111,
+    "tanggal_posting": "2026-12-31",
+    "tanggal_ekstrak": "2027-01-01",
+    "sumber": "akun resmi 3 kampus: Politeknik Negeri Pontianak, Politeknik Negeri Subang, dan Politeknik Negeri Semarang",
+    "sumber_url": "",
+    "portal_resmi": "",
+    "catatan": "Beberapa kampus lain baru merilis totalnya: Politeknik Negeri Padang 1.485 pelamar untuk 66 formasi (29 Des) dan Politeknik Pertanian Negeri Payakumbuh 649 pelamar untuk 25 formasi (1 Jan).",
+    "sumber_unit": {
+      "Politeknik Negeri Pontianak": {
+        "sumber": "Instagram @mediapolnep (Politeknik Negeri Pontianak)",
+        "sumber_url": "https://www.instagram.com/p/Dhmm-xpkwA1/",
+        "data_per": "2026-12-31",
+        "isi": "seluruh formasi beserta jumlah pelamarnya: 408 pelamar untuk 29 kursi",
+        "portal_resmi": "https://polnep.ac.id/"
+      },
+      "Politeknik Negeri Subang": {
+        "sumber": "Instagram @politekniknegerisubang (Politeknik Negeri Subang)",
+        "sumber_url": "https://www.instagram.com/p/DhnAaQKowWd/",
+        "data_per": "2026-12-31",
+        "isi": "seluruh formasi beserta jumlah pelamarnya: 735 pelamar untuk 17 kursi",
+        "portal_resmi": "https://polsub.ac.id/"
+      },
+      "Politeknik Negeri Semarang": {
+        "sumber": "Instagram @polinesofficial (Politeknik Negeri Semarang)",
+        "sumber_url": "https://www.instagram.com/p/DhkyIgYHTZn/",
+        "data_per": "2026-12-28",
+        "isi": "seluruh formasi beserta jumlah pelamarnya: 1.968 pelamar untuk 50 kursi",
+        "portal_resmi": "https://polines.ac.id/"
+      }
+    }
+  },
+  "daftar_formasi": [
+    {
+      "no_poster": "3831",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Pertanian • Program Studi D-IV Teknologi Produksi Tanaman Pangan",
+      "jabatan": "Dosen Lektor",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3831 | Politeknik Negeri Subang | Jurusan Pertanian | Program Studi D-IV Teknologi Produksi Tanaman Pangan"
+      ],
+      "pendidikan": [
+        "S-3 Ilmu Pertanian"
+      ],
+      "catatan_penempatan": "",
+      "id": 1
+    },
+    {
+      "no_poster": "3832",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Pertanian • Program Studi D-III Agroindustri",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "3832 | Politeknik Negeri Subang | Jurusan Pertanian | Program Studi D-III Agroindustri"
+      ],
+      "pendidikan": [
+        "S-2 Teknologi Pangan dan Hasil Pertanian",
+        "S-2 Teknologi Industri Pertanian"
+      ],
+      "catatan_penempatan": "",
+      "id": 2
+    },
+    {
+      "no_poster": "3833",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Teknologi Informasi dan Komputer • Program Studi D-IV Bisnis Digital",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "3833 | Politeknik Negeri Subang | Jurusan Teknologi Informasi dan Komputer | Program Studi D-IV Bisnis Digital"
+      ],
+      "pendidikan": [
+        "S-2 Akuntansi Perpajakan",
+        "S-2 Akuntansi"
+      ],
+      "catatan_penempatan": "",
+      "id": 3
+    },
+    {
+      "no_poster": "3834",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknologi Rekayasa Perancangan Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "3834 | Politeknik Negeri Subang | Jurusan Teknik Mesin | Program Studi D-IV Teknologi Rekayasa Perancangan Manufaktur"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Elektro",
+        "S-2 Teknik Industri",
+        "S-2 Teknik Instrumentasi dan Kontrol"
+      ],
+      "catatan_penempatan": "",
+      "id": 4
+    },
+    {
+      "no_poster": "3835",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknologi Rekayasa Manufaktur",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3835 | Politeknik Negeri Subang | Jurusan Teknik Mesin | Program Studi D-IV Teknologi Rekayasa Manufaktur"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Metalurgi",
+        "S-2 Teknik Mesin"
+      ],
+      "catatan_penempatan": "",
+      "id": 5
+    },
+    {
+      "no_poster": "3836",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Bagian Akademik dan Umum • Subbagian Umum",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 21,
+      "lokasi_penempatan": [
+        "3836 | Politeknik Negeri Subang | Bagian Akademik dan Umum | Sub bagian Umum"
+      ],
+      "pendidikan": [
+        "D-III Manajemen",
+        "D-III Sistem Informasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 6
+    },
+    {
+      "no_poster": "3837",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Bagian Akademik dan Umum • Subbagian Umum",
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 33,
+      "lokasi_penempatan": [
+        "3837 | Politeknik Negeri Subang | Bagian Akademik dan Umum | Sub bagian Umum"
+      ],
+      "pendidikan": [
+        "D-III Sistem Informasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 7
+    },
+    {
+      "no_poster": "3838",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Unit Penunjang Akademik Perpustakaan",
+      "jabatan": "Asisten Perpustakaan Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "3838 | Politeknik Negeri Subang | Unit Penunjang Akademik Perpustakaan"
+      ],
+      "pendidikan": [
+        "D-III Ilmu Perpustakaan"
+      ],
+      "catatan_penempatan": "",
+      "id": 8
+    },
+    {
+      "no_poster": "3839",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Unit Penunjang Akademik Perpustakaan",
+      "jabatan": "Pustakawan Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 45,
+      "lokasi_penempatan": [
+        "3839 | Politeknik Negeri Subang | Unit Penunjang Akademik Perpustakaan"
+      ],
+      "pendidikan": [
+        "S-1 Ilmu Perpustakaan"
+      ],
+      "catatan_penempatan": "",
+      "id": 9
+    },
+    {
+      "no_poster": "3840",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Pertanian • Program Studi D-III Agroindustri",
+      "jabatan": "Pranata Laboratorium Pendidikan Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 72,
+      "lokasi_penempatan": [
+        "3840 | Politeknik Negeri Subang | Jurusan Pertanian | Program Studi D-III Agroindustri"
+      ],
+      "pendidikan": [
+        "S-1 Teknologi Pangan"
+      ],
+      "catatan_penempatan": "",
+      "id": 10
+    },
+    {
+      "no_poster": "3841",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Jurusan Kesehatan • Program Studi D-III Kesehatan",
+      "jabatan": "Pranata Laboratorium Pendidikan Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 311,
+      "lokasi_penempatan": [
+        "3841 | Politeknik Negeri Subang | Jurusan Kesehatan | Program Studi D-III Kesehatan"
+      ],
+      "pendidikan": [
+        "S-1 Keperawatan"
+      ],
+      "catatan_penempatan": "",
+      "id": 11
+    },
+    {
+      "no_poster": "3842",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Bagian Akademik dan Umum • Subbagian Umum",
+      "jabatan": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 131,
+      "lokasi_penempatan": [
+        "3842 | Politeknik Negeri Subang | Bagian Akademik dan Umum | Sub bagian Umum"
+      ],
+      "pendidikan": [
+        "D-IV Akuntansi",
+        "S-1 Akuntansi"
+      ],
+      "catatan_penempatan": "",
+      "id": 12
+    },
+    {
+      "no_poster": "3843",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Bagian Akademik dan Umum • Subbagian Umum",
+      "jabatan": "Penata Laksana Barang Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 15,
+      "lokasi_penempatan": [
+        "3843 | Politeknik Negeri Subang | Bagian Akademik dan Umum | Sub bagian Umum"
+      ],
+      "pendidikan": [
+        "D-III Akuntansi",
+        "D-III Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 13
+    },
+    {
+      "no_poster": "3844",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Subang",
+      "kelompok_jabatan": "Bagian Akademik dan Umum • Subbagian Umum",
+      "jabatan": "Perencana Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 84,
+      "lokasi_penempatan": [
+        "3844 | Politeknik Negeri Subang | Bagian Akademik dan Umum | Sub bagian Umum"
+      ],
+      "pendidikan": [
+        "D-IV Manajemen",
+        "D-IV Akuntansi",
+        "S-1 Akuntansi",
+        "S-1 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 14
+    },
+    {
+      "no_poster": "3680",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi Perencanaan Perumahan dan Pemukiman",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 10,
+      "lokasi_penempatan": [
+        "3680 | Politeknik Negeri Pontianak | Jurusan Teknik Sipil | Program Studi Perencanaan Perumahan dan Pemukiman"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Sipil"
+      ],
+      "catatan_penempatan": "",
+      "id": 15
+    },
+    {
+      "no_poster": "3681",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi Teknologi Rekayasa Konstruksi Jalan dan Jembatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3681 | Politeknik Negeri Pontianak | Jurusan Teknik Sipil | Program Studi Teknologi Rekayasa Konstruksi Jalan dan Jembatan"
+      ],
+      "pendidikan": [
+        "S-2 Studi Islam"
+      ],
+      "catatan_penempatan": "",
+      "id": 16
+    },
+    {
+      "no_poster": "3682",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi Perencanaan Perumahan dan Pemukiman",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "3682 | Politeknik Negeri Pontianak | Jurusan Teknik Sipil | Program Studi Perencanaan Perumahan dan Pemukiman"
+      ],
+      "pendidikan": [
+        "S-2 Perencanaan Wilayah dan Kota"
+      ],
+      "catatan_penempatan": "",
+      "id": 17
+    },
+    {
+      "no_poster": "3683",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi D-III Teknik Sipil",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3683 | Politeknik Negeri Pontianak | Jurusan Teknik Sipil | Program Studi D-III Teknik Sipil"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Sipil"
+      ],
+      "catatan_penempatan": "",
+      "id": 18
+    },
+    {
+      "no_poster": "3684",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-III Teknik Mesin",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3684 | Politeknik Negeri Pontianak | Jurusan Teknik Mesin | Program Studi D-III Teknik Mesin"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu dan Teknik Material",
+        "S-2 Teknik Metalurgi dan Material",
+        "S-2 Ilmu Material",
+        "S-2 Teknik Mesin",
+        "S-2 Teknik Material dan Metalurgi",
+        "S-2 Rekayasa Mesin",
+        "S-2 Rekayasa Teknologi Manufaktur"
+      ],
+      "catatan_penempatan": "",
+      "id": 19
+    },
+    {
+      "no_poster": "3685",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-III Teknik Mesin (PSDKU Sanggau)",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3685 | Politeknik Negeri Pontianak | Jurusan Teknik Mesin | Program Studi D-III Teknik Mesin (PSDKU Sanggau)"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu dan Teknik Material",
+        "S-2 Teknik Metalurgi dan Material",
+        "S-2 Ilmu Material",
+        "S-2 Teknik Mesin",
+        "S-2 Teknik Material dan Metalurgi",
+        "S-2 Pendidikan Vokasional Rekayasa Mesin",
+        "S-2 Rekayasa Mesin",
+        "S-2 Rekayasa Teknologi Manufaktur"
+      ],
+      "catatan_penempatan": "",
+      "id": 20
+    },
+    {
+      "no_poster": "3686",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Terapan Teknik Mesin",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 4,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3686 | Politeknik Negeri Pontianak | Jurusan Teknik Mesin | Program Studi D-IV Terapan Teknik Mesin"
+      ],
+      "pendidikan": [
+        "S-2 Ilmu dan Teknik Material",
+        "S-2 Energi",
+        "S-2 Teknik Sistem Energi",
+        "S-2 Teknik Energi Terbarukan",
+        "S-2 Teknik Mesin",
+        "S-2 Rekayasa Energi Terbarukan",
+        "S-2 Rekayasa Mesin",
+        "S-2 Rekayasa Teknologi Manufaktur"
+      ],
+      "catatan_penempatan": "",
+      "id": 21
+    },
+    {
+      "no_poster": "3687",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi Teknologi Informasi (Kampus Kab. Sukamara)",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "3687 | Politeknik Negeri Pontianak | Jurusan Teknik Elektro | Program Studi Teknologi Informasi (Kampus Kab. Sukamara)"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Informatika",
+        "S-2 Teknologi Informasi",
+        "S-2 Kecerdasan Buatan",
+        "S-2 Ilmu Komputer",
+        "S-2 Informatika",
+        "S-2 Sistem Informasi",
+        "S-2 Teknik Informatika dan Komputer",
+        "S-2 Sains Data"
+      ],
+      "catatan_penempatan": "",
+      "id": 22
+    },
+    {
+      "no_poster": "3688",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi Teknologi Informasi (Kampus Kab. Sukamara)",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3688 | Politeknik Negeri Pontianak | Jurusan Teknik Elektro | Program Studi Teknologi Informasi (Kampus Kab. Sukamara)"
+      ],
+      "pendidikan": [
+        "S-2 Pendidikan Bahasa Indonesia"
+      ],
+      "catatan_penempatan": "",
+      "id": 23
+    },
+    {
+      "no_poster": "3689",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi Teknik Listrik",
+      "jabatan": "Dosen Asisten Ahli",
+      "kebutuhan": 4,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3689 | Politeknik Negeri Pontianak | Jurusan Teknik Elektro | Program Studi Teknik listrik"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Tenaga Listrik",
+        "S-2 Teknik Elektro",
+        "S-2 Teknik Energi Terbarukan",
+        "S-2 Teknik Industri"
+      ],
+      "catatan_penempatan": "",
+      "id": 24
+    },
+    {
+      "no_poster": "3690",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi Teknologi Rekayasa Sistem Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 0,
+      "lokasi_penempatan": [
+        "3690 | Politeknik Negeri Pontianak | Jurusan Teknik Elektro | Program Studi Teknologi Rekayasa Sistem Elektronika"
+      ],
+      "pendidikan": [
+        "S-2 Elektronika dan Instrumentasi",
+        "S-2 Rekayasa Fisika"
+      ],
+      "catatan_penempatan": "",
+      "id": 25
+    },
+    {
+      "no_poster": "3691",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Administrasi Bisnis Otomotif",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "3691 | Politeknik Negeri Pontianak | Jurusan Administrasi Bisnis | Program Studi Administrasi Bisnis Otomotif"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Sumber Daya Manusia"
+      ],
+      "catatan_penempatan": "",
+      "id": 26
+    },
+    {
+      "no_poster": "3692",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Administrasi Bisnis",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3692 | Politeknik Negeri Pontianak | Jurusan Administrasi Bisnis | Program Studi Administrasi Bisnis"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Sumber Daya Manusia"
+      ],
+      "catatan_penempatan": "",
+      "id": 27
+    },
+    {
+      "no_poster": "3693",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi Pengelolaan Usaha Rekreasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "3693 | Politeknik Negeri Pontianak | Jurusan Administrasi Bisnis | Program Studi Pengelolaan Usaha Rekreasi"
+      ],
+      "pendidikan": [
+        "S-2 Pariwisata"
+      ],
+      "catatan_penempatan": "",
+      "id": 28
+    },
+    {
+      "no_poster": "3694",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi S-1 Terapan Akuntansi Perpajakan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 28,
+      "lokasi_penempatan": [
+        "3694 | Politeknik Negeri Pontianak | Jurusan Akuntansi | Program Studi S-1 Terapan Akuntansi Perpajakan"
+      ],
+      "pendidikan": [
+        "S-2 Akuntansi"
+      ],
+      "catatan_penempatan": "",
+      "id": 29
+    },
+    {
+      "no_poster": "3695",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-III Akuntansi PSDKU Sanggau",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "3695 | Politeknik Negeri Pontianak | Jurusan Akuntansi | Program Studi D-III Akuntansi PSDKU Sanggau"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 30
+    },
+    {
+      "no_poster": "3696",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi S-1 Terapan Akuntansi PDD Sukamara",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3696 | Politeknik Negeri Pontianak | Jurusan Akuntansi | Program Studi S-1 Terapan Akuntansi PDD Sukamara"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 31
+    },
+    {
+      "no_poster": "3697",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Jurusan Teknik Arsitektur • Program Studi S-1 Terapan Arsitektur Bangunan Gedung",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "3697 | Politeknik Negeri Pontianak | Jurusan Teknik Arsitektur | Program Studi S-1 Terapan Arsitektur Bangunan Gedung"
+      ],
+      "pendidikan": [
+        "S-2 Arsitektur"
+      ],
+      "catatan_penempatan": "",
+      "id": 32
+    },
+    {
+      "no_poster": "3698",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Unit Penunjang Akademik Perpustakaan",
+      "jabatan": "Asisten Perpustakaan Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "3698 | Politeknik Negeri Pontianak | Unit Penunjang Akademik Perpustakaan"
+      ],
+      "pendidikan": [
+        "D-III Perpustakaan"
+      ],
+      "catatan_penempatan": "",
+      "id": 33
+    },
+    {
+      "no_poster": "3699",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Pontianak",
+      "kelompok_jabatan": "Bagian Keuangan dan Umum",
+      "jabatan": "Analis Kerja Sama Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 301,
+      "lokasi_penempatan": [
+        "3699 | Politeknik Negeri Pontianak | Bagian Keuangan dan Umum"
+      ],
+      "pendidikan": [
+        "D-IV Administrasi Negara",
+        "D-IV Akuntansi",
+        "D-IV Perencanaan Perumahan dan Permukiman",
+        "S-1 Sistem Informasi",
+        "S-1 Teknik Informatika",
+        "S-1 Akuntansi",
+        "S-1 Manajemen",
+        "S-1 Manajemen Bisnis Syariah",
+        "S-1 Ilmu Sosial",
+        "S-1 Arsitektur",
+        "S-1 Teknik Lingkungan",
+        "S-1 Hukum"
+      ],
+      "catatan_penempatan": "",
+      "id": 34
+    },
+    {
+      "no_poster": "3745",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Teknologi Rekayasa Instalasi Listrik",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 9,
+      "lokasi_penempatan": [
+        "3745 | Politeknik Negeri Semarang | Jurusan Teknik Elektro | Program Studi D-IV Teknologi Rekayasa Instalasi Listrik"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Tenaga Listrik",
+        "S-2 Teknik Elektro",
+        "S-2 Rekayasa Tenaga Listrik"
+      ],
+      "catatan_penempatan": "",
+      "id": 35
+    },
+    {
+      "no_poster": "3746",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Teknik Telekomunikasi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 13,
+      "lokasi_penempatan": [
+        "3746 | Politeknik Negeri Semarang | Jurusan Teknik Elektro | Program Studi D-IV Teknik Telekomunikasi"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Telekomunikasi",
+        "S-2 Teknik Elektro"
+      ],
+      "catatan_penempatan": "",
+      "id": 36
+    },
+    {
+      "no_poster": "3747",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-IV Teknologi Rekayasa Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "3747 | Politeknik Negeri Semarang | Jurusan Teknik Elektro | Program Studi D-IV Teknologi Rekayasa Elektronika"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Informatika",
+        "S-2 Teknik Elektro"
+      ],
+      "catatan_penempatan": "",
+      "id": 37
+    },
+    {
+      "no_poster": "3748",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro • Program Studi D-III Teknik Elektronika",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 20,
+      "lokasi_penempatan": [
+        "3748 | Politeknik Negeri Semarang | Jurusan Teknik Elektro | Program Studi D-III Teknik Elektronika"
+      ],
+      "pendidikan": [
+        "S-2 Bahasa Indonesia",
+        "S-2 Pendidikan Bahasa Indonesia"
+      ],
+      "catatan_penempatan": "",
+      "id": 38
+    },
+    {
+      "no_poster": "3749",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi D-III Konstruksi Gedung",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 11,
+      "lokasi_penempatan": [
+        "3749 | Politeknik Negeri Semarang | Jurusan Teknik Sipil | Program Studi D-III Konstruksi Gedung"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Sipil"
+      ],
+      "catatan_penempatan": "",
+      "id": 39
+    },
+    {
+      "no_poster": "3750",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi D-III Teknik Perawatan dan Perbaikan Gedung",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3750 | Politeknik Negeri Semarang | Jurusan Teknik Sipil | Program Studi D-III Teknik Perawatan dan Perbaikan Gedung"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Sipil"
+      ],
+      "catatan_penempatan": "",
+      "id": 40
+    },
+    {
+      "no_poster": "3751",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi D-III Perancangan Jalan dan Jembatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3751 | Politeknik Negeri Semarang | Jurusan Teknik Sipil | Program Studi D-III Perancangan Jalan dan Jembatan"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Sipil"
+      ],
+      "catatan_penempatan": "",
+      "id": 41
+    },
+    {
+      "no_poster": "3752",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil • Program Studi D-III Konstruksi Sipil",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 7,
+      "lokasi_penempatan": [
+        "3752 | Politeknik Negeri Semarang | Jurusan Teknik Sipil | Program Studi D-III Konstruksi Sipil"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Sipil"
+      ],
+      "catatan_penempatan": "",
+      "id": 42
+    },
+    {
+      "no_poster": "3753",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknik Mesin Produksi dan Perawatan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3753 | Politeknik Negeri Semarang | Jurusan Teknik Mesin | Program Studi D-IV Teknik Mesin Produksi dan Perawatan"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Mesin"
+      ],
+      "catatan_penempatan": "",
+      "id": 43
+    },
+    {
+      "no_poster": "3754",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknologi Rekayasa Pembangkit Energi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 5,
+      "lokasi_penempatan": [
+        "3754 | Politeknik Negeri Semarang | Jurusan Teknik Mesin | Program Studi D-IV Teknologi Rekayasa Pembangkit Energi"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Mesin"
+      ],
+      "catatan_penempatan": "",
+      "id": 44
+    },
+    {
+      "no_poster": "3755",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin • Program Studi D-IV Teknologi Rekayasa Pembangkit Energi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 8,
+      "lokasi_penempatan": [
+        "3755 | Politeknik Negeri Semarang | Jurusan Teknik Mesin | Program Studi D-IV Teknologi Rekayasa Pembangkit Energi"
+      ],
+      "pendidikan": [
+        "S-2 Teknik Tenaga Listrik",
+        "S-2 Teknik Elektro"
+      ],
+      "catatan_penempatan": "",
+      "id": 45
+    },
+    {
+      "no_poster": "3756",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Akuntansi Manajerial",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 10,
+      "lokasi_penempatan": [
+        "3756 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-IV Akuntansi Manajerial"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Keuangan",
+        "S-2 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 46
+    },
+    {
+      "no_poster": "3757",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Analis Keuangan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 27,
+      "lokasi_penempatan": [
+        "3757 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-IV Analis Keuangan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Keuangan",
+        "S-2 Manajemen"
+      ],
+      "catatan_penempatan": "",
+      "id": 47
+    },
+    {
+      "no_poster": "3758",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-III Keuangan dan Perbankan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 6,
+      "lokasi_penempatan": [
+        "3758 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-III Keuangan dan Perbankan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Keuangan"
+      ],
+      "catatan_penempatan": "",
+      "id": 48
+    },
+    {
+      "no_poster": "3759",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-III Keuangan dan Perbankan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3759 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-III Keuangan dan Perbankan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran"
+      ],
+      "catatan_penempatan": "",
+      "id": 49
+    },
+    {
+      "no_poster": "3760",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Analis Keuangan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "3760 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-IV Analis Keuangan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Strategik",
+        "S-2 Manajemen Pemasaran"
+      ],
+      "catatan_penempatan": "",
+      "id": 50
+    },
+    {
+      "no_poster": "3761",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Perbankan Syariah",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 20,
+      "lokasi_penempatan": [
+        "3761 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-IV Perbankan Syariah"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran",
+        "S-2 Manajemen",
+        "S-2 Manajemen Bisnis"
+      ],
+      "catatan_penempatan": "",
+      "id": 51
+    },
+    {
+      "no_poster": "3762",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Komputerisasi Akuntansi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 10,
+      "lokasi_penempatan": [
+        "3762 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-IV Komputerisasi Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 Akuntansi Keuangan",
+        "S-2 Akuntansi"
+      ],
+      "catatan_penempatan": "",
+      "id": 52
+    },
+    {
+      "no_poster": "3763",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Komputerisasi Akuntansi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3763 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-IV Komputerisasi Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 Sistem Informasi Akuntansi",
+        "S-2 Teknologi Informasi",
+        "S-2 Sistem Informasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 53
+    },
+    {
+      "no_poster": "3764",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-IV Analis Keuangan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "3764 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-IV Analis Keuangan"
+      ],
+      "pendidikan": [
+        "S-2 Ekonomi"
+      ],
+      "catatan_penempatan": "",
+      "id": 54
+    },
+    {
+      "no_poster": "3765",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Akuntansi • Program Studi D-III Akuntansi",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 21,
+      "lokasi_penempatan": [
+        "3765 | Politeknik Negeri Semarang | Jurusan Akuntansi | Program Studi D-III Akuntansi"
+      ],
+      "pendidikan": [
+        "S-2 Akuntansi Keuangan",
+        "S-2 Akuntansi"
+      ],
+      "catatan_penempatan": "",
+      "id": 55
+    },
+    {
+      "no_poster": "3766",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi D-IV Manajemen Bisnis Internasional",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 1,
+      "lokasi_penempatan": [
+        "3766 | Politeknik Negeri Semarang | Jurusan Administrasi Bisnis | Program Studi D-IV Manajemen Bisnis Internasional"
+      ],
+      "pendidikan": [
+        "S-2 Informatika",
+        "S-2 Data Science",
+        "S-2 Sains Data dan Kecerdasan Buatan",
+        "S-2 Sains Data"
+      ],
+      "catatan_penempatan": "",
+      "id": 56
+    },
+    {
+      "no_poster": "3767",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi D-IV Manajemen Bisnis Internasional",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 3,
+      "lokasi_penempatan": [
+        "3767 | Politeknik Negeri Semarang | Jurusan Administrasi Bisnis | Program Studi D-IV Manajemen Bisnis Internasional"
+      ],
+      "pendidikan": [
+        "S-2 Logistik",
+        "S-2 Logistik Agromaritim",
+        "S-2 Manajemen Logistik"
+      ],
+      "catatan_penempatan": "",
+      "id": 57
+    },
+    {
+      "no_poster": "3768",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi D-IV Administrasi Bisnis Terapan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 4,
+      "lokasi_penempatan": [
+        "3768 | Politeknik Negeri Semarang | Jurusan Administrasi Bisnis | Program Studi D-IV Administrasi Bisnis Terapan"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Sistem Informasi",
+        "S-2 Teknologi Informasi",
+        "S-2 Sistem Informasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 58
+    },
+    {
+      "no_poster": "3769",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi D-IV Administrasi Bisnis Terapan",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 2,
+      "lokasi_penempatan": [
+        "3769 | Politeknik Negeri Semarang | Jurusan Administrasi Bisnis | Program Studi D-IV Administrasi Bisnis Terapan"
+      ],
+      "pendidikan": [
+        "S-2 Bisnis Digital"
+      ],
+      "catatan_penempatan": "",
+      "id": 59
+    },
+    {
+      "no_poster": "3770",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi D-III Manajemen Pemasaran",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 12,
+      "lokasi_penempatan": [
+        "3770 | Politeknik Negeri Semarang | Jurusan Administrasi Bisnis | Program Studi D-III Manajemen Pemasaran"
+      ],
+      "pendidikan": [
+        "S-2 Manajemen Pemasaran",
+        "S-2 Manajemen Pemasaran Digital",
+        "S-2 Terapan Pemasaran",
+        "S-2 Pemasaran, Inovasi dan Teknologi"
+      ],
+      "catatan_penempatan": "",
+      "id": 60
+    },
+    {
+      "no_poster": "3771",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Administrasi Bisnis • Program Studi D-III Administrasi Bisnis",
+      "jabatan": "Dosen Asisten Ahli",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 12,
+      "lokasi_penempatan": [
+        "3771 | Politeknik Negeri Semarang | Jurusan Administrasi Bisnis | Program Studi D-III Administrasi Bisnis"
+      ],
+      "pendidikan": [
+        "S-2 Administrasi Bisnis",
+        "S-2 Ilmu Administrasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 61
+    },
+    {
+      "no_poster": "3772",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Sipil",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 2,
+      "pelamar_submit": 227,
+      "lokasi_penempatan": [
+        "3772 | Politeknik Negeri Semarang | Jurusan Teknik Sipil"
+      ],
+      "pendidikan": [
+        "D-III Teknik Sipil",
+        "D-III Konstruksi Sipil",
+        "D-III Konstruksi Gedung"
+      ],
+      "catatan_penempatan": "",
+      "id": 62
+    },
+    {
+      "no_poster": "3773",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Mesin",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 3,
+      "pelamar_submit": 448,
+      "lokasi_penempatan": [
+        "3773 | Politeknik Negeri Semarang | Jurusan Teknik Mesin"
+      ],
+      "pendidikan": [
+        "D-III Teknik Mesin",
+        "D-III Teknik Elektro",
+        "D-III Teknik Konversi Energi"
+      ],
+      "catatan_penempatan": "",
+      "id": 63
+    },
+    {
+      "no_poster": "3774",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Jurusan Teknik Elektro",
+      "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+      "kebutuhan": 4,
+      "pelamar_submit": 876,
+      "lokasi_penempatan": [
+        "3774 | Politeknik Negeri Semarang | Jurusan Teknik Elektro"
+      ],
+      "pendidikan": [
+        "D-III Teknik Listrik",
+        "D-III Teknik Elektro",
+        "D-III Teknik Elektronika",
+        "D-III Teknik Telekomunikasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 64
+    },
+    {
+      "no_poster": "3775",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+      "jabatan": "Pranata Komputer Ahli Pertama",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 136,
+      "lokasi_penempatan": [
+        "3775 | Politeknik Negeri Semarang | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi"
+      ],
+      "pendidikan": [
+        "D-IV Teknik Telekomunikasi"
+      ],
+      "catatan_penempatan": "",
+      "id": 65
+    },
+    {
+      "no_poster": "3776",
+      "instansi": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "unit_organisasi": "Politeknik Negeri Semarang",
+      "kelompok_jabatan": "Unit Penunjang Akademik Teknologi Informasi dan Komunikasi",
+      "jabatan": "Pranata Komputer Terampil",
+      "jenis_formasi": "UMUM",
+      "kebutuhan": 1,
+      "pelamar_submit": 56,
+      "lokasi_penempatan": [
+        "3776 | Politeknik Negeri Semarang | Unit Penunjang Akademik Teknologi Informasi dan Komunikasi"
+      ],
+      "pendidikan": [
+        "D-III Teknik Informatika"
+      ],
+      "catatan_penempatan": "",
+      "id": 66
+    }
+  ]
+}

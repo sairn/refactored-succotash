@@ -55,7 +55,8 @@ instansi baru merilis angka jabatan tertentu (mis. Kejaksaan: Pranata Komputer T
 Opsional per baris: "anggota": [jabatan SSCASN] bila sumber hanya merilis angka satu kelompok (mis. Tenaga
 Kesehatan = 11 jabatan), dan "rasio" bila sumber hanya merilis rata-rata pelamar per kursi: pelamar_submit dihitung
 rasio x kebutuhan (web menulisnya dengan tanda +-), sedangkan totalnya memakai metadata.total_submit yang resmi.
-metadata.akhir = true: angka akhir setelah pendaftaran ditutup.
+metadata.akhir = true (per jabatan maupun per formasi): angka akhir setelah pendaftaran ditutup. Selama rilis BKN per
+instansi belum ada (TUNDA_UPDATE_INSTANSI di app.js), hanya rekap berpenanda ini yang tampil di web.
 
 Format keterisian (mis. Kemenhut): { metadata, daftar_keterisian:[{unit_organisasi, satker,
 jabatan, jenjang, status: optimal|belum_optimal|nol}] }. Formasi SSCASN dicocokkan lewat nama
@@ -419,6 +420,7 @@ def main():
         **({"label_baris": meta["label_baris"]} if meta.get("label_baris") else {}),
         **({"label_angka": meta["label_angka"]} if meta.get("label_angka") else {}),
         **({"catatan": meta["catatan"]} if meta.get("catatan") else {}),
+        **({"akhir": True} if meta.get("akhir") else {}),
         **({"perpanjangan_terbatas": meta["perpanjangan_terbatas"]} if meta.get("perpanjangan_terbatas") else {}),
         "ringkasan_unit": rekap.get("ringkasan_unit") or [],
         "ringkasan_kelompok": rekap.get("ringkasan_kelompok") or [],

@@ -1,0 +1,338 @@
+{
+  "metadata": {
+    "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+    "judul_sumber": "Daftar Lengkap Formasi CPNS Kemenimipas 2026 (kebutuhan, submit, rasio)",
+    "total_kebutuhan": 10629,
+    "total_submit": 477629,
+    "tanggal_posting": "2027-01-01",
+    "tanggal_ekstrak": "2027-01-01",
+    "akhir": true,
+    "status_pelamar": "angka akhir pendaftaran; pelamar submit tiap jabatan",
+    "sumber": "Instagram @casn_kemenimipas",
+    "sumber_url": "https://www.instagram.com/p/DhpG9kOkrh7/",
+    "portal_resmi": "https://seleksicasn.kemenimipas.go.id/",
+    "catatan": "Total submitnya sama dengan data SSCASN 29 Des 2026 14.30 WIB (IG p/Dhhrqa-y0yl): 514.863 pelamar, 477.629 submit, 343.199 MS, 129.802 TMS, 4.628 masih diverifikasi."
+  },
+  "daftar_jabatan": [
+    {
+      "jabatan": "Administrator Kesehatan Ahli Pertama",
+      "kebutuhan": 12,
+      "pelamar_submit": 18005
+    },
+    {
+      "jabatan": "Analis Hukum Ahli Pertama",
+      "kebutuhan": 5,
+      "pelamar_submit": 413
+    },
+    {
+      "jabatan": "Analis Kebijakan Ahli Pertama",
+      "kebutuhan": 5,
+      "pelamar_submit": 1240
+    },
+    {
+      "jabatan": "Analis Keimigrasian Ahli Pertama",
+      "kebutuhan": 453,
+      "pelamar_submit": 30546
+    },
+    {
+      "jabatan": "Analis Kerja Sama Ahli Pertama",
+      "kebutuhan": 4,
+      "pelamar_submit": 515
+    },
+    {
+      "jabatan": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+      "kebutuhan": 3,
+      "pelamar_submit": 696
+    },
+    {
+      "jabatan": "Analis Pengembangan Kompetensi ASN Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 238
+    },
+    {
+      "jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+      "kebutuhan": 49,
+      "pelamar_submit": 7944
+    },
+    {
+      "jabatan": "Apoteker Ahli Pertama",
+      "kebutuhan": 130,
+      "pelamar_submit": 8068
+    },
+    {
+      "jabatan": "Arsiparis Ahli Pertama",
+      "kebutuhan": 3,
+      "pelamar_submit": 96
+    },
+    {
+      "jabatan": "Arsiparis Terampil",
+      "kebutuhan": 843,
+      "pelamar_submit": 212
+    },
+    {
+      "jabatan": "Asesor Sumber Daya Manusia Aparatur Ahli Pertama",
+      "kebutuhan": 4,
+      "pelamar_submit": 888
+    },
+    {
+      "jabatan": "Asisten Apoteker Terampil",
+      "kebutuhan": 42,
+      "pelamar_submit": 5098
+    },
+    {
+      "jabatan": "Asisten Pembimbing Kemasyarakatan Terampil",
+      "kebutuhan": 99,
+      "pelamar_submit": 19
+    },
+    {
+      "jabatan": "Asisten Penata Anestesi Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 3
+    },
+    {
+      "jabatan": "Asisten Statistisi Terampil",
+      "kebutuhan": 262,
+      "pelamar_submit": 481
+    },
+    {
+      "jabatan": "Auditor Ahli Pertama",
+      "kebutuhan": 8,
+      "pelamar_submit": 2592
+    },
+    {
+      "jabatan": "Auditor Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 214
+    },
+    {
+      "jabatan": "Bidan Ahli Pertama",
+      "kebutuhan": 13,
+      "pelamar_submit": 3483
+    },
+    {
+      "jabatan": "Bidan Terampil",
+      "kebutuhan": 30,
+      "pelamar_submit": 15078
+    },
+    {
+      "jabatan": "Dokumentalis Hukum",
+      "kebutuhan": 11,
+      "pelamar_submit": 6
+    },
+    {
+      "jabatan": "Dokter Ahli Pertama",
+      "kebutuhan": 243,
+      "pelamar_submit": 543
+    },
+    {
+      "jabatan": "Dokter Gigi Ahli Pertama",
+      "kebutuhan": 118,
+      "pelamar_submit": 169
+    },
+    {
+      "jabatan": "Epidemiolog Kesehatan Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 363
+    },
+    {
+      "jabatan": "Fisioterapis Ahli Pertama",
+      "kebutuhan": 3,
+      "pelamar_submit": 298
+    },
+    {
+      "jabatan": "Fisioterapis Terampil",
+      "kebutuhan": 3,
+      "pelamar_submit": 341
+    },
+    {
+      "jabatan": "Manggala Informatika Ahli Pertama",
+      "kebutuhan": 3,
+      "pelamar_submit": 649
+    },
+    {
+      "jabatan": "Nutrisionis Ahli Pertama",
+      "kebutuhan": 23,
+      "pelamar_submit": 1927
+    },
+    {
+      "jabatan": "Nutrisionis Terampil",
+      "kebutuhan": 8,
+      "pelamar_submit": 1937
+    },
+    {
+      "jabatan": "Pembimbing Kemasyarakatan Ahli Pertama",
+      "kebutuhan": 585,
+      "pelamar_submit": 17850
+    },
+    {
+      "jabatan": "Pembimbing Kesehatan Kerja Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 805
+    },
+    {
+      "jabatan": "Pembina Keamanan Pemasyarakatan Ahli Pertama",
+      "kebutuhan": 1031,
+      "pelamar_submit": 16662
+    },
+    {
+      "jabatan": "Pemeriksa Keimigrasian Pemula",
+      "kebutuhan": 869,
+      "pelamar_submit": 88450
+    },
+    {
+      "jabatan": "Penelaah Teknis Kebijakan",
+      "kebutuhan": 80,
+      "pelamar_submit": 5994
+    },
+    {
+      "jabatan": "Pengadministrasi Perkantoran",
+      "kebutuhan": 78,
+      "pelamar_submit": 27917
+    },
+    {
+      "jabatan": "Pengaman Pemasyarakatan Pemula",
+      "kebutuhan": 2680,
+      "pelamar_submit": 158663
+    },
+    {
+      "jabatan": "Pengelola Pengadaan Barang/Jasa Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 437
+    },
+    {
+      "jabatan": "Pengolah Data dan Informasi",
+      "kebutuhan": 128,
+      "pelamar_submit": 1627
+    },
+    {
+      "jabatan": "Penyuluh Hukum Ahli Pertama",
+      "kebutuhan": 98,
+      "pelamar_submit": 2365
+    },
+    {
+      "jabatan": "Perawat Ahli Pertama",
+      "kebutuhan": 163,
+      "pelamar_submit": 10811
+    },
+    {
+      "jabatan": "Perawat Terampil",
+      "kebutuhan": 173,
+      "pelamar_submit": 15176
+    },
+    {
+      "jabatan": "Perekam Medis Ahli Pertama",
+      "kebutuhan": 19,
+      "pelamar_submit": 474
+    },
+    {
+      "jabatan": "Perekam Medis Terampil",
+      "kebutuhan": 14,
+      "pelamar_submit": 2162
+    },
+    {
+      "jabatan": "Pranata Hubungan Masyarakat Ahli Pertama",
+      "kebutuhan": 4,
+      "pelamar_submit": 1502
+    },
+    {
+      "jabatan": "Pranata Hubungan Masyarakat Terampil",
+      "kebutuhan": 437,
+      "pelamar_submit": 1242
+    },
+    {
+      "jabatan": "Pranata Keuangan APBN Terampil",
+      "kebutuhan": 844,
+      "pelamar_submit": 4537
+    },
+    {
+      "jabatan": "Pranata Komputer Ahli Pertama",
+      "kebutuhan": 9,
+      "pelamar_submit": 219
+    },
+    {
+      "jabatan": "Pranata Komputer Terampil",
+      "kebutuhan": 38,
+      "pelamar_submit": 268
+    },
+    {
+      "jabatan": "Pranata Laboratorium Kesehatan Ahli Pertama",
+      "kebutuhan": 4,
+      "pelamar_submit": 1134
+    },
+    {
+      "jabatan": "Pranata Laboratorium Kesehatan Terampil",
+      "kebutuhan": 14,
+      "pelamar_submit": 4078
+    },
+    {
+      "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+      "kebutuhan": 864,
+      "pelamar_submit": 7051
+    },
+    {
+      "jabatan": "Psikolog Klinis Ahli Pertama",
+      "kebutuhan": 71,
+      "pelamar_submit": 84
+    },
+    {
+      "jabatan": "Radiografer Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 55
+    },
+    {
+      "jabatan": "Radiografer Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 51
+    },
+    {
+      "jabatan": "Statistisi Ahli Pertama",
+      "kebutuhan": 4,
+      "pelamar_submit": 109
+    },
+    {
+      "jabatan": "Teknisi Elektromedis Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 61
+    },
+    {
+      "jabatan": "Teknisi Elektromedis Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 108
+    },
+    {
+      "jabatan": "Tenaga Promosi Kesehatan dan Ilmu Perilaku Ahli Pertama",
+      "kebutuhan": 6,
+      "pelamar_submit": 2323
+    },
+    {
+      "jabatan": "Tenaga Promosi Kesehatan dan Ilmu Perilaku Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 4
+    },
+    {
+      "jabatan": "Tenaga Sanitasi Lingkungan Ahli Pertama",
+      "kebutuhan": 1,
+      "pelamar_submit": 51
+    },
+    {
+      "jabatan": "Tenaga Sanitasi Lingkungan Terampil",
+      "kebutuhan": 1,
+      "pelamar_submit": 1080
+    },
+    {
+      "jabatan": "Terapis Gigi dan Mulut Ahli Pertama",
+      "kebutuhan": 5,
+      "pelamar_submit": 542
+    },
+    {
+      "jabatan": "Terapis Gigi dan Mulut Terampil",
+      "kebutuhan": 18,
+      "pelamar_submit": 1509
+    },
+    {
+      "jabatan": "Widyaiswara Ahli Pertama",
+      "kebutuhan": 3,
+      "pelamar_submit": 166
+    }
+  ]
+}
